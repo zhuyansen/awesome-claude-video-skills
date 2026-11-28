@@ -1429,6 +1429,16 @@
   "file": "garycaogan__gary-pixel-diary.jpg",
   "still": "garycaogan__gary-pixel-diary.jpg"
  },
+ "generalizingai/claude-animated-documentary-skill": {
+  "repo": "generalizingai/claude-animated-documentary-skill",
+  "url": "https://raw.githubusercontent.com/generalizingai/claude-animated-documentary-skill/HEAD/animated-documentary/preview.jpg",
+  "alt": "demo",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 265676,
+  "file": "generalizingai__claude-animated-documentary-skill.jpg",
+  "still": "generalizingai__claude-animated-documentary-skill.jpg"
+ },
  "gmpetrov/agent-screenplay": {
   "repo": "gmpetrov/agent-screenplay",
   "url": "https://raw.githubusercontent.com/gmpetrov/agent-screenplay/HEAD/docs/handoff-storyboard.png",
@@ -1969,6 +1979,16 @@
   "file": "magichourhq__skills.jpg",
   "still": "magichourhq__skills.jpg"
  },
+ "mahamsultana/polycast": {
+  "repo": "mahamsultana/polycast",
+  "url": "https://raw.githubusercontent.com/mahamsultana/polycast/HEAD/docs/demo.gif",
+  "alt": "PolyCast demo: the orb says \"Rude. I thought it was me.\" and the host answers",
+  "score": 4.65,
+  "type": "image/gif",
+  "bytes": 4534820,
+  "file": "mahamsultana__polycast.gif",
+  "still": "mahamsultana__polycast.jpg"
+ },
  "manoletre/explainer-video": {
   "repo": "manoletre/explainer-video",
   "url": "https://raw.githubusercontent.com/manoletre/explainer-video/HEAD/docs/search.jpg",
@@ -2048,6 +2068,16 @@
   "bytes": 119610,
   "file": "mromidev__claude-blender-skills.jpg",
   "still": "mromidev__claude-blender-skills.jpg"
+ },
+ "muchuanhung/make-demo-video": {
+  "repo": "muchuanhung/make-demo-video",
+  "url": "https://raw.githubusercontent.com/muchuanhung/make-demo-video/HEAD/examples/showreel/demo.gif",
+  "alt": "make-demo-video 的 20 秒 showreel：播放鍵攤開成分鏡板，帶過三種剪法、只重畫一幕與 20 秒重算，再收回播放鍵",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 4842454,
+  "file": "muchuanhung__make-demo-video.gif",
+  "still": "muchuanhung__make-demo-video.jpg"
  },
  "murathany7/reel-studio": {
   "repo": "murathany7/reel-studio",
