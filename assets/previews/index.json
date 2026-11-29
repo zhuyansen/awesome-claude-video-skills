@@ -239,6 +239,16 @@
   "file": "AsadMoulviDev__reel-video.jpg",
   "still": "AsadMoulviDev__reel-video.jpg"
  },
+ "AskEditor/video-skills": {
+  "repo": "AskEditor/video-skills",
+  "url": "https://raw.githubusercontent.com/AskEditor/video-skills/HEAD/skills/drawn-eyes/poster.jpg",
+  "alt": "A man in a captain",
+  "score": 1.95,
+  "type": "image/jpeg",
+  "bytes": 50815,
+  "file": "AskEditor__video-skills.jpg",
+  "still": "AskEditor__video-skills.jpg"
+ },
  "BetaVersionHQ/beta-version-blox-studio": {
   "repo": "BetaVersionHQ/beta-version-blox-studio",
   "url": "https://raw.githubusercontent.com/BetaVersionHQ/beta-version-blox-studio/HEAD/docs/gallery.png",
@@ -1149,6 +1159,16 @@
   "file": "crimeacs__product-demo-director.gif",
   "still": "crimeacs__product-demo-director.jpg"
  },
+ "cumalibilgic/cinematic-3d-video": {
+  "repo": "cumalibilgic/cinematic-3d-video",
+  "url": "https://raw.githubusercontent.com/cumalibilgic/cinematic-3d-video/HEAD/examples/title-reveal/preview.gif",
+  "alt": "Logo and title reveal",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 695844,
+  "file": "cumalibilgic__cinematic-3d-video.gif",
+  "still": "cumalibilgic__cinematic-3d-video.jpg"
+ },
  "cymcymcymcym/notes-to-video": {
   "repo": "cymcymcymcym/notes-to-video",
   "url": "https://raw.githubusercontent.com/cymcymcymcym/notes-to-video/HEAD/docs/teaser.gif",
@@ -1819,6 +1839,16 @@
   "file": "jammaru__launch-video-craft.jpg",
   "still": "jammaru__launch-video-craft.jpg"
  },
+ "jasonlee-breadcrumb/motion-reel": {
+  "repo": "jasonlee-breadcrumb/motion-reel",
+  "url": "https://raw.githubusercontent.com/jasonlee-breadcrumb/motion-reel/HEAD/docs/markup.png",
+  "alt": "Mark up",
+  "score": -0.05,
+  "type": "image/png",
+  "bytes": 445151,
+  "file": "jasonlee-breadcrumb__motion-reel.jpg",
+  "still": "jasonlee-breadcrumb__motion-reel.jpg"
+ },
  "jaxxchen003/book-video-factory": {
   "repo": "jaxxchen003/book-video-factory",
   "url": "https://raw.githubusercontent.com/jaxxchen003/book-video-factory/HEAD/examples/posters/boundaries.jpg",
@@ -2079,6 +2109,16 @@
   "file": "muchuanhung__make-demo-video.gif",
   "still": "muchuanhung__make-demo-video.jpg"
  },
+ "munvard/video-skill": {
+  "repo": "munvard/video-skill",
+  "url": "https://raw.githubusercontent.com/munvard/video-skill/HEAD/docs/films/media/readme/film-greatwave.webp",
+  "alt": "The camera flies under the claws of a woodblock-style wave",
+  "score": 1.6,
+  "type": "image/webp",
+  "bytes": 187698,
+  "file": "munvard__video-skill.jpg",
+  "still": "munvard__video-skill.jpg"
+ },
  "murathany7/reel-studio": {
   "repo": "murathany7/reel-studio",
   "url": "https://raw.githubusercontent.com/murathany7/reel-studio/HEAD/docs/media/bike-logger-strip.jpg",
@@ -2188,6 +2228,16 @@
   "bytes": 21034,
   "file": "pjecuacion__script-to-video-skill.jpg",
   "still": "pjecuacion__script-to-video-skill.jpg"
+ },
+ "prakhar2603/collage-skill": {
+  "repo": "prakhar2603/collage-skill",
+  "url": "https://raw.githubusercontent.com/prakhar2603/collage-skill/HEAD/examples/sunset/preview.jpg",
+  "alt": "Engraving reel: why sunsets are orange",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 346929,
+  "file": "prakhar2603__collage-skill.jpg",
+  "still": "prakhar2603__collage-skill.jpg"
  },
  "precious112/demo-director": {
   "repo": "precious112/demo-director",
@@ -2398,6 +2448,16 @@
   "bytes": 340208,
   "file": "soundza__soundkit.jpg",
   "still": "soundza__soundkit.jpg"
+ },
+ "srvjha/reel-animated-explainer": {
+  "repo": "srvjha/reel-animated-explainer",
+  "url": "https://raw.githubusercontent.com/srvjha/reel-animated-explainer/HEAD/demo/reel-rag-chunking.gif",
+  "alt": "RAG chunking reel: explainer panel on top, speaker below",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 2021867,
+  "file": "srvjha__reel-animated-explainer.jpg",
+  "still": "srvjha__reel-animated-explainer.jpg"
  },
  "staryone/motlab": {
   "repo": "staryone/motlab",
