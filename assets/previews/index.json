@@ -349,6 +349,16 @@
   "file": "DbgKinggg__plotbeat.gif",
   "still": "DbgKinggg__plotbeat.jpg"
  },
+ "DeaglePC/ai-video-workflow-skills": {
+  "repo": "DeaglePC/ai-video-workflow-skills",
+  "url": "https://raw.githubusercontent.com/DeaglePC/ai-video-workflow-skills/HEAD/docs/workflow.png",
+  "alt": "全自动自进化 LOOP × 一句话直出高质量短视频",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 2627047,
+  "file": "DeaglePC__ai-video-workflow-skills.jpg",
+  "still": "DeaglePC__ai-video-workflow-skills.jpg"
+ },
  "EGSECDA/vocaloid-style-mv-pipeline": {
   "repo": "EGSECDA/vocaloid-style-mv-pipeline",
   "url": "https://raw.githubusercontent.com/EGSECDA/vocaloid-style-mv-pipeline/HEAD/docs/images/vertical_strip.jpg",
@@ -648,6 +658,16 @@
   "bytes": 2780713,
   "file": "PHANTOMTONYT__motion-design-skills.gif",
   "still": "PHANTOMTONYT__motion-design-skills.jpg"
+ },
+ "Rain-dust/paper-vinyl": {
+  "repo": "Rain-dust/paper-vinyl",
+  "url": "https://raw.githubusercontent.com/Rain-dust/paper-vinyl/HEAD/docs/sidewalk-groove.jpg",
+  "alt": "《街角开舞》中的纸电车与折纸鲸。两幅画面均由仓库模板渲染。",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 114467,
+  "file": "Rain-dust__paper-vinyl.jpg",
+  "still": "Rain-dust__paper-vinyl.jpg"
  },
  "RohanRatwani/explainer-video-opus-5.5": {
   "repo": "RohanRatwani/explainer-video-opus-5.5",
@@ -1258,16 +1278,6 @@
   "bytes": 2271048,
   "file": "diffusionstudio__lottie.gif",
   "still": "diffusionstudio__lottie.jpg"
- },
- "digitalsamba/claude-code-video-toolkit": {
-  "repo": "digitalsamba/claude-code-video-toolkit",
-  "url": "https://raw.githubusercontent.com/digitalsamba/claude-code-video-toolkit/HEAD/assets/readme-thumbs/q2-townhall-longarm-ad.jpg",
-  "alt": "Super Bowl-style launch ad",
-  "score": 1.8,
-  "type": "image/jpeg",
-  "bytes": 31821,
-  "file": "digitalsamba__claude-code-video-toolkit.jpg",
-  "still": "digitalsamba__claude-code-video-toolkit.jpg"
  },
  "dillydog580/animate-roblox-characters": {
   "repo": "dillydog580/animate-roblox-characters",
