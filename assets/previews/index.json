@@ -469,6 +469,16 @@
   "file": "Johnson-Jia__video-clipforge.jpg",
   "still": "Johnson-Jia__video-clipforge.jpg"
  },
+ "JosuaZxz/ricks-clip-skill": {
+  "repo": "JosuaZxz/ricks-clip-skill",
+  "url": "https://raw.githubusercontent.com/JosuaZxz/ricks-clip-skill/HEAD/docs/showcase-v5.1.png",
+  "alt": "Rendered 9:16 Showcase Frames v5.1.0",
+  "score": 1.7,
+  "type": "image/png",
+  "bytes": 1208601,
+  "file": "JosuaZxz__ricks-clip-skill.jpg",
+  "still": "JosuaZxz__ricks-clip-skill.jpg"
+ },
  "Kanvis-chen/kanvis-video": {
   "repo": "Kanvis-chen/kanvis-video",
   "url": "https://raw.githubusercontent.com/Kanvis-chen/kanvis-video/HEAD/assets/workbench-preview.png",
@@ -1088,6 +1098,16 @@
   "bytes": 7740963,
   "file": "cclank__lanshu-animated-architecture-diagram.gif",
   "still": "cclank__lanshu-animated-architecture-diagram.jpg"
+ },
+ "cclank/lanshu-sticker-presenter-video": {
+  "repo": "cclank/lanshu-sticker-presenter-video",
+  "url": "https://raw.githubusercontent.com/cclank/lanshu-sticker-presenter-video/HEAD/docs/assets/preview.gif",
+  "alt": "贴纸拼贴人物口播：静音片段预览",
+  "score": 4.35,
+  "type": "image/gif",
+  "bytes": 1417986,
+  "file": "cclank__lanshu-sticker-presenter-video.gif",
+  "still": "cclank__lanshu-sticker-presenter-video.jpg"
  },
  "charlie947/motion-graphics-skills": {
   "repo": "charlie947/motion-graphics-skills",
@@ -1809,6 +1829,16 @@
   "file": "isabellagreco1997__script-to-video.gif",
   "still": "isabellagreco1997__script-to-video.jpg"
  },
+ "itwanger/chao-remotion": {
+  "repo": "itwanger/chao-remotion",
+  "url": "https://raw.githubusercontent.com/itwanger/chao-remotion/HEAD/media/chao-knowledge-in-action.gif",
+  "alt": "用户中途取消，Agent 任务怎么停下来？",
+  "score": 2.7,
+  "type": "image/gif",
+  "bytes": 215232,
+  "file": "itwanger__chao-remotion.gif",
+  "still": "itwanger__chao-remotion.jpg"
+ },
  "itwanger/one-minute-remotion": {
   "repo": "itwanger/one-minute-remotion",
   "url": "https://raw.githubusercontent.com/itwanger/one-minute-remotion/HEAD/docs/media/science/newton-first-law.gif",
@@ -2239,6 +2269,16 @@
   "file": "pjecuacion__script-to-video-skill.jpg",
   "still": "pjecuacion__script-to-video-skill.jpg"
  },
+ "playlikemen/roblox-reels-skill": {
+  "repo": "playlikemen/roblox-reels-skill",
+  "url": "https://raw.githubusercontent.com/playlikemen/roblox-reels-skill/HEAD/docs/demo.gif",
+  "alt": "Clip from Hat Town: the camera climbs a tower of hat blocks to a clock",
+  "score": 4.85,
+  "type": "image/gif",
+  "bytes": 2694995,
+  "file": "playlikemen__roblox-reels-skill.jpg",
+  "still": "playlikemen__roblox-reels-skill.jpg"
+ },
  "prakhar2603/collage-skill": {
   "repo": "prakhar2603/collage-skill",
   "url": "https://raw.githubusercontent.com/prakhar2603/collage-skill/HEAD/examples/sunset/preview.jpg",
@@ -2628,6 +2668,16 @@
   "bytes": 1519449,
   "file": "wocha-xiaoli__video-shot-analysis-feishu.jpg",
   "still": "wocha-xiaoli__video-shot-analysis-feishu.jpg"
+ },
+ "xwen111/kinetic-product-commercial": {
+  "repo": "xwen111/kinetic-product-commercial",
+  "url": "https://raw.githubusercontent.com/xwen111/kinetic-product-commercial/HEAD/assets/demo-cocacola.gif",
+  "alt": "Coca-Cola Kinetic Commercial Demo",
+  "score": 4.85,
+  "type": "image/gif",
+  "bytes": 6804599,
+  "file": "xwen111__kinetic-product-commercial.gif",
+  "still": "xwen111__kinetic-product-commercial.jpg"
  },
  "y-wi/horizon-montage-generic": {
   "repo": "y-wi/horizon-montage-generic",
