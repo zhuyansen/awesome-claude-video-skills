@@ -49,6 +49,16 @@
   "file": "124zhe__xigua-msvideo-skill.jpg",
   "still": "124zhe__xigua-msvideo-skill.jpg"
  },
+ "2boysfromtown/hyperframes-motion": {
+  "repo": "2boysfromtown/hyperframes-motion",
+  "url": "https://raw.githubusercontent.com/2boysfromtown/hyperframes-motion/HEAD/media/cover.png",
+  "alt": "hyperframes-motion — After Effects-style motion graphics in HTML + GSAP",
+  "score": -0.5,
+  "type": "image/png",
+  "bytes": 1798771,
+  "file": "2boysfromtown__hyperframes-motion.jpg",
+  "still": "2boysfromtown__hyperframes-motion.jpg"
+ },
  "8533502-dev/deepseek-opus-motion-skill": {
   "repo": "8533502-dev/deepseek-opus-motion-skill",
   "url": "https://raw.githubusercontent.com/8533502-dev/deepseek-opus-motion-skill/HEAD/docs/media/images/qingshan-side-by-side.gif",
@@ -188,6 +198,16 @@
   "bytes": 242311,
   "file": "AmirMakir__papertalk.gif",
   "still": "AmirMakir__papertalk.jpg"
+ },
+ "AmirS2411/agentcut": {
+  "repo": "AmirS2411/agentcut",
+  "url": "https://raw.githubusercontent.com/AmirS2411/agentcut/HEAD/docs/live-render.jpg",
+  "alt": "AgentCut render",
+  "score": -0.1,
+  "type": "image/jpeg",
+  "bytes": 114135,
+  "file": "AmirS2411__agentcut.jpg",
+  "still": "AmirS2411__agentcut.jpg"
  },
  "AmirSbss/spotlight": {
   "repo": "AmirSbss/spotlight",
@@ -1089,6 +1109,16 @@
   "file": "buildwithhanif__claude-animation-skill.jpg",
   "still": "buildwithhanif__claude-animation-skill.jpg"
  },
+ "byungjunjang/motion-graphic-video": {
+  "repo": "byungjunjang/motion-graphic-video",
+  "url": "https://raw.githubusercontent.com/byungjunjang/motion-graphic-video/HEAD/docs/media/promo.gif",
+  "alt": "30초 홍보 영상",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 6918863,
+  "file": "byungjunjang__motion-graphic-video.gif",
+  "still": "byungjunjang__motion-graphic-video.jpg"
+ },
  "cclank/lanshu-animated-architecture-diagram": {
   "repo": "cclank/lanshu-animated-architecture-diagram",
   "url": "https://raw.githubusercontent.com/cclank/lanshu-animated-architecture-diagram/HEAD/assets/previews/claude-loops.gif",
@@ -1398,6 +1428,16 @@
   "bytes": 4536200,
   "file": "erduo1998-cell__vidmuse-video-creator.jpg",
   "still": "erduo1998-cell__vidmuse-video-creator.jpg"
+ },
+ "erimburak/claude-video-studio": {
+  "repo": "erimburak/claude-video-studio",
+  "url": "https://raw.githubusercontent.com/erimburak/claude-video-studio/HEAD/docs/review.png",
+  "alt": "Review screen: a pinned note on a frame, waveform and words on the timeline",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 303665,
+  "file": "erimburak__claude-video-studio.jpg",
+  "still": "erimburak__claude-video-studio.jpg"
  },
  "eternityspring/reelbench-skills": {
   "repo": "eternityspring/reelbench-skills",
@@ -2348,6 +2388,16 @@
   "bytes": 2423909,
   "file": "reedodev__explainer-studio.gif",
   "still": "reedodev__explainer-studio.jpg"
+ },
+ "reelstyles/reelstyles-free": {
+  "repo": "reelstyles/reelstyles-free",
+  "url": "https://raw.githubusercontent.com/reelstyles/reelstyles-free/HEAD/previews/doodle-film.webp",
+  "alt": "Doodle film",
+  "score": 1.9,
+  "type": "image/webp",
+  "bytes": 540042,
+  "file": "reelstyles__reelstyles-free.jpg",
+  "still": "reelstyles__reelstyles-free.jpg"
  },
  "renthelautomations/app-launch-video": {
   "repo": "renthelautomations/app-launch-video",
