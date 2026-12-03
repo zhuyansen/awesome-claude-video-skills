@@ -219,16 +219,16 @@ card("INDUCED CURRENT",(0,3.1,-3),3.8,.65)
 shot("inducing electrical",(0,1.75,-.7),10.5,pitch=8)
 new("messages");room();machine();h=actor("operator",(-1.7,0,.2),face="happy");card("ABOUT TWO HOURS",(0,2.9,-3.4),4,.8)
 for i in range(6):
-    group("morse_pulse",[box([0,0,0],[.16 if i%2 else .42,.11,.10],GOLD)],(-2+i*.52,2.1,-1.5),anim("For approximately","Their machines",move=[.8,0,0],pulse=.06))
+    group("morse_pulse",[box([0,0,0],[.16 if i%2 else .42,.11,.10],GOLD)],(-2+i*.52,2.1,-1.5),anim("For approximately","Their machines had not",move=[.8,0,0],pulse=.06))
 shot("For approximately",(0,1.6,-.8),9,actions=[action(h,0,pose={"armR":-90})])
 new("final_reveal");darkwall();sun((0,0,-1.8),1.75);globe((2.6,0,.0),.6);card("THE SUN",(0,4.0,-2),3.6,.8)
-shot("Their machines",(0,1.65,-1),9.7,pitch=4,zoom=5)
+shot("Their machines had not",(0,1.65,-1),9.7,pitch=4,zoom=5)
 shot("Their new power",(0,2.0,-1.4),8.7,pitch=5,zoom=5)
 manifest=[]
 for i,s in enumerate(q["shots"]):
     manifest.append({"shot":i,"start":round(float(s["start"]),3),"phrase":s["storyPhrase"],"set":next(k["id"] for k in q["storySets"] if abs(k["x"]-s["anchor"][0])<30 and abs(k["z"]-s["anchor"][2])<30)})
 assert len(q["storySets"])>=15 and len(q["shots"])>=16
-assert all(a["start"]<b["start"] for a,b in zip(manifest,manifest[1:]))
+assert all(a["start"]+.05<b["start"] for a,b in zip(manifest,manifest[1:])), manifest
 (p/"short.json").write_text(json.dumps(q,indent=2))
 (p/"story_coverage.json").write_text(json.dumps(manifest,indent=2))
 print("STORY COVERAGE:",len(q["shots"]),"shots;",len(q["storySets"]),"sets")
