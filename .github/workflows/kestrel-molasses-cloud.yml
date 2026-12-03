@@ -1,0 +1,115 @@
+name: Kestrel Molasses Cloud Render
+on:
+  push:
+    branches: ['kestrel/molasses-cloud-render']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch stage and dependencies
+        run: |
+          set -euxo pipefail
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/tahseen-javed/ricksclips-short-style.git stage-source
+          cd stage-source
+          git sparse-checkout set ricksclips-short-style/scripts/stage ricksclips-short-style/examples/demo projects/hanoi-rats/tools
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install numpy pillow scipy opencv-python-headless soundfile trimesh 'kokoro>=0.9.4'
+          python -m pip install torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+          cd ricksclips-short-style/scripts/stage
+          npm install
+          npx playwright install --with-deps chromium
+      - name: Build narration and 3D scene
+        shell: bash
+        run: |
+          set -euxo pipefail
+          mkdir -p output
+          cp -a stage-source/ricksclips-short-style/examples/demo/. output/
+          mkdir -p output/audio output/models
+          cat > output/audio/script.txt <<'SCRIPT'
+          One of Boston's deadliest floods wasn't made of water. It was made of something famous for moving slowly. Imagine walking through Boston in nineteen nineteen. Beside the crowded streets stands an enormous steel tank, towering fifty feet above the ground. Inside are more than two million gallons of molasses. The tank has been leaking for years. Children reportedly collect the dripping syrup in little containers and carry it home. The company paints the tank brown, making those leaks harder to notice. Then, on January fifteenth, the steel gives way. A massive brown wave charges through the neighborhood. Buildings collapse. Vehicles are swept away. Even the elevated railway is damaged. People desperately try to escape. You see, molasses behaves differently when its temperature changes. As the syrup cools, it becomes thicker, making movement and rescue increasingly difficult. Emergency workers struggle through the sticky streets. Twenty-one people lose their lives, and around one hundred fifty are injured. Cleaning the neighborhood takes weeks. Investigators eventually uncover serious problems with the tank's construction. The disaster becomes an important lesson in engineering responsibility and public safety. Today, a historical marker remembers what happened near Boston's waterfront. But the most disturbing part of this story is that the warning signs had been visible for years. The danger wasn't invisible. Someone had simply painted it brown.
+          SCRIPT
+          cp output/audio/script.txt output/audio/tts.txt
+          python stage-source/projects/hanoi-rats/tools/make_voice.py output/audio 59
+          python - <<'PY'
+          import subprocess, json
+          p='output/audio/voice.mp3'
+          d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',p]))
+          ratio=d/59.4
+          subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-af',f'atempo={ratio},apad','-t','60','-ar','48000','-b:a','192k','output/audio/voice-final.mp3'],check=True)
+          import os
+          os.replace('output/audio/voice-final.mp3',p)
+          json.dump({},open('output/audio/spoken.json','w'))
+          PY
+          python stage-source/projects/hanoi-rats/tools/align_words.py output/audio/voice.mp3 output/audio/script.txt output/audio/spoken.json output/audio/words.json
+          python stage-source/projects/hanoi-rats/tools/make_music.py output/audio/music.wav 60
+          ffmpeg -v error -y -i output/audio/music.wav -b:a 192k output/audio/music.mp3
+          python - <<'PY'
+          import json, math, trimesh
+          from pathlib import Path
+          p=Path('output')
+          def cylinder(radius,height,center,color):
+              m=trimesh.creation.cylinder(radius=radius,height=height,sections=96)
+              m.apply_translation([0,0,center])
+              m.visual.face_colors=color
+              return m
+          pieces=[cylinder(13.4,15.2,7.6,[112,61,37,255])]
+          for z in [.1,2.5,5,7.5,10,12.5,15.1]:
+              pieces.append(cylinder(13.5,.12,z,[60,39,31,255]))
+          tank=trimesh.util.concatenate(pieces)
+          tank.apply_transform(trimesh.transformations.rotation_matrix(-math.pi/2,[1,0,0]))
+          tank.export(p/'models/tank.glb')
+          q=json.loads((p/'short.json').read_text())
+          q['end']=60
+          q['fps']=30
+          q['characters']=[dict(id='dockworker',puppet='puppets/official',pos=[0,0,0],height=1.8,face='neutral')]
+          q['props']=[dict(type='model',file='models/tank.glb',pos=[0,0,-22],height=15.2),dict(type='house',pos=[-9,0,-6],size=[5,4,5],wall='textures/plaster.jpg',roof='#80564b'),dict(type='house',pos=[9,0,-7],size=[5,4,5],wall='textures/plaster.jpg',roof='#80564b'),dict(type='crate',pos=[-3,0,-2],size=.8),dict(type='barrel',pos=[3,0,-2])]
+          q['lighting']=[dict(t=0,mood='day'),dict(t='say:You see',mood='night',fade=.8)]
+          beats=[(0,.23,8,'neutral',-20),('say:Imagine walking',.12,-15,'happy',-35),('say:Inside are',.16,10,'confused',-65),('say:The tank has',.21,-8,'nervous',-15),('say:The company paints',.19,15,'confused',-45),('say:Then on January',.15,-12,'shocked',-90),('say:A massive brown wave',.12,9,'shouting',-100),('say:People desperately',.18,-7,'nervous',-70),('say:You see',.24,5,'confused',-35),('say:Emergency workers',.18,13,'shocked',-50),('say:Investigators eventually',.20,-12,'neutral',-20),('say:Today a historical',.15,8,'neutral',-15),('say:The danger',.27,0,'confused',-35)]
+          q['shots']=[]
+          for start,head,yaw,face,arm in beats:
+              q['shots'].append(dict(start=start,target='dockworker',headWidth=head,yaw=yaw,zoom=4,pan=[0,0],actions=[dict(at=0,who='dockworker',face=face,pose=dict(armR=arm))]))
+          (p/'short.json').write_text(json.dumps(q,indent=2))
+          PY
+      - name: Stop-frame quality gate
+        run: |
+          set -o pipefail
+          node stage-source/ricksclips-short-style/scripts/stage/render.mjs output/short.json output/render.mp4 --stills 2>&1 | tee output/stills_report.txt
+          if grep -Eqi 'CAMERA_INSIDE_PROP|TARGET_HIDDEN_BEHIND_SET|TARGET_OFF_SCREEN|FLAT_FRAME|TOO_DARK|TOO_BRIGHT|PURE_BLACK|[1-9][0-9]* flagged' output/stills_report.txt; then exit 1; fi
+      - name: Full render and verify
+        run: |
+          set -euxo pipefail
+          node stage-source/ricksclips-short-style/scripts/stage/render.mjs output/short.json output/render.mp4
+          ffprobe -v error -show_streams -show_format -of json output/render.mp4 > output/verification.json
+          python - <<'PY'
+          import json
+          d=json.load(open('output/verification.json'))
+          v=next(s for s in d['streams'] if s['codec_type']=='video')
+          assert (v['width'],v['height'])==(1080,1920)
+          assert v['r_frame_rate']=='30/1'
+          assert abs(float(d['format']['duration'])-60)<.15
+          assert any(s['codec_type']=='audio' for s in d['streams'])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: molasses-cloud-build
+          path: |
+            output/render.mp4
+            output/render_stills
+            output/stills_report.txt
+            output/verification.json
+            output/short.json
+            output/audio/voice.mp3
+            output/audio/words.json
+          if-no-files-found: warn
