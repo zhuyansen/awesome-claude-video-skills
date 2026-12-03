@@ -1,0 +1,12 @@
+services:
+  city:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      CITY_TOKEN: ${CITY_TOKEN:?Set a strong private token}
+      CITY_FPS: "8"
+    cpus: 2
+    mem_limit: 4g
+    shm_size: 512m
+    restart: "no"
