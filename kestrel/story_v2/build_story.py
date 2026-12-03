@@ -86,7 +86,7 @@ def actor(name,pos,height=1.8,face="neutral",flip=False):
     return ident
 def action(who,at0=0,**kw):return dict(who=who,at=at0,**kw)
 def shot(start,anchor,distance,**kw):
-    d=dict(start=0 if start==0 else "say:"+start,anchor=world(*anchor),distance=distance,frameY=0.04,yaw=kw.pop("yaw",0),pitch=kw.pop("pitch",8),zoom=kw.pop("zoom",3.0),out="dissolve",outDur=.25,**kw)
+    d=dict(start=0 if start==0 else at(start),storyPhrase=str(start),anchor=world(*anchor),distance=distance,frameY=0.04,yaw=kw.pop("yaw",0),pitch=kw.pop("pitch",8),zoom=kw.pop("zoom",3.0),out="dissolve",outDur=.25,**kw)
     q["shots"].append(d)
 def new(name):
     global X,Z,SID
@@ -261,8 +261,8 @@ shot("The danger",(0,1.65,-1.0),6.6,pitch=3,zoom=3)
 # Explicit story coverage manifest and validation, not merely camera brightness.
 manifest=[]
 for i,s in enumerate(q["shots"]):
-    t=0 if s["start"]==0 else at(s["start"][4:])
-    manifest.append({"shot":i,"start":round(t,3),"phrase":s["start"],"set":next(k["id"] for k in q["storySets"] if abs(k["x"]-s["anchor"][0])<30 and abs(k["z"]-s["anchor"][2])<30)})
+    t=float(s["start"])
+    manifest.append({"shot":i,"start":round(t,3),"phrase":s["storyPhrase"],"set":next(k["id"] for k in q["storySets"] if abs(k["x"]-s["anchor"][0])<30 and abs(k["z"]-s["anchor"][2])<30)})
 assert len(q["storySets"])>=20 and len(q["shots"])>=21
 assert all(a["start"]<b["start"] for a,b in zip(manifest,manifest[1:]))
 assert sum("anim" in x for x in q["props"])>=20
