@@ -148,7 +148,12 @@ def desk(pos):
     group("engineer_desk",parts,pos)
 
 # Carrington episode: separate scene for each narration event.
-q["lighting"]=[{"t":0,"mood":"day"},{"t":"say:Soon an enormous","mood":"night","fade":.7},{"t":"say:But inside","mood":"day","fade":.5},{"t":"say:You see","mood":"night","fade":.5}]
+q["moods"]["aurora"]=json.loads(json.dumps(q["moods"]["night"]))
+q["moods"]["aurora"]["sun"]["intensity"]=2.8
+q["moods"]["aurora"]["sun"]["color"]="#bbdfff"
+q["moods"]["aurora"]["fill"]["intensity"]=2.0
+q["moods"]["aurora"]["exposure"]=1.25
+q["lighting"]=[{"t":0,"mood":"day"},{"t":"say:Soon an enormous","mood":"night","fade":.7},{"t":"say:The night sky","mood":"aurora","fade":.15},{"t":"say:But inside","mood":"day","fade":.5},{"t":"say:You see","mood":"night","fade":.5}]
 GOLD="#e9a74d"; COPPER="#ad693a"; CYAN="#54c7cd"; DARK="#182943"; RED="#e05745"; GREEN="#7cd8ae"; PAPER="#f4e0b9"
 def model(name,pos,height):
     prop("model",pos,file="models/"+name+".glb",height=height)
@@ -160,8 +165,8 @@ def machine(pos=(0,0,-.8)):
     desk(pos);model("telegraph",(pos[0],.95,pos[2]),.55)
 def battery(pos,a=None):
     group("battery",[box([0,.18,0],[.9,.36,.55],INK),cyl([-.25,.42,0],.08,.08,.12,COPPER),cyl([.25,.42,0],.08,.08,.12,COPPER)],pos,a)
-def darkwall():
-    group("space_backdrop",[box([0,5,0],[24,10,.15],DARK)],(0,0,-5.8))
+def darkwall(color=DARK):
+    group("space_backdrop",[box([0,5,0],[24,10,.15],color)],(0,0,-5.8))
     for i in range(40):
         rng=random.Random(i+37)
         group("star",[ball([0,0,0],[.028,.028,.028],PAPER)],(rng.uniform(-9,9),rng.uniform(.3,9),-5.45))
@@ -189,7 +194,7 @@ new("space_storm");darkwall();sun((-2.2,0,-3),1.1);globe((2.3,0,-1.4),.95)
 for i in range(10):
     group("solar_particles",[ball([0,0,0],[.16,.065,.065],GOLD)],(-1.6+i*.12,1.3+math.sin(i)*.45,-1.4),anim("Soon an enormous","The night sky",move=[3.2,0,0],linear=True))
 shot("Soon an enormous",(0,1.25,-1.5),11,pitch=6)
-new("aurora_city");darkwall();street(2)
+new("aurora_city");darkwall("#506d91");street(2)
 for i in range(12):
     x=-5+i*.9
     group("aurora_ribbon",[box([0,0,0],[.48,2.5,.13],GREEN if i%2 else RED,rot=[0,0,10*math.sin(i)])],(x,5.1+math.sin(i*.75)*.7,-5.3),anim("The night sky","But inside",move=[.2,math.sin(i)*.4,0],pulse=.22))
