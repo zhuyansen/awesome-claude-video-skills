@@ -1099,6 +1099,16 @@
   "file": "beriki770-ship-it__code-animations.jpg",
   "still": "beriki770-ship-it__code-animations.jpg"
  },
+ "blotato/contentskills": {
+  "repo": "blotato/contentskills",
+  "url": "https://raw.githubusercontent.com/blotato/contentskills/HEAD/gallery/showcase/showcase-16x9.jpg",
+  "alt": "100 looks from one take: effects, themes, filters, captions, text, 3D, charts, a",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 2302746,
+  "file": "blotato__contentskills.jpg",
+  "still": "blotato__contentskills.jpg"
+ },
  "buildwithhanif/claude-animation-skill": {
   "repo": "buildwithhanif/claude-animation-skill",
   "url": "https://raw.githubusercontent.com/buildwithhanif/claude-animation-skill/HEAD/docs/game-contact.jpg",
@@ -1519,6 +1529,16 @@
   "file": "garycaogan__gary-pixel-diary.jpg",
   "still": "garycaogan__gary-pixel-diary.jpg"
  },
+ "gehtalexey/claude-video-studio": {
+  "repo": "gehtalexey/claude-video-studio",
+  "url": "https://raw.githubusercontent.com/gehtalexey/claude-video-studio/HEAD/assets/preview-old-way.gif",
+  "alt": "The old way: a mass email goes out as Hi {{FirstName}}",
+  "score": 4.7,
+  "type": "image/gif",
+  "bytes": 4430297,
+  "file": "gehtalexey__claude-video-studio.gif",
+  "still": "gehtalexey__claude-video-studio.jpg"
+ },
  "generalizingai/claude-animated-documentary-skill": {
   "repo": "generalizingai/claude-animated-documentary-skill",
   "url": "https://raw.githubusercontent.com/generalizingai/claude-animated-documentary-skill/HEAD/animated-documentary/preview.jpg",
@@ -1708,6 +1728,16 @@
   "bytes": 1959389,
   "file": "huynhcongdac__story-video-skill.jpg",
   "still": "huynhcongdac__story-video-skill.jpg"
+ },
+ "iamredmh/rushes": {
+  "repo": "iamredmh/rushes",
+  "url": "https://raw.githubusercontent.com/iamredmh/rushes/HEAD/docs/assets/chat-vs-rushes.jpg",
+  "alt": "On the left, a chat where a vague note about a logo gets the reply",
+  "score": -0.3,
+  "type": "image/jpeg",
+  "bytes": 184102,
+  "file": "iamredmh__rushes.jpg",
+  "still": "iamredmh__rushes.jpg"
  },
  "iart-ai/ad-video-skills": {
   "repo": "iart-ai/ad-video-skills",
