@@ -1,0 +1,148 @@
+name: Kestrel Artemis II 2026
+on:
+  push:
+    branches: ['kestrel/artemis-ii-2026']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch stage and dependencies
+        run: |
+          set -euxo pipefail
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/tahseen-javed/ricksclips-short-style.git stage-source
+          cd stage-source
+          git sparse-checkout set ricksclips-short-style/scripts/stage ricksclips-short-style/examples/demo projects/hanoi-rats/tools
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install numpy pillow scipy opencv-python-headless soundfile trimesh 'kokoro>=0.9.4'
+          python -m pip install torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+          cd ricksclips-short-style/scripts/stage
+          npm install
+          npx playwright install --with-deps chromium
+      - name: Build narration and 3D scene
+        shell: bash
+        run: |
+          set -euxo pipefail
+          mkdir -p output
+          cp -a stage-source/ricksclips-short-style/examples/demo/. output/
+          mkdir -p output/audio output/models
+          cat > output/audio/script.txt <<'SCRIPT'
+          Four people flew farther from Earth than any human before them, without setting foot on the Moon. On April first, twenty twenty six, NASA launched Artemis Two. Four astronauts rode inside a spacecraft named Integrity. Their rocket climbed away from Florida on a tower of fire. In Earth orbit, they prepared for the journey. They tested the spacecraft and practiced flying it. Then Orion fired its propulsion system toward the Moon. Earth shrank behind them. Inside the capsule, the crew experienced weightlessness. On April sixth, they approached the Moon. The far side unfolded beneath their windows. They photographed lunar terrain, capturing thousands of images. Then the Moon blocked the Sun from their view. They reached two hundred fifty two thousand seven hundred fifty six miles from Earth, breaking Apollo thirteen's record. You see, their trajectory was designed to bring them home using Earth's gravity. Instead of landing, they flew around the Moon. As Orion headed home, Earth grew larger again. Before reentry, the crew module separated from the service module. The heat shield protected the astronauts through the fiery descent. On April tenth, parachutes carried Orion into the Pacific. Recovery teams brought all four astronauts to safety. Their mission had a remarkable twist: they made human spaceflight history without ever touching the lunar surface.
+          SCRIPT
+          cp output/audio/script.txt output/audio/tts.txt
+          python stage-source/projects/hanoi-rats/tools/make_voice.py output/audio 59
+          python - <<'PY'
+          import subprocess, json
+          p='output/audio/voice.mp3'
+          d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',p]))
+          ratio=d/59.4
+          subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-af',f'atempo={ratio},apad','-t','60','-ar','48000','-b:a','192k','output/audio/voice-final.mp3'],check=True)
+          import os
+          os.replace('output/audio/voice-final.mp3',p)
+          json.dump({},open('output/audio/spoken.json','w'))
+          PY
+          python stage-source/projects/hanoi-rats/tools/align_words.py output/audio/voice.mp3 output/audio/script.txt output/audio/spoken.json output/audio/words.json
+          python stage-source/projects/hanoi-rats/tools/make_music.py output/audio/music.wav 60
+          ffmpeg -v error -y -i output/audio/music.wav -b:a 192k output/audio/music.mp3
+      - name: Build story-specific locations and animated events
+        run: |
+          set -euxo pipefail
+          python -m py_compile kestrel/artemis/build_story.py
+          python kestrel/artemis/build_story.py | tee output/story_build_report.txt
+          node --check stage-source/ricksclips-short-style/scripts/stage/stage.js
+          node --check stage-source/ricksclips-short-style/scripts/stage/render.mjs
+      - name: Stop-frame quality gate and story coverage audit
+        shell: bash
+        run: |
+          set -euxo pipefail
+          S=stage-source/ricksclips-short-style/scripts/stage
+          for attempt in 1 2 3; do
+            node "$S/render.mjs" output/short.json output/render.mp4 --stills 2>&1 | tee output/stills_report.txt
+            if python -c 'import json; assert not any(f["flags"] for f in json.load(open("output/render_stills/report.json")))'; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            python - <<'PY'
+          import json,re
+          p="output/short.json"; q=json.load(open(p))
+          for f in json.load(open("output/render_stills/report.json")):
+              flags=f["flags"]
+              if not flags: continue
+              i=int(re.search(r"shot(\d+)",f["file"]).group(1))
+              sh=q["shots"][i]
+              if any(x in flags for x in ["CAMERA_INSIDE_PROP","CAMERA_UNDER_GROUND","FLAT_FRAME","TARGET_HIDDEN_BEHIND_SET","TARGET_OFF_SCREEN"]):
+                  sh["distance"]*=1.15
+                  sh["pitch"]=max(sh.get("pitch",6),10)
+                  sh["zoom"]=min(sh.get("zoom",3),2)
+              if "TOO_DARK" in flags:
+                  for m in q["moods"].values(): m["fill"]["intensity"]=min(2.1,m["fill"]["intensity"]+.10)
+              if "TOO_BRIGHT" in flags:
+                  for m in q["moods"].values(): m["sun"]["intensity"]=max(1.0,m["sun"]["intensity"]-.08)
+          json.dump(q,open(p,"w"),indent=2)
+          PY
+          done
+          python - <<'PY'
+          import json, numpy as np
+          from PIL import Image
+          from pathlib import Path
+          m=json.load(open("output/story_coverage.json"))
+          q=json.load(open("output/short.json"))
+          prev=None; diffs=[]
+          for i in range(len(m)):
+              im=Image.open(f"output/render_stills/shot{i:02d}_b.jpg").convert("RGB")
+              im=im.crop((0,0,im.width,int(im.height*.66))).resize((90,120))
+              v=np.asarray(im,dtype=np.float32)/255
+              if prev is not None: diffs.append(round(float(np.mean(np.abs(v-prev))),4))
+              prev=v
+          audit={"shots":len(m),"distinct_sets":len({x["set"] for x in m}),"animated_props":sum("anim" in x for x in q["props"]),"consecutive_visual_differences":diffs,"distinct_neighbor_pairs":sum(v>.04 for v in diffs),"automated_only":True}
+          print(json.dumps(audit,indent=2));json.dump(audit,open("output/story_visual_audit.json","w"),indent=2)
+          assert audit["distinct_sets"]>=20 and audit["animated_props"]>=20 and audit["distinct_neighbor_pairs"]>=14
+          PY
+      - name: Full render and verify
+        run: |
+          set -euxo pipefail
+          node stage-source/ricksclips-short-style/scripts/stage/render.mjs output/short.json output/render.mp4
+          ffprobe -v error -show_streams -show_format -of json output/render.mp4 > output/verification.json
+          python - <<'PY'
+          import json
+          d=json.load(open('output/verification.json'))
+          v=next(s for s in d['streams'] if s['codec_type']=='video')
+          assert (v['width'],v['height'])==(1080,1920)
+          assert v['r_frame_rate']=='30/1'
+          assert abs(float(d['format']['duration'])-60)<.15
+          assert any(s['codec_type']=='audio' for s in d['streams'])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: artemis-ii-2026
+          path: |
+            output/render.mp4
+            output/render_stills
+            output/stills_report.txt
+            output/verification.json
+            output/short.json
+            output/story_coverage.json
+            output/story_visual_audit.json
+            output/story_build_report.txt
+            output/story_cards
+            output/space_textures
+            output/audio/script.txt
+            output/audio/music.mp3
+            stage-source/ricksclips-short-style/scripts/stage/stage.js
+            stage-source/ricksclips-short-style/scripts/stage/render.mjs
+            kestrel/artemis/build_story.py
+            output/audio/voice.mp3
+            output/audio/words.json
+          if-no-files-found: warn
