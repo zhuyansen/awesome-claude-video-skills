@@ -789,6 +789,16 @@
   "file": "SyedBahjat__claude-stickman-shorts.gif",
   "still": "SyedBahjat__claude-stickman-shorts.jpg"
  },
+ "Tao-of-Sailing/rea-video-free": {
+  "repo": "Tao-of-Sailing/rea-video-free",
+  "url": "https://raw.githubusercontent.com/Tao-of-Sailing/rea-video-free/HEAD/docs/editorial_original_showcase.gif",
+  "alt": "Original editorial showcase preview of Fourier epicycles and harmonic spectrum",
+  "score": 2.15,
+  "type": "image/gif",
+  "bytes": 1705519,
+  "file": "Tao-of-Sailing__rea-video-free.gif",
+  "still": "Tao-of-Sailing__rea-video-free.jpg"
+ },
  "Tejashmakwana/motionmaxxing": {
   "repo": "Tejashmakwana/motionmaxxing",
   "url": "https://raw.githubusercontent.com/Tejashmakwana/motionmaxxing/HEAD/docs/media/cluely-comparison.gif",
@@ -969,6 +979,16 @@
   "file": "actionow-ai__vvv.jpg",
   "still": "actionow-ai__vvv.jpg"
  },
+ "addsumtech/topic-to-video": {
+  "repo": "addsumtech/topic-to-video",
+  "url": "https://raw.githubusercontent.com/addsumtech/topic-to-video/HEAD/docs/assets/how-it-works.jpg",
+  "alt": "One sentence goes in; research, script, voice, design, build, sound and checks r",
+  "score": 1.25,
+  "type": "image/jpeg",
+  "bytes": 358335,
+  "file": "addsumtech__topic-to-video.jpg",
+  "still": "addsumtech__topic-to-video.jpg"
+ },
  "adunext/adu-motion-video": {
   "repo": "adunext/adu-motion-video",
   "url": "https://raw.githubusercontent.com/adunext/adu-motion-video/HEAD/assets/demos/02-B.gif",
@@ -988,6 +1008,16 @@
   "bytes": 642659,
   "file": "ahmdd4vd__MotionCraft.gif",
   "still": "ahmdd4vd__MotionCraft.jpg"
+ },
+ "aiwalakapil/awk-studio": {
+  "repo": "aiwalakapil/awk-studio",
+  "url": "https://raw.githubusercontent.com/aiwalakapil/awk-studio/HEAD/docs/hero.gif",
+  "alt": "Hindi + English word-highlight captions, then effects: checklist, ₹ counter and ",
+  "score": 0.5,
+  "type": "image/gif",
+  "bytes": 4538836,
+  "file": "aiwalakapil__awk-studio.jpg",
+  "still": "aiwalakapil__awk-studio.jpg"
  },
  "alchaincyf/huashu-art-motion": {
   "repo": "alchaincyf/huashu-art-motion",
@@ -2129,6 +2159,16 @@
   "file": "mahamsultana__polycast.gif",
   "still": "mahamsultana__polycast.jpg"
  },
+ "manfye/blender-film-making": {
+  "repo": "manfye/blender-film-making",
+  "url": "https://raw.githubusercontent.com/manfye/blender-film-making/HEAD/docs/media/ember_ring_sun.gif",
+  "alt": "Ember and the Ring Sun",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 1658389,
+  "file": "manfye__blender-film-making.gif",
+  "still": "manfye__blender-film-making.jpg"
+ },
  "manoletre/explainer-video": {
   "repo": "manoletre/explainer-video",
   "url": "https://raw.githubusercontent.com/manoletre/explainer-video/HEAD/docs/search.jpg",
@@ -2148,6 +2188,16 @@
   "bytes": 75993,
   "file": "memex-lab__product-launch-video-skill.jpg",
   "still": "memex-lab__product-launch-video-skill.jpg"
+ },
+ "michaelrubloff/splat-walkthrough": {
+  "repo": "michaelrubloff/splat-walkthrough",
+  "url": "https://raw.githubusercontent.com/michaelrubloff/splat-walkthrough/HEAD/media/graphics-passage.gif",
+  "alt": "Animated posters along a passage",
+  "score": 4.45,
+  "type": "image/gif",
+  "bytes": 2867873,
+  "file": "michaelrubloff__splat-walkthrough.jpg",
+  "still": "michaelrubloff__splat-walkthrough.jpg"
  },
  "miguelcotrinaia/claude-skills-shorts-animados": {
   "repo": "miguelcotrinaia/claude-skills-shorts-animados",
@@ -2749,6 +2799,16 @@
   "file": "wocha-xiaoli__video-shot-analysis-feishu.jpg",
   "still": "wocha-xiaoli__video-shot-analysis-feishu.jpg"
  },
+ "wzwailr/creating-explainer-videos-skill": {
+  "repo": "wzwailr/creating-explainer-videos-skill",
+  "url": "https://raw.githubusercontent.com/wzwailr/creating-explainer-videos-skill/main/docs/assets/showcase/s02e17-softmax-explanation.webp",
+  "alt": "Softmax 数值演算的真实生成画面",
+  "score": -0.25,
+  "type": "image/webp",
+  "bytes": 29286,
+  "file": "wzwailr__creating-explainer-videos-skill.jpg",
+  "still": "wzwailr__creating-explainer-videos-skill.jpg"
+ },
  "xwen111/kinetic-product-commercial": {
   "repo": "xwen111/kinetic-product-commercial",
   "url": "https://raw.githubusercontent.com/xwen111/kinetic-product-commercial/HEAD/assets/demo-cocacola.gif",
@@ -2788,6 +2848,16 @@
   "bytes": 137955,
   "file": "yerinsabraham__video-edit-skill.jpg",
   "still": "yerinsabraham__video-edit-skill.jpg"
+ },
+ "yigitozbahar/reels-motion-kit": {
+  "repo": "yigitozbahar/reels-motion-kit",
+  "url": "https://raw.githubusercontent.com/yigitozbahar/reels-motion-kit/HEAD/docs/apartment-p1-tr.gif",
+  "alt": "13 seconds of Apartman: the doorbell, the peephole, the neighbour with your key",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 1903598,
+  "file": "yigitozbahar__reels-motion-kit.gif",
+  "still": "yigitozbahar__reels-motion-kit.jpg"
  },
  "ymybxx/SoloMCN": {
   "repo": "ymybxx/SoloMCN",
