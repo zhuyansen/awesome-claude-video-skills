@@ -269,6 +269,16 @@
   "file": "AskEditor__video-skills.jpg",
   "still": "AskEditor__video-skills.jpg"
  },
+ "BaselAshraf81/celshorts": {
+  "repo": "BaselAshraf81/celshorts",
+  "url": "https://raw.githubusercontent.com/BaselAshraf81/celshorts/HEAD/docs/preview.webp",
+  "alt": "celshorts example: The Bell Seller, an 11 second test scene",
+  "score": 1.85,
+  "type": "image/webp",
+  "bytes": 2377400,
+  "file": "BaselAshraf81__celshorts.jpg",
+  "still": "BaselAshraf81__celshorts.jpg"
+ },
  "BetaVersionHQ/beta-version-blox-studio": {
   "repo": "BetaVersionHQ/beta-version-blox-studio",
   "url": "https://raw.githubusercontent.com/BetaVersionHQ/beta-version-blox-studio/HEAD/docs/gallery.png",
@@ -288,6 +298,16 @@
   "bytes": 1433192,
   "file": "BetaVersionHQ__beta-version-toon-studio.jpg",
   "still": "BetaVersionHQ__beta-version-toon-studio.jpg"
+ },
+ "Bruce-7/douyin-science-video": {
+  "repo": "Bruce-7/douyin-science-video",
+  "url": "https://raw.githubusercontent.com/Bruce-7/douyin-science-video/HEAD/demo/whiteboard-showcase.png",
+  "alt": "淡彩线描展示奉天殿和两方官印，说明北京和南京官署如何区分",
+  "score": -0.5,
+  "type": "image/png",
+  "bytes": 1016360,
+  "file": "Bruce-7__douyin-science-video.jpg",
+  "still": "Bruce-7__douyin-science-video.jpg"
  },
  "BusyBee3333/viral-video-edit-skills": {
   "repo": "BusyBee3333/viral-video-edit-skills",
@@ -1068,6 +1088,16 @@
   "bytes": 327786,
   "file": "artemiimillier__skill-multik.jpg",
   "still": "artemiimillier__skill-multik.jpg"
+ },
+ "artemnovitckii/claude-animation-skills": {
+  "repo": "artemnovitckii/claude-animation-skills",
+  "url": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/HEAD/docs/skills.jpg",
+  "alt": "The six skills, one frame each",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 201429,
+  "file": "artemnovitckii__claude-animation-skills.jpg",
+  "still": "artemnovitckii__claude-animation-skills.jpg"
  },
  "autoip/dreamfab": {
   "repo": "autoip/dreamfab",
@@ -2359,6 +2389,16 @@
   "file": "oxygenframe__oxframe-sdk.gif",
   "still": "oxygenframe__oxframe-sdk.jpg"
  },
+ "ozguryrr-design/map-shorts": {
+  "repo": "ozguryrr-design/map-shorts",
+  "url": "https://raw.githubusercontent.com/ozguryrr-design/map-shorts/HEAD/docs/media/macellan_frames.jpg",
+  "alt": "Macellan örnek kareler",
+  "score": 1.8,
+  "type": "image/jpeg",
+  "bytes": 249973,
+  "file": "ozguryrr-design__map-shorts.jpg",
+  "still": "ozguryrr-design__map-shorts.jpg"
+ },
  "patryk-penczek/ship-video": {
   "repo": "patryk-penczek/ship-video",
   "url": "https://raw.githubusercontent.com/patryk-penczek/ship-video/HEAD/docs/readme/real.webp",
@@ -2888,6 +2928,16 @@
   "bytes": 760459,
   "file": "yubraaj11__ffmpeg-mcp.jpg",
   "still": "yubraaj11__ffmpeg-mcp.jpg"
+ },
+ "zahT3/china": {
+  "repo": "zahT3/china",
+  "url": "https://raw.githubusercontent.com/zahT3/china/HEAD/docs/contact-sheet.jpg",
+  "alt": "《China》的 36 个镜头，每个镜头取中间一帧",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 564244,
+  "file": "zahT3__china.jpg",
+  "still": "zahT3__china.jpg"
  },
  "zakariaf/cinecode": {
   "repo": "zakariaf/cinecode",
