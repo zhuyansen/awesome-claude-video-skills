@@ -2209,6 +2209,16 @@
   "file": "manoletre__explainer-video.jpg",
   "still": "manoletre__explainer-video.jpg"
  },
+ "maxeffortyt/style-from-one-video": {
+  "repo": "maxeffortyt/style-from-one-video",
+  "url": "https://raw.githubusercontent.com/maxeffortyt/style-from-one-video/HEAD/examples/four-styles.jpg",
+  "alt": "Four animations Claude made, each from one reference video",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 215212,
+  "file": "maxeffortyt__style-from-one-video.jpg",
+  "still": "maxeffortyt__style-from-one-video.jpg"
+ },
  "memex-lab/product-launch-video-skill": {
   "repo": "memex-lab/product-launch-video-skill",
   "url": "https://img.youtube.com/vi/oX-KnoRbAM0/maxresdefault.jpg",
@@ -2778,6 +2788,16 @@
   "bytes": 1453401,
   "file": "trunghaiy__appshot.gif",
   "still": "trunghaiy__appshot.jpg"
+ },
+ "vaddisrinivas/framecraft": {
+  "repo": "vaddisrinivas/framecraft",
+  "url": "https://raw.githubusercontent.com/vaddisrinivas/framecraft/HEAD/output/framecraft-demo-preview.gif",
+  "alt": "framecraft demo",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 1719550,
+  "file": "vaddisrinivas__framecraft.gif",
+  "still": "vaddisrinivas__framecraft.jpg"
  },
  "vawe-hq/vawe": {
   "repo": "vawe-hq/vawe",
