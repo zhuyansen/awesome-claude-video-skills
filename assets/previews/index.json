@@ -149,6 +149,16 @@
   "file": "AgriciDaniel__claude-shorts.jpg",
   "still": "AgriciDaniel__claude-shorts.jpg"
  },
+ "Ahsuu27488/edit-recreator": {
+  "repo": "Ahsuu27488/edit-recreator",
+  "url": "https://raw.githubusercontent.com/Ahsuu27488/edit-recreator/HEAD/docs/demo.gif",
+  "alt": "Original edit (left) and the Remotion recreation (right), same footage",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 6169052,
+  "file": "Ahsuu27488__edit-recreator.gif",
+  "still": "Ahsuu27488__edit-recreator.jpg"
+ },
  "AlexAnsart/demo-studio": {
   "repo": "AlexAnsart/demo-studio",
   "url": "https://raw.githubusercontent.com/AlexAnsart/demo-studio/HEAD/docs/assets/hello-demo.gif",
@@ -408,6 +418,16 @@
   "bytes": 219072,
   "file": "EGSECDA__vocaloid-style-mv-pipeline.jpg",
   "still": "EGSECDA__vocaloid-style-mv-pipeline.jpg"
+ },
+ "EVEDensity/Density-video": {
+  "repo": "EVEDensity/Density-video",
+  "url": "https://raw.githubusercontent.com/EVEDensity/Density-video/HEAD/docs/demo/five-act-preview.jpg",
+  "alt": "Five frames from the 2026 demo, showing the letter mask, title impact, telemetry",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 46195,
+  "file": "EVEDensity__Density-video.jpg",
+  "still": "EVEDensity__Density-video.jpg"
  },
  "Fagan1024/smart-video-editor": {
   "repo": "Fagan1024/smart-video-editor",
@@ -869,6 +889,16 @@
   "file": "TurkiHassan__arabic-launch-video.jpg",
   "still": "TurkiHassan__arabic-launch-video.jpg"
  },
+ "WanessaCelys/claude-google-flow": {
+  "repo": "WanessaCelys/claude-google-flow",
+  "url": "https://raw.githubusercontent.com/WanessaCelys/claude-google-flow/HEAD/docs/exemplo-cena1.jpg",
+  "alt": "Florista cortando girassóis",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 100323,
+  "file": "WanessaCelys__claude-google-flow.jpg",
+  "still": "WanessaCelys__claude-google-flow.jpg"
+ },
  "WhiteTowerAI/cut-as-code": {
   "repo": "WhiteTowerAI/cut-as-code",
   "url": "https://img.youtube.com/vi/3yFPOC8kFxU/maxresdefault.jpg",
@@ -878,16 +908,6 @@
   "bytes": 28523,
   "file": "WhiteTowerAI__cut-as-code.jpg",
   "still": "WhiteTowerAI__cut-as-code.jpg"
- },
- "Win-Hao/music-mv": {
-  "repo": "Win-Hao/music-mv",
-  "url": "https://raw.githubusercontent.com/Win-Hao/music-mv/HEAD/docs/style-pixel.gif",
-  "alt": "像素游戏风",
-  "score": 4.65,
-  "type": "image/gif",
-  "bytes": 301877,
-  "file": "Win-Hao__music-mv.gif",
-  "still": "Win-Hao__music-mv.jpg"
  },
  "Xiangyu-CAS/rea-capcut": {
   "repo": "Xiangyu-CAS/rea-capcut",
@@ -1389,6 +1409,16 @@
   "file": "denyakortunov__family-travel-editor.jpg",
   "still": "denyakortunov__family-travel-editor.jpg"
  },
+ "designeraashish/skills": {
+  "repo": "designeraashish/skills",
+  "url": "https://raw.githubusercontent.com/designeraashish/skills/HEAD/assets/storyboard.png",
+  "alt": "Storyboard of the five acts of promo-teaser",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1449339,
+  "file": "designeraashish__skills.jpg",
+  "still": "designeraashish__skills.jpg"
+ },
  "diffusionstudio/lottie": {
   "repo": "diffusionstudio/lottie",
   "url": "https://raw.githubusercontent.com/diffusionstudio/lottie/HEAD/assets/demo-1.gif",
@@ -1878,16 +1908,6 @@
   "bytes": 4130435,
   "file": "iart-ai__motion-design-skills.gif",
   "still": "iart-ai__motion-design-skills.jpg"
- },
- "iart-ai/motion-skills": {
-  "repo": "iart-ai/motion-skills",
-  "url": "https://raw.githubusercontent.com/iart-ai/motion-skills/HEAD/showcase.gif",
-  "alt": "Motion Graphics Skills for AI Coding Agents — animated showcase",
-  "score": 5.0,
-  "type": "image/gif",
-  "bytes": 3651648,
-  "file": "iart-ai__motion-skills.gif",
-  "still": "iart-ai__motion-skills.jpg"
  },
  "iart-ai/text-message-video-skills": {
   "repo": "iart-ai/text-message-video-skills",
