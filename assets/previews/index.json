@@ -49,6 +49,16 @@
   "file": "124zhe__xigua-msvideo-skill.jpg",
   "still": "124zhe__xigua-msvideo-skill.jpg"
  },
+ "29Sandesh/antigravity-animated-shorts": {
+  "repo": "29Sandesh/antigravity-animated-shorts",
+  "url": "https://raw.githubusercontent.com/29Sandesh/antigravity-animated-shorts/HEAD/docs/demo/bridge-preview.gif",
+  "alt": "Preview of The Bridge That Fell for a Song 60s short (click to watch with sound)",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 8959151,
+  "file": "29Sandesh__antigravity-animated-shorts.jpg",
+  "still": "29Sandesh__antigravity-animated-shorts.jpg"
+ },
  "2boysfromtown/hyperframes-motion": {
   "repo": "2boysfromtown/hyperframes-motion",
   "url": "https://raw.githubusercontent.com/2boysfromtown/hyperframes-motion/HEAD/media/cover.png",
@@ -469,16 +479,6 @@
   "file": "FireRedTeam__FireRed-OpenStoryline.jpg",
   "still": "FireRedTeam__FireRed-OpenStoryline.jpg"
  },
- "Hainrixz/motion-architect": {
-  "repo": "Hainrixz/motion-architect",
-  "url": "https://raw.githubusercontent.com/Hainrixz/motion-architect/HEAD/docs/demo.gif",
-  "alt": "Demo renderizada con Motion Architect",
-  "score": 2.25,
-  "type": "image/gif",
-  "bytes": 2647575,
-  "file": "Hainrixz__motion-architect.gif",
-  "still": "Hainrixz__motion-architect.jpg"
- },
  "IskakovDamir/apple-motion": {
   "repo": "IskakovDamir/apple-motion",
   "url": "https://raw.githubusercontent.com/IskakovDamir/apple-motion/HEAD/docs/demo.gif",
@@ -638,6 +638,16 @@
   "bytes": 2088950,
   "file": "Matteoikarieth96__whiteboard-video-skill.gif",
   "still": "Matteoikarieth96__whiteboard-video-skill.jpg"
+ },
+ "Melvynx/video-agent-skills": {
+  "repo": "Melvynx/video-agent-skills",
+  "url": "https://raw.githubusercontent.com/Melvynx/video-agent-skills/HEAD/assets/default-render.png",
+  "alt": "The default edit: split screen, boards on paper, captions on the seam, comment C",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1452354,
+  "file": "Melvynx__video-agent-skills.jpg",
+  "still": "Melvynx__video-agent-skills.jpg"
  },
  "Moessif/code-video-showcase": {
   "repo": "Moessif/code-video-showcase",
@@ -2699,6 +2709,26 @@
   "file": "soundza__soundkit.jpg",
   "still": "soundza__soundkit.jpg"
  },
+ "soyenriquerocha/motion-architect": {
+  "repo": "soyenriquerocha/motion-architect",
+  "url": "https://raw.githubusercontent.com/soyenriquerocha/motion-architect/HEAD/docs/demo.gif",
+  "alt": "Demo renderizada con Motion Architect",
+  "score": 2.25,
+  "type": "image/gif",
+  "bytes": 2647575,
+  "file": "soyenriquerocha__motion-architect.gif",
+  "still": "soyenriquerocha__motion-architect.jpg"
+ },
+ "sravinp-art/Repo2Reels": {
+  "repo": "sravinp-art/Repo2Reels",
+  "url": "https://raw.githubusercontent.com/sravinp-art/Repo2Reels/HEAD/media/covers.jpg",
+  "alt": "The covers of all ten reels in the Keyva example",
+  "score": -0.75,
+  "type": "image/jpeg",
+  "bytes": 179642,
+  "file": "sravinp-art__Repo2Reels.jpg",
+  "still": "sravinp-art__Repo2Reels.jpg"
+ },
  "srvjha/reel-animated-explainer": {
   "repo": "srvjha/reel-animated-explainer",
   "url": "https://raw.githubusercontent.com/srvjha/reel-animated-explainer/HEAD/demo/reel-rag-chunking.gif",
@@ -2728,6 +2758,16 @@
   "bytes": 127617,
   "file": "sub-level__marketing-videos.jpg",
   "still": "sub-level__marketing-videos.jpg"
+ },
+ "subbieworld/launch-film-skill": {
+  "repo": "subbieworld/launch-film-skill",
+  "url": "https://raw.githubusercontent.com/subbieworld/launch-film-skill/HEAD/docs/hook.gif",
+  "alt": "The first six seconds of the App Shells launch film",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 4714509,
+  "file": "subbieworld__launch-film-skill.jpg",
+  "still": "subbieworld__launch-film-skill.jpg"
  },
  "sudadom/arabic-motion-graphics-skill": {
   "repo": "sudadom/arabic-motion-graphics-skill",
@@ -2938,6 +2978,16 @@
   "bytes": 1903598,
   "file": "yigitozbahar__reels-motion-kit.gif",
   "still": "yigitozbahar__reels-motion-kit.jpg"
+ },
+ "yihui-dev/skillry-skills": {
+  "repo": "yihui-dev/skillry-skills",
+  "url": "https://media.skillry.dev/skillry-skills/bs-creatormotion-type-title-takeover/preview.1109efc91883.webp",
+  "alt": "Title Scene Takeover",
+  "score": 1.75,
+  "type": "image/webp",
+  "bytes": 83056,
+  "file": "yihui-dev__skillry-skills.jpg",
+  "still": "yihui-dev__skillry-skills.jpg"
  },
  "ymybxx/SoloMCN": {
   "repo": "ymybxx/SoloMCN",
