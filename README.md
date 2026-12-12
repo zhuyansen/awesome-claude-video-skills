@@ -607,6 +607,7 @@ Projects whose README says they were built with the model.
 | [kyleherbel/Longplay](https://github.com/kyleherbel/Longplay) | 5 | Long-form AI video editor: drop in a raw talking-head recording, get a tightly cut, motion-designed, phone-ready YouTube video. Claude Code + Remotio… | [SAFE](https://agentskillshub.top/skill/kyleherbel/Longplay/) |
 | [mrsanguo/animated-video-workflow](https://github.com/mrsanguo/animated-video-workflow) | 5 | Subject-aware Agent Skill for mixed live-action and animated video workflows. | [SAFE](https://agentskillshub.top/skill/mrsanguo/animated-video-workflow/) |
 | [shasshhaank/ClipIt](https://github.com/shasshhaank/ClipIt) | 5 | ClipIt: a Claude skill that turns long videos into short-form clips and clean, beat-synced fan edits (9:16) | [SAFE](https://agentskillshub.top/skill/shasshhaank/ClipIt/) |
+| [brajendrak00068/agentic-ai-video-production](https://github.com/brajendrak00068/agentic-ai-video-production) | 5 | Levea AI Video Editor: Claude Code plugin, 16 agent skills, and hosted MCP server (`https://api.livecore.ai/api/v1/misc/mcp`) for viral clips, 200+ animated caption templates, 9:16 speaker reframing, B-roll, After Effects motion graphics & 3D rigs, and cloud MP4 export. | *pending* |
 
 <a id="type-shorts"></a>
 ## 📱 Shorts & social
