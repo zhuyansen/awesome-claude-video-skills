@@ -175,6 +175,7 @@ authors and stay under the license of the project they come from. To have one re
 | `kelano86__desktop-kit.jpg` | [kelano86/desktop-kit](https://github.com/kelano86/desktop-kit) | MIT | [source](https://raw.githubusercontent.com/kelano86/desktop-kit/HEAD/docs/demo.jpg) |
 | `Kianzzz__xilo-opus-video.jpg` | [Kianzzz/xilo-opus-video](https://github.com/Kianzzz/xilo-opus-video) | MIT | [source](https://raw.githubusercontent.com/Kianzzz/xilo-opus-video/HEAD/examples/plan-a-ui.png) |
 | `Kimeur__motion-launch-videos.gif` | [Kimeur/motion-launch-videos](https://github.com/Kimeur/motion-launch-videos) | MIT | [source](https://raw.githubusercontent.com/Kimeur/motion-launch-videos/HEAD/examples/crux-launch/preview.gif) |
+| `kirasvg__cutctl.gif` | [kirasvg/cutctl](https://github.com/kirasvg/cutctl) | Apache-2.0 | [source](https://raw.githubusercontent.com/kirasvg/cutctl/HEAD/docs/demo.gif) |
 | `klsoen__opus-js-animations.jpg` | [klsoen/opus-js-animations](https://github.com/klsoen/opus-js-animations) | MIT | [source](https://raw.githubusercontent.com/klsoen/opus-js-animations/HEAD/docs/shaml-opening-2.8s.gif) |
 | `krisyangdev__motionboard.gif` | [krisyangdev/motionboard](https://github.com/krisyangdev/motionboard) | MIT | [source](https://raw.githubusercontent.com/krisyangdev/motionboard/HEAD/assets/readme/film.gif) |
 | `kvrancic__cutroom.gif` | [kvrancic/cutroom](https://github.com/kvrancic/cutroom) | MIT | [source](https://raw.githubusercontent.com/kvrancic/cutroom/HEAD/docs/media/demo.gif) |

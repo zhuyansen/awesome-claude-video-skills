@@ -2119,6 +2119,16 @@
   "file": "kelano86__desktop-kit.jpg",
   "still": "kelano86__desktop-kit.jpg"
  },
+ "kirasvg/cutctl": {
+  "repo": "kirasvg/cutctl",
+  "url": "https://raw.githubusercontent.com/kirasvg/cutctl/HEAD/docs/demo.gif",
+  "alt": "An agent runs cutctl demo, the critic checks the render, a wrong edit comes back",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 1105181,
+  "file": "kirasvg__cutctl.gif",
+  "still": "kirasvg__cutctl.jpg"
+ },
  "klsoen/opus-js-animations": {
   "repo": "klsoen/opus-js-animations",
   "url": "https://raw.githubusercontent.com/klsoen/opus-js-animations/HEAD/docs/shaml-opening-2.8s.gif",
