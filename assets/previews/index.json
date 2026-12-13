@@ -749,6 +749,16 @@
   "file": "PHANTOMTONYT__motion-design-skills.gif",
   "still": "PHANTOMTONYT__motion-design-skills.jpg"
  },
+ "Phantom-Con-Artist/unparalleled-motion-design": {
+  "repo": "Phantom-Con-Artist/unparalleled-motion-design",
+  "url": "https://raw.githubusercontent.com/Phantom-Con-Artist/unparalleled-motion-design/media/sett-film.gif",
+  "alt": "The whole film, looping",
+  "score": 4.75,
+  "type": "image/gif",
+  "bytes": 5816235,
+  "file": "Phantom-Con-Artist__unparalleled-motion-design.gif",
+  "still": "Phantom-Con-Artist__unparalleled-motion-design.jpg"
+ },
  "Rain-dust/paper-vinyl": {
   "repo": "Rain-dust/paper-vinyl",
   "url": "https://raw.githubusercontent.com/Rain-dust/paper-vinyl/HEAD/docs/sidewalk-groove.jpg",
@@ -928,6 +938,16 @@
   "bytes": 28523,
   "file": "WhiteTowerAI__cut-as-code.jpg",
   "still": "WhiteTowerAI__cut-as-code.jpg"
+ },
+ "WinkLore/cartoon-shorts-kit": {
+  "repo": "WinkLore/cartoon-shorts-kit",
+  "url": "https://raw.githubusercontent.com/WinkLore/cartoon-shorts-kit/HEAD/docs/example_still.jpg",
+  "alt": "The example scene, frame 120 at 540x960",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 150250,
+  "file": "WinkLore__cartoon-shorts-kit.jpg",
+  "still": "WinkLore__cartoon-shorts-kit.jpg"
  },
  "Xiangyu-CAS/rea-capcut": {
   "repo": "Xiangyu-CAS/rea-capcut",
@@ -2099,6 +2119,16 @@
   "file": "kajisho5__remotion-ffmpeg-skill.gif",
   "still": "kajisho5__remotion-ffmpeg-skill.jpg"
  },
+ "kaomei/explainer-video": {
+  "repo": "kaomei/explainer-video",
+  "url": "https://kaomei.github.io/explainer-video/cards/macbook-3d-showcase.webp",
+  "alt": "Titanium Laptop Reveal",
+  "score": 1.4,
+  "type": "image/webp",
+  "bytes": 268336,
+  "file": "kaomei__explainer-video.jpg",
+  "still": "kaomei__explainer-video.jpg"
+ },
  "kaomei/stickman-video-director": {
   "repo": "kaomei/stickman-video-director",
   "url": "https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif",
@@ -2219,6 +2249,16 @@
   "file": "lisamsung__agent-meme-forge.gif",
   "still": "lisamsung__agent-meme-forge.jpg"
  },
+ "lumtekvn/lumreels": {
+  "repo": "lumtekvn/lumreels",
+  "url": "https://raw.githubusercontent.com/lumtekvn/lumreels/HEAD/docs/img/readme/demo.webp",
+  "alt": "Six videos made with LumReels: black hole, ten materials, risograph poster, nacr",
+  "score": 1.75,
+  "type": "image/webp",
+  "bytes": 2661132,
+  "file": "lumtekvn__lumreels.jpg",
+  "still": "lumtekvn__lumreels.jpg"
+ },
  "mad-helpers/motion-harness": {
   "repo": "mad-helpers/motion-harness",
   "url": "https://raw.githubusercontent.com/mad-helpers/motion-harness/HEAD/snapshots/contact-sheet.jpg",
@@ -2268,6 +2308,26 @@
   "bytes": 46787,
   "file": "manoletre__explainer-video.jpg",
   "still": "manoletre__explainer-video.jpg"
+ },
+ "maobao-ai/banana3-25d-parallax": {
+  "repo": "maobao-ai/banana3-25d-parallax",
+  "url": "https://raw.githubusercontent.com/maobao-ai/banana3-25d-parallax/HEAD/assets/showcase_promo.png",
+  "alt": "2.5D 宣传效果预览",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 1397612,
+  "file": "maobao-ai__banana3-25d-parallax.jpg",
+  "still": "maobao-ai__banana3-25d-parallax.jpg"
+ },
+ "maobao-ai/banana3-3d-poster": {
+  "repo": "maobao-ai/banana3-3d-poster",
+  "url": "https://raw.githubusercontent.com/maobao-ai/banana3-3d-poster/HEAD/assets/showcase_trio.png",
+  "alt": "4 大商业品类 3D 空间文字动态海报实拍展示",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 1250951,
+  "file": "maobao-ai__banana3-3d-poster.jpg",
+  "still": "maobao-ai__banana3-3d-poster.jpg"
  },
  "maxeffortyt/style-from-one-video": {
   "repo": "maxeffortyt/style-from-one-video",
@@ -2439,6 +2499,16 @@
   "file": "ocepkejepintu-droid__claude-launch.gif",
   "still": "ocepkejepintu-droid__claude-launch.jpg"
  },
+ "omnieditxstudio-IT/antigravity-animation-skill": {
+  "repo": "omnieditxstudio-IT/antigravity-animation-skill",
+  "url": "https://raw.githubusercontent.com/omnieditxstudio-IT/antigravity-animation-skill/HEAD/docs/showcase/demo2_preview.gif",
+  "alt": "2 AM Cringe 60s Preview",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 5671985,
+  "file": "omnieditxstudio-IT__antigravity-animation-skill.jpg",
+  "still": "omnieditxstudio-IT__antigravity-animation-skill.jpg"
+ },
  "ops120/video-recap-skills-plus": {
   "repo": "ops120/video-recap-skills-plus",
   "url": "https://raw.githubusercontent.com/ops120/video-recap-skills-plus/HEAD/docs/jianying-export.png",
@@ -2609,6 +2679,16 @@
   "file": "revfactory__showreel.gif",
   "still": "revfactory__showreel.jpg"
  },
+ "riponcm/CharAI": {
+  "repo": "riponcm/CharAI",
+  "url": "https://raw.githubusercontent.com/riponcm/CharAI/HEAD/media/talk-voice.webp",
+  "alt": "A voiced talking scene",
+  "score": 1.1,
+  "type": "image/webp",
+  "bytes": 1142826,
+  "file": "riponcm__CharAI.jpg",
+  "still": "riponcm__CharAI.jpg"
+ },
  "rjmahesh/ui-redline-walkthrough": {
   "repo": "rjmahesh/ui-redline-walkthrough",
   "url": "https://raw.githubusercontent.com/rjmahesh/ui-redline-walkthrough/HEAD/examples/chat-response-redesign-preview.png",
@@ -2618,6 +2698,16 @@
   "bytes": 165166,
   "file": "rjmahesh__ui-redline-walkthrough.jpg",
   "still": "rjmahesh__ui-redline-walkthrough.jpg"
+ },
+ "rkstory1/shortcast": {
+  "repo": "rkstory1/shortcast",
+  "url": "https://raw.githubusercontent.com/rkstory1/shortcast/HEAD/docs/demo.jpg",
+  "alt": "Six frames from the demo short, The Cabbage Trick",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 220175,
+  "file": "rkstory1__shortcast.jpg",
+  "still": "rkstory1__shortcast.jpg"
  },
  "rock3r/cav": {
   "repo": "rock3r/cav",
@@ -2658,6 +2748,16 @@
   "bytes": 1238869,
   "file": "samuelstroschein__opus-video-generator.jpg",
   "still": "samuelstroschein__opus-video-generator.jpg"
+ },
+ "satyaxbt/reel-skills": {
+  "repo": "satyaxbt/reel-skills",
+  "url": "https://raw.githubusercontent.com/satyaxbt/reel-skills/HEAD/styles/data-and-charts/bar-race/thumb.jpg",
+  "alt": "Bar chart race",
+  "score": 1.95,
+  "type": "image/jpeg",
+  "bytes": 29746,
+  "file": "satyaxbt__reel-skills.jpg",
+  "still": "satyaxbt__reel-skills.jpg"
  },
  "sepi2p/research-explainer-skill": {
   "repo": "sepi2p/research-explainer-skill",
