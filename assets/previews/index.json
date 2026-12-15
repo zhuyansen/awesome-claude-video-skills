@@ -69,6 +69,16 @@
   "file": "2boysfromtown__hyperframes-motion.jpg",
   "still": "2boysfromtown__hyperframes-motion.jpg"
  },
+ "51bodila/chatgpt-launch-video": {
+  "repo": "51bodila/chatgpt-launch-video",
+  "url": "https://raw.githubusercontent.com/51bodila/chatgpt-launch-video/HEAD/media/studio-poster.jpg",
+  "alt": "Watch a 20 s launch video for this repo, made with the repo",
+  "score": 1.95,
+  "type": "image/jpeg",
+  "bytes": 81553,
+  "file": "51bodila__chatgpt-launch-video.jpg",
+  "still": "51bodila__chatgpt-launch-video.jpg"
+ },
  "8533502-dev/deepseek-opus-motion-skill": {
   "repo": "8533502-dev/deepseek-opus-motion-skill",
   "url": "https://raw.githubusercontent.com/8533502-dev/deepseek-opus-motion-skill/HEAD/docs/media/images/qingshan-side-by-side.gif",
@@ -1079,6 +1089,16 @@
   "file": "adunext__adu-motion-video.gif",
   "still": "adunext__adu-motion-video.jpg"
  },
+ "aedev-tools/adobe-agent-skills": {
+  "repo": "aedev-tools/adobe-agent-skills",
+  "url": "https://raw.githubusercontent.com/aedev-tools/adobe-agent-skills/HEAD/assets/demo.gif",
+  "alt": "AE Skills Demo",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 2125814,
+  "file": "aedev-tools__adobe-agent-skills.gif",
+  "still": "aedev-tools__adobe-agent-skills.jpg"
+ },
  "ahmdd4vd/MotionCraft": {
   "repo": "ahmdd4vd/MotionCraft",
   "url": "https://raw.githubusercontent.com/ahmdd4vd/MotionCraft/HEAD/media/pi-v2-loop.gif",
@@ -1148,16 +1168,6 @@
   "bytes": 327786,
   "file": "artemiimillier__skill-multik.jpg",
   "still": "artemiimillier__skill-multik.jpg"
- },
- "artemnovitckii/claude-animation-skills": {
-  "repo": "artemnovitckii/claude-animation-skills",
-  "url": "https://raw.githubusercontent.com/artemnovitckii/claude-animation-skills/HEAD/docs/skills.jpg",
-  "alt": "The six skills, one frame each",
-  "score": 2.0,
-  "type": "image/jpeg",
-  "bytes": 201429,
-  "file": "artemnovitckii__claude-animation-skills.jpg",
-  "still": "artemnovitckii__claude-animation-skills.jpg"
  },
  "autoip/dreamfab": {
   "repo": "autoip/dreamfab",
@@ -2119,26 +2129,6 @@
   "file": "kajisho5__remotion-ffmpeg-skill.gif",
   "still": "kajisho5__remotion-ffmpeg-skill.jpg"
  },
- "kaomei/explainer-video": {
-  "repo": "kaomei/explainer-video",
-  "url": "https://kaomei.github.io/explainer-video/cards/macbook-3d-showcase.webp",
-  "alt": "Titanium Laptop Reveal",
-  "score": 1.4,
-  "type": "image/webp",
-  "bytes": 268336,
-  "file": "kaomei__explainer-video.jpg",
-  "still": "kaomei__explainer-video.jpg"
- },
- "kaomei/stickman-video-director": {
-  "repo": "kaomei/stickman-video-director",
-  "url": "https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/dark-theme-demo.gif",
-  "alt": "Classic black-and-white stickman animation: white lines on black for dynamic exp",
-  "score": 4.9,
-  "type": "image/gif",
-  "bytes": 2008500,
-  "file": "kaomei__stickman-video-director.gif",
-  "still": "kaomei__stickman-video-director.jpg"
- },
  "kelano86/desktop-kit": {
   "repo": "kelano86/desktop-kit",
   "url": "https://raw.githubusercontent.com/kelano86/desktop-kit/HEAD/docs/demo.jpg",
@@ -2288,6 +2278,16 @@
   "bytes": 4534820,
   "file": "mahamsultana__polycast.gif",
   "still": "mahamsultana__polycast.jpg"
+ },
+ "make-pictures/make-pictures-studio": {
+  "repo": "make-pictures/make-pictures-studio",
+  "url": "https://raw.githubusercontent.com/make-pictures/make-pictures-studio/HEAD/docs/showcase/showreel-preview.gif",
+  "alt": "make.pictures 49s Showreel — One Page, Five Worlds: Tactile 3D, 2D Product Flow,",
+  "score": 2.2,
+  "type": "image/gif",
+  "bytes": 4202803,
+  "file": "make-pictures__make-pictures-studio.gif",
+  "still": "make-pictures__make-pictures-studio.jpg"
  },
  "manfye/blender-film-making": {
   "repo": "manfye/blender-film-making",
