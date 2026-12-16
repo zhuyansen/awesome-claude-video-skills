@@ -1489,6 +1489,16 @@
   "file": "dillydog580__animate-roblox-characters.gif",
   "still": "dillydog580__animate-roblox-characters.jpg"
  },
+ "doorlessai/explainer-video": {
+  "repo": "doorlessai/explainer-video",
+  "url": "https://doorlessai.github.io/explainer-video/cards/fern-3d-crime-room.webp",
+  "alt": "3D Isometric Crime Scene",
+  "score": 1.45,
+  "type": "image/webp",
+  "bytes": 740318,
+  "file": "doorlessai__explainer-video.jpg",
+  "still": "doorlessai__explainer-video.jpg"
+ },
  "dovudhusan/viral-hook-reels-skill": {
   "repo": "dovudhusan/viral-hook-reels-skill",
   "url": "https://raw.githubusercontent.com/dovudhusan/viral-hook-reels-skill/HEAD/examples/1-the-cut.gif",
@@ -2199,6 +2209,16 @@
   "file": "lazypay__Archscribe.gif",
   "still": "lazypay__Archscribe.jpg"
  },
+ "lcspaiva87/claude-svg-animation-skill": {
+  "repo": "lcspaiva87/claude-svg-animation-skill",
+  "url": "https://raw.githubusercontent.com/lcspaiva87/claude-svg-animation-skill/HEAD/samples/cartaz.jpg",
+  "alt": "Vintage poster",
+  "score": 1.2,
+  "type": "image/jpeg",
+  "bytes": 126958,
+  "file": "lcspaiva87__claude-svg-animation-skill.jpg",
+  "still": "lcspaiva87__claude-svg-animation-skill.jpg"
+ },
  "ledbetterljoshua/functional-emotions-video": {
   "repo": "ledbetterljoshua/functional-emotions-video",
   "url": "https://raw.githubusercontent.com/ledbetterljoshua/functional-emotions-video/HEAD/docs/lake-face.jpg",
@@ -2739,6 +2759,16 @@
   "file": "rocksstarcode__hyperframes-video-polish.gif",
   "still": "rocksstarcode__hyperframes-video-polish.jpg"
  },
+ "rosasynthesiz/claude-animation-studio": {
+  "repo": "rosasynthesiz/claude-animation-studio",
+  "url": "https://raw.githubusercontent.com/rosasynthesiz/claude-animation-studio/HEAD/assets/what-it-can-do.png",
+  "alt": "Six jobs, one run: write, animate, voice, time, mix, check",
+  "score": -0.25,
+  "type": "image/png",
+  "bytes": 1229397,
+  "file": "rosasynthesiz__claude-animation-studio.jpg",
+  "still": "rosasynthesiz__claude-animation-studio.jpg"
+ },
  "samuelstroschein/opus-video-generator": {
   "repo": "samuelstroschein/opus-video-generator",
   "url": "https://raw.githubusercontent.com/samuelstroschein/opus-video-generator/HEAD/docs/assets/screenshot.png",
@@ -2758,6 +2788,16 @@
   "bytes": 29746,
   "file": "satyaxbt__reel-skills.jpg",
   "still": "satyaxbt__reel-skills.jpg"
+ },
+ "sb-dev/video-production-skills": {
+  "repo": "sb-dev/video-production-skills",
+  "url": "https://raw.githubusercontent.com/sb-dev/video-production-skills/HEAD/examples/level-1-midnight-espresso/preview.gif",
+  "alt": "Midnight Espresso",
+  "score": 4.85,
+  "type": "image/gif",
+  "bytes": 2426185,
+  "file": "sb-dev__video-production-skills.gif",
+  "still": "sb-dev__video-production-skills.jpg"
  },
  "sepi2p/research-explainer-skill": {
   "repo": "sepi2p/research-explainer-skill",
