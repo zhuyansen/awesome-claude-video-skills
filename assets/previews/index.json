@@ -89,16 +89,6 @@
   "file": "8533502-dev__deepseek-opus-motion-skill.gif",
   "still": "8533502-dev__deepseek-opus-motion-skill.jpg"
  },
- "AIPMAndy/Andy-Video-Skill": {
-  "repo": "AIPMAndy/Andy-Video-Skill",
-  "url": "https://raw.githubusercontent.com/AIPMAndy/Andy-Video-Skill/HEAD/showcase/assets/images/killer-feature-manim.png",
-  "alt": "Manim output frame — Directors Cut",
-  "score": 1.65,
-  "type": "image/png",
-  "bytes": 807116,
-  "file": "AIPMAndy__Andy-Video-Skill.jpg",
-  "still": "AIPMAndy__Andy-Video-Skill.jpg"
- },
  "Aaryan-Kapoor/video-production-skill": {
   "repo": "Aaryan-Kapoor/video-production-skill",
   "url": "https://raw.githubusercontent.com/Aaryan-Kapoor/video-production-skill/HEAD/examples/generated/papers/clawmark-living-world-benchmark/exports/clawmark_showcase_preview.gif",
@@ -599,6 +589,16 @@
   "file": "Liamrjohnston__remotion-motion-graphics-skill.gif",
   "still": "Liamrjohnston__remotion-motion-graphics-skill.jpg"
  },
+ "Liamrjohnston/shotlist": {
+  "repo": "Liamrjohnston/shotlist",
+  "url": "https://raw.githubusercontent.com/Liamrjohnston/shotlist/HEAD/previews/FilmStrip.gif",
+  "alt": "Film Strip",
+  "score": 4.4,
+  "type": "image/gif",
+  "bytes": 2430258,
+  "file": "Liamrjohnston__shotlist.jpg",
+  "still": "Liamrjohnston__shotlist.jpg"
+ },
  "LordVayron/video-factory": {
   "repo": "LordVayron/video-factory",
   "url": "https://raw.githubusercontent.com/LordVayron/video-factory/HEAD/docs/media/hero.jpg",
@@ -668,6 +668,16 @@
   "bytes": 1452354,
   "file": "Melvynx__video-agent-skills.jpg",
   "still": "Melvynx__video-agent-skills.jpg"
+ },
+ "Mocdew/ai-clipper": {
+  "repo": "Mocdew/ai-clipper",
+  "url": "https://raw.githubusercontent.com/Mocdew/ai-clipper/HEAD/assets/demo.gif",
+  "alt": "Clipsmith demo: one command turns a long video into captioned vertical clips",
+  "score": 4.7,
+  "type": "image/gif",
+  "bytes": 5983835,
+  "file": "Mocdew__ai-clipper.gif",
+  "still": "Mocdew__ai-clipper.jpg"
  },
  "Moessif/code-video-showcase": {
   "repo": "Moessif/code-video-showcase",
@@ -1369,16 +1379,6 @@
   "file": "crimeacs__product-demo-director.gif",
   "still": "crimeacs__product-demo-director.jpg"
  },
- "cumalibilgic/cinematic-3d-video": {
-  "repo": "cumalibilgic/cinematic-3d-video",
-  "url": "https://raw.githubusercontent.com/cumalibilgic/cinematic-3d-video/HEAD/examples/title-reveal/preview.gif",
-  "alt": "Logo and title reveal",
-  "score": 5.0,
-  "type": "image/gif",
-  "bytes": 695844,
-  "file": "cumalibilgic__cinematic-3d-video.gif",
-  "still": "cumalibilgic__cinematic-3d-video.jpg"
- },
  "cymcymcymcym/notes-to-video": {
   "repo": "cymcymcymcym/notes-to-video",
   "url": "https://raw.githubusercontent.com/cymcymcymcym/notes-to-video/HEAD/docs/teaser.gif",
@@ -1488,6 +1488,16 @@
   "bytes": 1137071,
   "file": "dillydog580__animate-roblox-characters.gif",
   "still": "dillydog580__animate-roblox-characters.jpg"
+ },
+ "djovanovski/framed": {
+  "repo": "djovanovski/framed",
+  "url": "https://raw.githubusercontent.com/djovanovski/framed/HEAD/assets/app-preview.webp",
+  "alt": "The App Store preview. Each screen of the app fills the picture with its line on",
+  "score": 1.6,
+  "type": "image/webp",
+  "bytes": 3038110,
+  "file": "djovanovski__framed.jpg",
+  "still": "djovanovski__framed.jpg"
  },
  "doorlessai/explainer-video": {
   "repo": "doorlessai/explainer-video",
@@ -2149,6 +2159,16 @@
   "file": "kelano86__desktop-kit.jpg",
   "still": "kelano86__desktop-kit.jpg"
  },
+ "kenimo49/opencut-mcp": {
+  "repo": "kenimo49/opencut-mcp",
+  "url": "https://raw.githubusercontent.com/kenimo49/opencut-mcp/HEAD/docs/demo.gif",
+  "alt": "opencut-mcp demo (12 second GIF fallback)",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 1066886,
+  "file": "kenimo49__opencut-mcp.gif",
+  "still": "kenimo49__opencut-mcp.jpg"
+ },
  "kirasvg/cutctl": {
   "repo": "kirasvg/cutctl",
   "url": "https://raw.githubusercontent.com/kirasvg/cutctl/HEAD/docs/demo.gif",
@@ -2529,6 +2549,16 @@
   "file": "omnieditxstudio-IT__antigravity-animation-skill.jpg",
   "still": "omnieditxstudio-IT__antigravity-animation-skill.jpg"
  },
+ "openclips/skills": {
+  "repo": "openclips/skills",
+  "url": "https://raw.githubusercontent.com/openclips/skills/HEAD/packs/styles/saas-product-demo/moodboard/ref-01-studio-presenter.jpg",
+  "alt": "SaaS Product Demo",
+  "score": 1.6,
+  "type": "image/jpeg",
+  "bytes": 323235,
+  "file": "openclips__skills.jpg",
+  "still": "openclips__skills.jpg"
+ },
  "ops120/video-recap-skills-plus": {
   "repo": "ops120/video-recap-skills-plus",
   "url": "https://raw.githubusercontent.com/ops120/video-recap-skills-plus/HEAD/docs/jianying-export.png",
@@ -2799,6 +2829,16 @@
   "file": "sb-dev__video-production-skills.gif",
   "still": "sb-dev__video-production-skills.jpg"
  },
+ "seeyouintokyo/science-video-skill": {
+  "repo": "seeyouintokyo/science-video-skill",
+  "url": "https://raw.githubusercontent.com/seeyouintokyo/science-video-skill/main/assets/moon-full.gif",
+  "alt": "示例成片：月亮为什么有阴晴圆缺",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 1262473,
+  "file": "seeyouintokyo__science-video-skill.gif",
+  "still": "seeyouintokyo__science-video-skill.jpg"
+ },
  "sepi2p/research-explainer-skill": {
   "repo": "sepi2p/research-explainer-skill",
   "url": "https://raw.githubusercontent.com/sepi2p/research-explainer-skill/HEAD/docs/net_en.png",
@@ -2998,6 +3038,16 @@
   "bytes": 6280296,
   "file": "timscheuerai__launch-video-kit.gif",
   "still": "timscheuerai__launch-video-kit.jpg"
+ },
+ "tjxj/z-motion-video": {
+  "repo": "tjxj/z-motion-video",
+  "url": "https://raw.githubusercontent.com/tjxj/z-motion-video/HEAD/docs/gallery/demo.gif",
+  "alt": "漫画分镜、电影胶片、孔版印刷、杂志瓷蓝、地铁导视、撞色海报 6 套风格各自示范稿的开头几页，3 列 2 行同时播放，每页只保留第一句口播",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 4116413,
+  "file": "tjxj__z-motion-video.gif",
+  "still": "tjxj__z-motion-video.jpg"
  },
  "tmoody1973/pasteup": {
   "repo": "tmoody1973/pasteup",
