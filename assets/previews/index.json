@@ -509,6 +509,16 @@
   "file": "JDhruv14__line-art-animation.gif",
   "still": "JDhruv14__line-art-animation.jpg"
  },
+ "Jackywxsz/motioncool": {
+  "repo": "Jackywxsz/motioncool",
+  "url": "https://raw.githubusercontent.com/Jackywxsz/motioncool/HEAD/assets/readme/preview-reel.gif",
+  "alt": "1080p 首发片剪辑。毛线裤拉亮灯光，芽仔从手绘笔记跳进像素关卡、漫画和水彩温室，最后登上巨幕。点击看有声样片",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 4729877,
+  "file": "Jackywxsz__motioncool.gif",
+  "still": "Jackywxsz__motioncool.jpg"
+ },
  "JohnChow90/video-shotcraft": {
   "repo": "JohnChow90/video-shotcraft",
   "url": "https://raw.githubusercontent.com/JohnChow90/video-shotcraft/HEAD/workbench/docs/overview.png",
@@ -1619,6 +1629,16 @@
   "file": "eternityspring__reelbench-skills.jpg",
   "still": "eternityspring__reelbench-skills.jpg"
  },
+ "fahad2bhatti/3d-ai-storytelling-skill": {
+  "repo": "fahad2bhatti/3d-ai-storytelling-skill",
+  "url": "https://raw.githubusercontent.com/fahad2bhatti/3d-ai-storytelling-skill/HEAD/assets/previews/05-streak-phone.jpg",
+  "alt": "FitGenie streak phone preview",
+  "score": 1.6,
+  "type": "image/jpeg",
+  "bytes": 21133,
+  "file": "fahad2bhatti__3d-ai-storytelling-skill.jpg",
+  "still": "fahad2bhatti__3d-ai-storytelling-skill.jpg"
+ },
  "famfamfam/code-cartoon": {
   "repo": "famfamfam/code-cartoon",
   "url": "https://raw.githubusercontent.com/famfamfam/code-cartoon/HEAD/docs/media/lubok-sun-ship.webp",
@@ -2269,6 +2289,16 @@
   "file": "liaojianquan9-source__ljq-broll-video-generator.gif",
   "still": "liaojianquan9-source__ljq-broll-video-generator.jpg"
  },
+ "liaoxing0220-crypto/city-arc-film-skill": {
+  "repo": "liaoxing0220-crypto/city-arc-film-skill",
+  "url": "https://raw.githubusercontent.com/liaoxing0220-crypto/city-arc-film-skill/HEAD/assets/ningbo_ending_sample.jpg",
+  "alt": "片尾定版：中国·宁波 + 书藏古今 港通天下 + 甬城红印",
+  "score": 1.9,
+  "type": "image/jpeg",
+  "bytes": 820788,
+  "file": "liaoxing0220-crypto__city-arc-film-skill.jpg",
+  "still": "liaoxing0220-crypto__city-arc-film-skill.jpg"
+ },
  "lisamsung/agent-meme-forge": {
   "repo": "lisamsung/agent-meme-forge",
   "url": "https://raw.githubusercontent.com/lisamsung/agent-meme-forge/HEAD/docs/assets/ai-mascot-shoudao-lixian.gif",
@@ -2318,16 +2348,6 @@
   "bytes": 4534820,
   "file": "mahamsultana__polycast.gif",
   "still": "mahamsultana__polycast.jpg"
- },
- "make-pictures/make-pictures-studio": {
-  "repo": "make-pictures/make-pictures-studio",
-  "url": "https://raw.githubusercontent.com/make-pictures/make-pictures-studio/HEAD/docs/showcase/showreel-preview.gif",
-  "alt": "make.pictures 49s Showreel — One Page, Five Worlds: Tactile 3D, 2D Product Flow,",
-  "score": 2.2,
-  "type": "image/gif",
-  "bytes": 4202803,
-  "file": "make-pictures__make-pictures-studio.gif",
-  "still": "make-pictures__make-pictures-studio.jpg"
  },
  "manfye/blender-film-making": {
   "repo": "manfye/blender-film-making",
@@ -2788,6 +2808,16 @@
   "bytes": 1760589,
   "file": "rocksstarcode__hyperframes-video-polish.gif",
   "still": "rocksstarcode__hyperframes-video-polish.jpg"
+ },
+ "romarayt/make-blender-video": {
+  "repo": "romarayt/make-blender-video",
+  "url": "https://raw.githubusercontent.com/romarayt/make-blender-video/HEAD/docs/img/orbita.webp",
+  "alt": "Ролик «Орбита»: знак и кольцо карточек, очередь, экран собирается",
+  "score": 0.0,
+  "type": "image/webp",
+  "bytes": 3040522,
+  "file": "romarayt__make-blender-video.jpg",
+  "still": "romarayt__make-blender-video.jpg"
  },
  "rosasynthesiz/claude-animation-studio": {
   "repo": "rosasynthesiz/claude-animation-studio",
