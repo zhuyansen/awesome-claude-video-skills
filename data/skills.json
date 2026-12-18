@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "source": "https://agentskillshub.top/best/claude-video-skills/",
  "kinds": [
   {
@@ -67,7 +67,7 @@
   {
    "repo_full_name": "heygen-com/hyperframes",
    "path": null,
-   "stars": 109416,
+   "stars": 109904,
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "kind": "general",
    "security_grade": "safe",
@@ -77,7 +77,7 @@
   {
    "repo_full_name": "OpenMontageInc/OpenMontage",
    "path": null,
-   "stars": 89208,
+   "stars": 89434,
    "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
    "kind": "general",
    "security_grade": "caution",
@@ -87,7 +87,7 @@
   {
    "repo_full_name": "hypit-ai/hypit",
    "path": null,
-   "stars": 33130,
+   "stars": 33223,
    "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
    "kind": "general",
    "security_grade": "safe",
@@ -97,7 +97,7 @@
   {
    "repo_full_name": "nexu-io/openmotion",
    "path": null,
-   "stars": 20170,
+   "stars": 20256,
    "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
    "kind": "general",
    "security_grade": "safe",
@@ -107,7 +107,7 @@
   {
    "repo_full_name": "remotion-dev/skills",
    "path": null,
-   "stars": 9608,
+   "stars": 9678,
    "description": "Agent Skills",
    "kind": "general",
    "security_grade": "safe",
@@ -117,7 +117,7 @@
   {
    "repo_full_name": "bangtutorial/bang-motion",
    "path": null,
-   "stars": 3819,
+   "stars": 3840,
    "description": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
    "kind": "general",
    "security_grade": "safe",
@@ -127,7 +127,7 @@
   {
    "repo_full_name": "NarratorAI-Studio/narrator-ai-cli-skill",
    "path": null,
-   "stars": 3502,
+   "stars": 3514,
    "description": "AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用",
    "kind": "general",
    "security_grade": "safe",
@@ -137,7 +137,7 @@
   {
    "repo_full_name": "iart-ai/motion-skills",
    "path": null,
-   "stars": 3258,
+   "stars": 3312,
    "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
    "kind": "general",
    "security_grade": "safe",
@@ -147,7 +147,7 @@
   {
    "repo_full_name": "digitalsamba/agent-video-toolkit",
    "path": null,
-   "stars": 3053,
+   "stars": 3067,
    "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
    "kind": "general",
    "security_grade": "safe",
@@ -157,7 +157,7 @@
   {
    "repo_full_name": "vibe-motion/skills",
    "path": null,
-   "stars": 2878,
+   "stars": 2924,
    "description": "agent skills for vibe motion",
    "kind": "general",
    "security_grade": "safe",
@@ -167,7 +167,7 @@
   {
    "repo_full_name": "voyager-so/vork",
    "path": null,
-   "stars": 2699,
+   "stars": 2715,
    "description": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
    "kind": "general",
    "security_grade": "safe",
@@ -177,7 +177,7 @@
   {
    "repo_full_name": "JDhruv14/line-art-animation",
    "path": null,
-   "stars": 1698,
+   "stars": 1704,
    "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
    "kind": "general",
    "security_grade": "safe",
@@ -187,7 +187,7 @@
   {
    "repo_full_name": "GTAI-1/flow-mcp",
    "path": null,
-   "stars": 1485,
+   "stars": 1508,
    "description": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.",
    "kind": "general",
    "security_grade": "safe",
@@ -197,7 +197,7 @@
   {
    "repo_full_name": "maobao-ai/banana3-25d-parallax",
    "path": null,
-   "stars": 1332,
+   "stars": 1348,
    "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
    "kind": "general",
    "security_grade": "safe",
@@ -207,7 +207,7 @@
   {
    "repo_full_name": "zhenbai123/GPT-code-video-skills",
    "path": null,
-   "stars": 1062,
+   "stars": 1107,
    "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
    "kind": "general",
    "security_grade": "safe",
@@ -217,7 +217,7 @@
   {
    "repo_full_name": "blotato/contentskills",
    "path": null,
-   "stars": 869,
+   "stars": 886,
    "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
    "kind": "general",
    "security_grade": "safe",
@@ -227,7 +227,7 @@
   {
    "repo_full_name": "staryone/motlab",
    "path": null,
-   "stars": 809,
+   "stars": 811,
    "description": "Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and agent skills that build the video from your references.",
    "kind": "general",
    "security_grade": "safe",
@@ -237,7 +237,7 @@
   {
    "repo_full_name": "Moessif/code-video-showcase",
    "path": null,
-   "stars": 641,
+   "stars": 646,
    "description": "A pure-code beat-synced showcase-video Agent Skill: HTML/Canvas/SVG/Three.js frame-by-frame + Python numpy/scipy score + FFmpeg. No generative models.",
    "kind": "general",
    "security_grade": "safe",
@@ -247,7 +247,7 @@
   {
    "repo_full_name": "zahT3/china",
    "path": null,
-   "stars": 626,
+   "stars": 643,
    "description": "全网百万人看过的爆款中国宣传片《China》是如何用 Claude Code 制作的？代码、提示词、工作记录和工作流全部开源，可以用自己的 agent 复刻。How 《China》, a viral film seen by over a million people, was made with Claude Code.",
    "kind": "general",
    "security_grade": "safe",
@@ -297,7 +297,7 @@
   {
    "repo_full_name": "JuneYaooo/capsule-cinema",
    "path": null,
-   "stars": 480,
+   "stars": 483,
    "description": "把视频做成模版，一次配方无限视频 · Turn videos into templates. One recipe, unlimited videos.",
    "kind": "general",
    "security_grade": "safe",
@@ -307,7 +307,7 @@
   {
    "repo_full_name": "codepawl/creator-generalist",
    "path": null,
-   "stars": 441,
+   "stars": 443,
    "description": "AI agent skills to be professional at 2D and 3D",
    "kind": "general",
    "security_grade": "safe",
@@ -317,7 +317,7 @@
   {
    "repo_full_name": "kangarooking/director-skills",
    "path": null,
-   "stars": 385,
+   "stars": 390,
    "description": "导演Skill：面向 AI 视频创作的开源 Agent Skills | Director Skills: Open-source Agent Skills for AI video creation.",
    "kind": "general",
    "security_grade": "safe",
@@ -337,7 +337,7 @@
   {
    "repo_full_name": "iart-ai/motion-design-skills",
    "path": null,
-   "stars": 340,
+   "stars": 342,
    "description": "Motion design fundamentals, engines, and brand elements as installable Claude Code skills — timing, typography, color, composition, After Effects, Remotion, logos, and backgrounds.",
    "kind": "general",
    "security_grade": "safe",
@@ -347,7 +347,7 @@
   {
    "repo_full_name": "wish-motion/skills",
    "path": null,
-   "stars": 267,
+   "stars": 266,
    "description": "AI Agent skills for video, motion & CC0 audio: claude-promo (horizon-arc & circle), music-mv (10 code styles), real-music (40+ CC0 instruments)",
    "kind": "general",
    "security_grade": "safe",
@@ -367,7 +367,7 @@
   {
    "repo_full_name": "michaelrubloff/splat-walkthrough",
    "path": null,
-   "stars": 169,
+   "stars": 173,
    "description": "Direct your gaussian splat into a completely controllable video. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
    "kind": "general",
    "security_grade": "safe",
@@ -388,7 +388,7 @@
    "repo_full_name": "YKLovePython/halfsize",
    "path": null,
    "stars": 162,
-   "description": "Compress, shrink or reduce any video (MP4, MOV, MKV) to a target size limit for Discord (10 MB), WhatsApp (16 MB), WeChat (20 MB) and for email attachments (18 MB). A local CLI for video compression with FFmpeg: single .exe on Windows, or npm. Two-pass encoding, HDR tone-mapping, and VMAF/SSIM prove the quality held.",
+   "description": "Compress a video to an exact size (Discord 20 MB, WhatsApp 16 MB, WeChat 20 MB, email 18 MB) locally on Windows, macOS or Linux. Free open-source CLI and Windows .exe with FFmpeg, two-pass encoding, HDR tone-mapping, and VMAF/SSIM quality proof. No upload, no account.",
    "kind": "general",
    "security_grade": "safe",
    "language": "HTML",
@@ -417,7 +417,7 @@
   {
    "repo_full_name": "qualixar/brief2mp4",
    "path": null,
-   "stars": 128,
+   "stars": 130,
    "description": "Claude Code and Codex skill: turn a written brief into a finished, checked MP4. Motion graphics, explainer videos and documentaries, YouTube Shorts, 3D and Blender animation, 82 art forms, talking characters. Also installs brief2motion for animated websites. Free, MIT.",
    "kind": "general",
    "security_grade": "safe",
@@ -437,7 +437,7 @@
   {
    "repo_full_name": "MakeMyClip/editor",
    "path": null,
-   "stars": 113,
+   "stars": 116,
    "description": "Open-source AI video editor for Claude Code and any MCP client. Removes silence and repeated takes, edits by transcript with local whisper.cpp, adds captions, and exports to Final Cut Pro, DaVinci Resolve and Premiere Pro. CLI, MCP server and browser timeline over FFmpeg. MIT, local, no API key.",
    "kind": "general",
    "security_grade": "safe",
@@ -457,12 +457,22 @@
   {
    "repo_full_name": "SerenaMugua/news-documentary-video-skill",
    "path": null,
-   "stars": 107,
+   "stars": 108,
    "description": "End-to-end news documentary code video Skill for AI Coding Agents (Antigravity / Claude Code / Codex) — A/B-roll, vintage newspaper cutouts, data charts & QA checklist",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
    "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "matinsizen/ai-3d-animator-skill",
+   "path": null,
+   "stars": 105,
+   "description": "🎬 AI Agent Skill that turns any LLM into a professional 3D artist & animator — Three.js + Blender pipelines, 14 art styles, 5 rigged example models (human, cat, jet, robot, car), film-grade animation & sound design. Live demos included.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
   },
   {
    "repo_full_name": "OrenFang/orencut",
@@ -472,6 +482,16 @@
    "kind": "general",
    "security_grade": "safe",
    "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "satyaxbt/reel-skills",
+   "path": null,
+   "stars": 92,
+   "description": "65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "HTML",
    "license": "MIT"
   },
   {
@@ -492,16 +512,6 @@
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "satyaxbt/reel-skills",
-   "path": null,
-   "stars": 83,
-   "description": "65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "HTML",
    "license": "MIT"
   },
   {
@@ -527,7 +537,7 @@
   {
    "repo_full_name": "dev-isaacmello/extreme-motion-design",
    "path": null,
-   "stars": 77,
+   "stars": 76,
    "description": "Skill de motion design por código (Remotion) com trilha, narração e QA automático. Para Claude, Claude Code e Codex.",
    "kind": "general",
    "security_grade": "safe",
@@ -585,6 +595,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "mylxsw/cinematic-video-skill",
+   "path": null,
+   "stars": 55,
+   "description": "Claude Code skill: turn a one-line brief into a fact-checked cinematic motion-graphics film with an original score, rendered from code (Remotion + numpy), with automated layout QA.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "JJenglert1/remotion-claude-video",
    "path": null,
    "stars": 53,
@@ -595,13 +615,23 @@
    "license": null
   },
   {
-   "repo_full_name": "mylxsw/cinematic-video-skill",
+   "repo_full_name": "bungrahman/muse-video-skills",
    "path": null,
    "stars": 52,
-   "description": "Claude Code skill: turn a one-line brief into a fact-checked cinematic motion-graphics film with an original score, rendered from code (Remotion + numpy), with automated layout QA.",
+   "description": "Production skills for Muse to make vertical short-form videos end-to-end: Roblox-style 3D, stickman line art, Remotion motion graphics, Onthel 3D, living-world overlay, presenter replacement, and colored-pencil animation.",
    "kind": "general",
    "security_grade": "safe",
-   "language": "TypeScript",
+   "language": null,
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "67lisalinale-netizen/Video-Skills",
+   "path": null,
+   "stars": 51,
+   "description": "Reusable video production skills for Claude Code and Codex",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": null,
    "license": "MIT"
   },
   {
@@ -612,16 +642,6 @@
    "kind": "general",
    "security_grade": "safe",
    "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "bungrahman/muse-video-skills",
-   "path": null,
-   "stars": 51,
-   "description": "Production skills for Muse to make vertical short-form videos end-to-end: Roblox-style 3D, stickman line art, Remotion motion graphics, Onthel 3D, living-world overlay, presenter replacement, and colored-pencil animation.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": null,
    "license": "MIT"
   },
   {
@@ -647,7 +667,7 @@
   {
    "repo_full_name": "edotheDev/claude-video-kit",
    "path": null,
-   "stars": 41,
+   "stars": 42,
    "description": "Agents and skills for Claude Code to edit video and make motion films in code: real footage, real type, measured sound.",
    "kind": "general",
    "security_grade": "safe",
@@ -657,7 +677,7 @@
   {
    "repo_full_name": "Neelshah1810/Claude-Video-Skills",
    "path": null,
-   "stars": 39,
+   "stars": 40,
    "description": "11 Claude skills that make professional motion-graphics videos (launch films, explainers, social ads, data stories) as HTML + MP4. Works with Claude and Claude Code.",
    "kind": "general",
    "security_grade": "safe",
@@ -665,23 +685,33 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "67lisalinale-netizen/Video-Skills",
+   "repo_full_name": "PHANTOMTONYT/motion-design-skills",
    "path": null,
-   "stars": 38,
-   "description": "Reusable video production skills for Claude Code and Codex",
+   "stars": 36,
+   "description": "Five animation styles as Claude skills: 3D toy, kinetic type, hand-drawn cartoon, system diagrams, data charts. Describe an idea, get an MP4.",
    "kind": "general",
    "security_grade": "safe",
    "language": null,
    "license": "MIT"
   },
   {
-   "repo_full_name": "PHANTOMTONYT/motion-design-skills",
+   "repo_full_name": "cumalibilgic/cinematic-3d-video",
    "path": null,
    "stars": 35,
-   "description": "Five animation styles as Claude skills: 3D toy, kinetic type, hand-drawn cartoon, system diagrams, data charts. Describe an idea, get an MP4.",
+   "description": "Claude skill for making 3D-animation-style videos with Three.js, headless Chrome and ffmpeg",
    "kind": "general",
    "security_grade": "safe",
-   "language": null,
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "hildlabs/openrig-studio",
+   "path": null,
+   "stars": 35,
+   "description": "Generate Roblox R15 animations with the AI you already pay for: Claude Code, Codex CLI or API keys. Preview, compare models, send to Roblox Studio.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -695,13 +725,13 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "cumalibilgic/cinematic-3d-video",
+   "repo_full_name": "iamaanahmad/agents-video-editing-skills",
    "path": null,
    "stars": 34,
-   "description": "Claude skill for making 3D-animation-style videos with Three.js, headless Chrome and ffmpeg",
+   "description": "AI Video editing skills for agents: Claude Code, Codex, Kiro, Copilot, Antigravity, Windsurf, Cursor, Zed. FFmpeg, Remotion, moviepy, captions, voiceover, export.",
    "kind": "general",
    "security_grade": "safe",
-   "language": "JavaScript",
+   "language": "Python",
    "license": "MIT"
   },
   {
@@ -713,26 +743,6 @@
    "security_grade": "safe",
    "language": "JavaScript",
    "license": "NOASSERTION"
-  },
-  {
-   "repo_full_name": "hildlabs/openrig-studio",
-   "path": null,
-   "stars": 33,
-   "description": "Generate Roblox R15 animations with the AI you already pay for: Claude Code, Codex CLI or API keys. Preview, compare models, send to Roblox Studio.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "iamaanahmad/agents-video-editing-skills",
-   "path": null,
-   "stars": 32,
-   "description": "AI Video editing skills for agents: Claude Code, Codex, Kiro, Copilot, Antigravity, Windsurf, Cursor, Zed. FFmpeg, Remotion, moviepy, captions, voiceover, export.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "bbylw/hyperframes-cn",
@@ -775,6 +785,16 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "kmilo93sd/agent-video-editor",
+   "path": null,
+   "stars": 24,
+   "description": "Editing judgment for AI agents: pacing, cuts, captions, audio, color and thumbnails for any video type, plus 128 CC0 sounds, 26 CC0 graphics and a meme rights reference. Agent Skills format.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "abhinavshrivastava950/Montara",
    "path": null,
    "stars": 23,
@@ -783,16 +803,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "AGPL-3.0"
-  },
-  {
-   "repo_full_name": "kmilo93sd/agent-video-editor",
-   "path": null,
-   "stars": 23,
-   "description": "Editing judgment for AI agents: pacing, cuts, captions, audio, color and thumbnails for any video type, plus 128 CC0 sounds, 26 CC0 graphics and a meme rights reference. Agent Skills format.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "HTML",
-   "license": "MIT"
   },
   {
    "repo_full_name": "mackswendhell/motion-code",
@@ -807,8 +817,18 @@
   {
    "repo_full_name": "Aaryan-Kapoor/video-production-skill",
    "path": null,
-   "stars": 21,
+   "stars": 22,
    "description": "Turn an AI agent into a full-stack educational video producer: research, storyboard, narration, animated visuals, render, QC, archive, and delivery.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "magichourhq/skills",
+   "path": null,
+   "stars": 22,
+   "description": "AI media generation skills for Codex, Claude Code and other agents. Images, video and audio workflows using Magic Hour MCP or API.",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
@@ -819,16 +839,6 @@
    "path": null,
    "stars": 20,
    "description": "Claude skills and plugin for AI video ads, song ads, UGC videos and TikTok slideshows. Runs on the Ghostfeed MCP server.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "magichourhq/skills",
-   "path": null,
-   "stars": 20,
-   "description": "AI media generation skills for Codex, Claude Code and other agents. Images, video and audio workflows using Magic Hour MCP or API.",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
@@ -875,9 +885,19 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "daiyixiang666/hat9-motion",
+   "path": null,
+   "stars": 17,
+   "description": "九帽动效 · 一条口播变成 AE 级动效成片（横屏 16:9 + 竖屏 9:16）— agent skill for Claude Code / Codex, rendered with HyperFrames, zero API keys",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "Rudywizz/rudywizz-motion",
    "path": null,
-   "stars": 15,
+   "stars": 16,
    "description": "Cinematic motion graphics rendered from code: kinetic type, 3D titles, captions, world-map animations, characters that act out your script, your own mascot as host and music made by code. A CLI + Claude Code skills. No After Effects, no AI video model.",
    "kind": "general",
    "security_grade": "caution",
@@ -885,10 +905,10 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "daiyixiang666/hat9-motion",
+   "repo_full_name": "yubraaj11/ffmpeg-mcp",
    "path": null,
-   "stars": 15,
-   "description": "九帽动效 · 一条口播变成 AE 级动效成片（横屏 16:9 + 竖屏 9:16）— agent skill for Claude Code / Codex, rendered with HyperFrames, zero API keys",
+   "stars": 16,
+   "description": "AI video editor MCP server powered by FFmpeg: auto captions, Instagram Reels / YouTube Shorts / TikTok formatting, beat-synced cuts, jump cuts, transitions, music and one-call video production for Claude, Cursor and any MCP client",
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
@@ -912,16 +932,6 @@
    "kind": "general",
    "security_grade": "safe",
    "language": "Shell",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "yubraaj11/ffmpeg-mcp",
-   "path": null,
-   "stars": 15,
-   "description": "AI video editor MCP server powered by FFmpeg: auto captions, Instagram Reels / YouTube Shorts / TikTok formatting, beat-synced cuts, jump cuts, transitions, music and one-call video production for Claude, Cursor and any MCP client",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -962,6 +972,16 @@
    "kind": "general",
    "security_grade": "safe",
    "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "Hmzbo/animation-skills",
+   "path": null,
+   "stars": 10,
+   "description": "Monorepo of Agent Skills that turn AI coding agents into an animation studio: Manim, Motion Canvas, Three.js, wgpu, Remotion, GSAP - code-driven motion graphics rendered to MP4",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
    "license": "MIT"
   },
   {
@@ -1035,13 +1055,13 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "Hmzbo/animation-skills",
+   "repo_full_name": "Liamrjohnston/shotlist",
    "path": null,
    "stars": 9,
-   "description": "Monorepo of Agent Skills that turn AI coding agents into an animation studio: Manim, Motion Canvas, Three.js, wgpu, Remotion, GSAP - code-driven motion graphics rendered to MP4",
+   "description": "34 cinematic Remotion motion graphics for vertical video, with a skill that picks the right shot for every line.",
    "kind": "general",
    "security_grade": "safe",
-   "language": "Python",
+   "language": "TypeScript",
    "license": "MIT"
   },
   {
@@ -1155,16 +1175,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "Liamrjohnston/shotlist",
-   "path": null,
-   "stars": 7,
-   "description": "34 cinematic Remotion motion graphics for vertical video, with a skill that picks the right shot for every line.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "Safiullah-Rahu/claude-video-skills",
    "path": null,
    "stars": 7,
@@ -1225,6 +1235,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "github774/claude-video-studio",
+   "path": null,
+   "stars": 6,
+   "description": "One front door for video in Claude Code: routes to the best video skills (brag, onetake, collage B-roll, HyperFrames, Remotion), edits footage via a zero-dependency ffmpeg MCP, and QA-checks every deliverable.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "kirasvg/cutctl",
    "path": null,
    "stars": 6,
@@ -1232,6 +1252,16 @@
    "kind": "general",
    "security_grade": "safe",
    "language": "Python",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo_full_name": "sb-dev/video-production-skills",
+   "path": null,
+   "stars": 6,
+   "description": "Agent Skills for complete AI video production, from character sheets and storyboards to shot production, editorial, mastering and evaluation.",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "TypeScript",
    "license": "Apache-2.0"
   },
   {
@@ -1295,16 +1325,6 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "github774/claude-video-studio",
-   "path": null,
-   "stars": 5,
-   "description": "One front door for video in Claude Code: routes to the best video skills (brag, onetake, collage B-roll, HyperFrames, Remotion), edits footage via a zero-dependency ffmpeg MCP, and QA-checks every deliverable.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "inematds/hyperframes-student-kit",
    "path": null,
    "stars": 5,
@@ -1323,16 +1343,6 @@
    "security_grade": "safe",
    "language": "TypeScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "sb-dev/video-production-skills",
-   "path": null,
-   "stars": 5,
-   "description": "Agent Skills for complete AI video production, from character sheets and storyboards to shot production, editorial, mastering and evaluation.",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "siegerts/skill-canvas-video",
@@ -1377,7 +1387,7 @@
   {
    "repo_full_name": "feitangyuan/onetake",
    "path": null,
-   "stars": 5233,
+   "stars": 5252,
    "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1387,7 +1397,7 @@
   {
    "repo_full_name": "Tejashmakwana/motionmaxxing",
    "path": null,
-   "stars": 2285,
+   "stars": 2296,
    "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1397,7 +1407,7 @@
   {
    "repo_full_name": "echris6/motion-video-kit",
    "path": null,
-   "stars": 1532,
+   "stars": 1531,
    "description": "Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar, sound design, business offers, Three.js patterns, scripts",
    "kind": "promo",
    "security_grade": "safe",
@@ -1407,7 +1417,7 @@
   {
    "repo_full_name": "charlie947/motion-graphics-skills",
    "path": null,
-   "stars": 1052,
+   "stars": 1061,
    "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1417,7 +1427,7 @@
   {
    "repo_full_name": "op7418/guizang-product-video-skill",
    "path": null,
-   "stars": 1014,
+   "stars": 1017,
    "description": "归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。",
    "kind": "promo",
    "security_grade": "safe",
@@ -1427,7 +1437,7 @@
   {
    "repo_full_name": "howseen-ai/claude-motion-design",
    "path": null,
-   "stars": 966,
+   "stars": 968,
    "description": "A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license.",
    "kind": "promo",
    "security_grade": "caution",
@@ -1437,7 +1447,7 @@
   {
    "repo_full_name": "AbubakrChan/product-launch-motion",
    "path": null,
-   "stars": 628,
+   "stars": 631,
    "description": "Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Opus 5.5.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1447,7 +1457,7 @@
   {
    "repo_full_name": "talsiach/take-one",
    "path": null,
-   "stars": 558,
+   "stars": 559,
    "description": "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where your notes make the next take",
    "kind": "promo",
    "security_grade": "safe",
@@ -1457,7 +1467,7 @@
   {
    "repo_full_name": "Kianzzz/xilo-opus-video",
    "path": null,
-   "stars": 492,
+   "stars": 493,
    "description": "用 Claude Opus 5.5 写代码做视频：先给三个方案和预览，确认后逐帧渲染成片 | Canvas / WebGL / Three.js / Remotion / HyperFrames | Claude Code Skill",
    "kind": "promo",
    "security_grade": "safe",
@@ -1467,7 +1477,7 @@
   {
    "repo_full_name": "geekjourneyx/hyperframes-motion-director",
    "path": null,
-   "stars": 489,
+   "stars": 490,
    "description": "Agent Skill for Chinese-first HyperFrames motion-video production from articles, products, websites, and README files.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1487,7 +1497,7 @@
   {
    "repo_full_name": "aaitor/skill-video-studio",
    "path": null,
-   "stars": 418,
+   "stars": 420,
    "description": "Claude Code skill for product videos: real browser capture, branded composition, and local mastering.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1505,6 +1515,16 @@
    "license": "NOASSERTION"
   },
   {
+   "repo_full_name": "kingselyjoe/video-shotcraft-dsh",
+   "path": null,
+   "stars": 235,
+   "description": "面向 DeepSeek Harness 的电影感产品视频 Agent Skill，包含 152 张镜头配方卡、Remotion 模板、代码组件和音频资产。",
+   "kind": "promo",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "Sunwood-ai-labs/hyperframes-motion-reel-skill",
    "path": null,
    "stars": 234,
@@ -1513,16 +1533,6 @@
    "security_grade": "safe",
    "language": null,
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "kingselyjoe/video-shotcraft-dsh",
-   "path": null,
-   "stars": 231,
-   "description": "面向 DeepSeek Harness 的电影感产品视频 Agent Skill，包含 152 张镜头配方卡、Remotion 模板、代码组件和音频资产。",
-   "kind": "promo",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "maobao-ai/banana3-3d-poster",
@@ -1557,7 +1567,7 @@
   {
    "repo_full_name": "remi-kailli/blender-procedural-animation-skill",
    "path": null,
-   "stars": 172,
+   "stars": 176,
    "description": "Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).",
    "kind": "promo",
    "security_grade": "safe",
@@ -1567,7 +1577,7 @@
   {
    "repo_full_name": "gnawbit/tabretake",
    "path": null,
-   "stars": 161,
+   "stars": 164,
    "description": "Record web app demos once and replay them after UI changes. Export README GIFs and 9:16 videos locally with a CLI or AI coding agent.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1577,7 +1587,7 @@
   {
    "repo_full_name": "gmpetrov/agent-screenplay",
    "path": null,
-   "stars": 149,
+   "stars": 150,
    "description": "Beautiful screen recordings, made by your favorite AI agent.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1587,7 +1597,7 @@
   {
    "repo_full_name": "kangarooking/promo-creator-skills",
    "path": null,
-   "stars": 132,
+   "stars": 134,
    "description": "产品宣传视频创作 Skills：从产品判断、分镜、素材、HyperFrames 剪辑到 BGM 设计的完整 Agent 工作流",
    "kind": "promo",
    "security_grade": "safe",
@@ -1615,9 +1625,19 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "Phantom-Con-Artist/unparalleled-motion-design",
+   "path": null,
+   "stars": 103,
+   "description": "Skills that make coding agents (Claude Code first) direct motion-graphics video, not slideshows: authentic brand kits, 2D/3D blends, joins that carry something, evidence-checked output.",
+   "kind": "promo",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "useapi/muse-api",
    "path": null,
-   "stars": 101,
+   "stars": 102,
    "description": "Meta Muse API examples (muse.ai) and a hosted MCP server with 37 tools for Claude Code, Cursor and VS Code. Images and 10-second videos with sound on your Muse subscription, free plan included. Chat with the Muse agent, restore old photos, make a photo talk, swap a person in a video. Node.js, Python, n8n, agent skill. By useapi.net, third-party.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1627,7 +1647,7 @@
   {
    "repo_full_name": "noamdorr/saas-product-demo-video",
    "path": null,
-   "stars": 98,
+   "stars": 99,
    "description": "Skill for shipping a 20-45s SaaS product demo video in Remotion. Built and used in production with Claude Code; methodology is LLM-agnostic.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1637,7 +1657,7 @@
   {
    "repo_full_name": "sub-level/marketing-videos",
    "path": null,
-   "stars": 95,
+   "stars": 96,
    "description": "Make marketing videos with a coding agent: Remotion + Claude Code skills + the AI footage pipeline behind our launch films",
    "kind": "promo",
    "security_grade": "safe",
@@ -1665,16 +1685,6 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "Phantom-Con-Artist/unparalleled-motion-design",
-   "path": null,
-   "stars": 91,
-   "description": "Skills that make coding agents (Claude Code first) direct motion-graphics video, not slideshows: authentic brand kits, 2D/3D blends, joins that carry something, evidence-checked output.",
-   "kind": "promo",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "mografy/mografy",
    "path": null,
    "stars": 88,
@@ -1687,7 +1697,7 @@
   {
    "repo_full_name": "krisyangdev/motionboard",
    "path": null,
-   "stars": 84,
+   "stars": 85,
    "description": "Launch videos and motion graphics with your coding agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot): free HyperFrames skill + 120 shot recipes.",
    "kind": "promo",
    "security_grade": "safe",
@@ -1718,7 +1728,7 @@
    "repo_full_name": "openclips/skills",
    "path": null,
    "stars": 67,
-   "description": "OpenClips MCP server and skills for brand-consistent video ads, reels, and carousels. 14 Style Packs. Exact cost before every render.",
+   "description": "OpenClips: MIT multi-model AI creative production engine & 9-tool MCP server. Pair video, image, audio & motion models with Brand Memory and exact upfront Credit quotes.",
    "kind": "promo",
    "security_grade": "caution",
    "language": "Python",
@@ -1857,7 +1867,7 @@
   {
    "repo_full_name": "luvio-arlan/hometown-arc-film",
    "path": null,
-   "stars": 38,
+   "stars": 39,
    "description": "用 AI 给家乡做一支 20 秒、37 镜、每镜都在动的城市宣传片 · Agent skill，附《吉林·咫尺万象》完整范例",
    "kind": "promo",
    "security_grade": "safe",
@@ -1945,6 +1955,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "51bodila/chatgpt-launch-video",
+   "path": null,
+   "stars": 28,
+   "description": "Paste any website link into Codex. Get a launch video. Built on HyperFrames for GPT-6.3 Astra.",
+   "kind": "promo",
+   "security_grade": "caution",
+   "language": null,
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "soundza/soundkit",
    "path": null,
    "stars": 28,
@@ -1962,16 +1982,6 @@
    "kind": "promo",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "51bodila/chatgpt-launch-video",
-   "path": null,
-   "stars": 25,
-   "description": "Paste any website link into Codex. Get a launch video. Built on HyperFrames for GPT-6.3 Astra.",
-   "kind": "promo",
-   "security_grade": "caution",
-   "language": null,
    "license": "MIT"
   },
   {
@@ -2235,6 +2245,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "AlexAnsart/demo-studio",
+   "path": null,
+   "stars": 12,
+   "description": "Agent skills that turn any web app into a polished, narrated demo video — Playwright capture, smart zooms, ElevenLabs voiceover, Whisper sync and burned captions.",
+   "kind": "promo",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "rocksstarcode/hyperframes-video-polish",
    "path": null,
    "stars": 12,
@@ -2262,16 +2282,6 @@
    "kind": "promo",
    "security_grade": "safe",
    "language": "HTML",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "AlexAnsart/demo-studio",
-   "path": null,
-   "stars": 11,
-   "description": "Agent skills that turn any web app into a polished, narrated demo video — Playwright capture, smart zooms, ElevenLabs voiceover, Whisper sync and burned captions.",
-   "kind": "promo",
-   "security_grade": "safe",
-   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -2695,6 +2705,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "synthixx/motion-graphics-master-skill",
+   "path": null,
+   "stars": 5,
+   "description": "Autonomous AI motion graphics skill for Claude Code, Codex, Gemini CLI & Cursor: one line in, a finished Remotion video out. Storyboard, any design look, 3D camera, beat-synced cuts, licensed media, sound and measured anti-flat QA gates. Shorts, Reels, YouTube, promos.",
+   "kind": "promo",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "thedes13/pixel-brand-video",
    "path": null,
    "stars": 5,
@@ -2707,7 +2727,7 @@
   {
    "repo_full_name": "Alisa0808/vox-director",
    "path": null,
-   "stars": 3644,
+   "stars": 3660,
    "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2717,7 +2737,7 @@
   {
    "repo_full_name": "doorlessai/explainer-video",
    "path": null,
-   "stars": 3003,
+   "stars": 3453,
    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2725,19 +2745,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "HeyChengC/vibe-knowledge-film",
-   "path": null,
-   "stars": 2018,
-   "description": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片",
-   "kind": "explainer",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "NOASSERTION"
-  },
-  {
    "repo_full_name": "Moh4696/cinematic-skill",
    "path": null,
-   "stars": 2008,
+   "stars": 2054,
    "description": "Agent skill for narrated cinematic films built entirely from code.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2745,9 +2755,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "HeyChengC/vibe-knowledge-film",
+   "path": null,
+   "stars": 2032,
+   "description": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片",
+   "kind": "explainer",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "vincentsch/explainroo",
    "path": null,
-   "stars": 1680,
+   "stars": 1685,
    "description": "Explainer videos and product demos made by your AI agent. Free and open source: a local voice (Kokoro), word timing (Whisper) and a canvas renderer turn a script into a narrated MP4.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2757,7 +2777,7 @@
   {
    "repo_full_name": "HeyChengC/wallstreet-explainer",
    "path": null,
-   "stars": 1573,
+   "stars": 1579,
    "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2767,7 +2787,7 @@
   {
    "repo_full_name": "adithya-s-k/manim_skill",
    "path": null,
-   "stars": 1450,
+   "stars": 1455,
    "description": "Agent skills for Manim to create 3Blue1Brown style animations.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2787,7 +2807,7 @@
   {
    "repo_full_name": "hi-nikola/hand-drawn-explainer-video-nikola",
    "path": null,
-   "stars": 539,
+   "stars": 541,
    "description": "中文手绘知识讲解视频 Codex Skill：逐笔故事、双语义岛、让怪诞小黑动起来与程序动画",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2797,7 +2817,7 @@
   {
    "repo_full_name": "chuspeeism/dashi-animationstyle",
    "path": null,
-   "stars": 533,
+   "stars": 534,
    "description": "把一段中文知识口播做成 7 种画风的讲解动画（Claude Code skill）：画面由 Claude 写 HTML/Canvas 代码逐帧画出，不用生图模型",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2807,7 +2827,7 @@
   {
    "repo_full_name": "wshuyi/remotion-video-skill",
    "path": null,
-   "stars": 497,
+   "stars": 498,
    "description": "A Claude Code Skill for creating programmatic videos with Remotion framework",
    "kind": "explainer",
    "security_grade": "caution",
@@ -2817,7 +2837,7 @@
   {
    "repo_full_name": "moguzbulbul/blueprint-animation",
    "path": null,
-   "stars": 455,
+   "stars": 460,
    "description": "Claude Design skill: animated before → after UX redesign, explained step by step through a blueprint drawing. By @moguzbulbul.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2827,7 +2847,7 @@
   {
    "repo_full_name": "shuyicc/MathLens",
    "path": null,
-   "stars": 361,
+   "stars": 362,
    "description": "MathLens 是一个专注于数学题目视频讲解的 Agent Skill。你只需粘贴一道数学题（图片或文字），它就能自动完成从题目分析、可视化讲解、配音脚本到 Manim 动画视频的全流程制作。单条视频1-10 分钟，成本 0.2-1 元以内。",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2837,7 +2857,7 @@
   {
    "repo_full_name": "iart-ai/explainer-video-skills",
    "path": null,
-   "stars": 265,
+   "stars": 270,
    "description": "Explainer video skills for Claude Code: script, storyboard, and render narrated explainers, year-in-review recaps, and animated diagrams.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2867,7 +2887,7 @@
   {
    "repo_full_name": "EH-bitcoin/true-story-video",
    "path": null,
-   "stars": 191,
+   "stars": 192,
    "description": "An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FFmpeg reviewer.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2877,7 +2897,7 @@
   {
    "repo_full_name": "Anil-matcha/zack-d-films-ai-video-generator",
    "path": null,
-   "stars": 188,
+   "stars": 191,
    "description": "🎬 Turn any topic into a finished Zack D Films-style 3D animated short — curiosity-loop script, character sheets, 3D keyframes, Veo 3.1 motion, voiceover, captions & punchy edits, all automated. An agent skill for Claude Code, Codex & other coding agents. Powered by MuAPI + ffmpeg.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2957,7 +2977,7 @@
   {
    "repo_full_name": "howoneai/xiaolin-explainer-packaging",
    "path": null,
-   "stars": 81,
+   "stars": 82,
    "description": "小Lin说风格讲解视频包装 skill：Remotion 版式组件、关键词计时分镜、混音、逐帧质检、资料检索（非官方）",
    "kind": "explainer",
    "security_grade": "safe",
@@ -2977,7 +2997,7 @@
   {
    "repo_full_name": "AmitSubhash/3brown1blue",
    "path": null,
-   "stars": 71,
+   "stars": 72,
    "description": "First-principles Manim skill for Claude Code — mathematical animation from scratch, paper-explainer patterns, 21 rule files.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -3005,6 +3025,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "kineticvideo/kinetic-skill",
+   "path": null,
+   "stars": 65,
+   "description": "Make narrated motion-graphics videos (YouTube explainers and shorts) with your own coding agent.",
+   "kind": "explainer",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "SpeedPainterOrg/explainer-video",
    "path": null,
    "stars": 63,
@@ -3015,13 +3045,13 @@
    "license": null
   },
   {
-   "repo_full_name": "kineticvideo/kinetic-skill",
+   "repo_full_name": "BusyBee3333/animated-explainer-skills",
    "path": null,
-   "stars": 61,
-   "description": "Make narrated motion-graphics videos (YouTube explainers and shorts) with your own coding agent.",
+   "stars": 52,
+   "description": "Build Kurzgesagt-quality animated explainer videos as one self-contained HTML file — GSAP choreography patterns, YouTube-retention method, overlap auditor, ElevenLabs VO pipeline. Claude Code skills + standalone tools. MIT.",
    "kind": "explainer",
    "security_grade": "safe",
-   "language": "TypeScript",
+   "language": "HTML",
    "license": "MIT"
   },
   {
@@ -3032,16 +3062,6 @@
    "kind": "explainer",
    "security_grade": "safe",
    "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "BusyBee3333/animated-explainer-skills",
-   "path": null,
-   "stars": 51,
-   "description": "Build Kurzgesagt-quality animated explainer videos as one self-contained HTML file — GSAP choreography patterns, YouTube-retention method, overlap auditor, ElevenLabs VO pipeline. Claude Code skills + standalone tools. MIT.",
-   "kind": "explainer",
-   "security_grade": "safe",
-   "language": "HTML",
    "license": "MIT"
   },
   {
@@ -3085,9 +3105,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "dy-hashiqi/VibeDS-skill",
+   "path": null,
+   "stars": 38,
+   "description": null,
+   "kind": "explainer",
+   "security_grade": "safe",
+   "language": null,
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "paullabs/espaco-em-codigo",
    "path": null,
-   "stars": 39,
+   "stars": 38,
    "description": "Estúdio de vídeos de espaço e ciência em código: planetas, marés e explosões em 3D (Three.js), câmera de cinema, voz e conferência quadro a quadro. Plugin do Claude Code. Licença própria com marca d'água obrigatória.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -3095,14 +3125,14 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "dy-hashiqi/VibeDS-skill",
+   "repo_full_name": "Bruce-7/douyin-science-video",
    "path": null,
-   "stars": 37,
-   "description": null,
+   "stars": 36,
+   "description": "把有事实依据的中文知识故事做成可核验、逐笔绘制的抖音白板视频。Codex Skill with a narrated demo.",
    "kind": "explainer",
    "security_grade": "safe",
-   "language": null,
-   "license": "Apache-2.0"
+   "language": "Python",
+   "license": "MIT"
   },
   {
    "repo_full_name": "santmun/video-vox",
@@ -3115,13 +3145,13 @@
    "license": null
   },
   {
-   "repo_full_name": "Bruce-7/douyin-science-video",
+   "repo_full_name": "ahmdd4vd/MotionCraft",
    "path": null,
    "stars": 35,
-   "description": "把有事实依据的中文知识故事做成可核验、逐笔绘制的抖音白板视频。Codex Skill with a narrated demo.",
+   "description": "Clean, high-taste motion graphics videos made by your AI agent with Remotion. One-command Agent Skill: npx skills add ahmdd4vd/motioncraft",
    "kind": "explainer",
    "security_grade": "safe",
-   "language": "Python",
+   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -3133,16 +3163,6 @@
    "security_grade": "safe",
    "language": "Shell",
    "license": null
-  },
-  {
-   "repo_full_name": "ahmdd4vd/MotionCraft",
-   "path": null,
-   "stars": 34,
-   "description": "Clean, high-taste motion graphics videos made by your AI agent with Remotion. One-command Agent Skill: npx skills add ahmdd4vd/motioncraft",
-   "kind": "explainer",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
   },
   {
    "repo_full_name": "vakovalskii/nd-video-studio",
@@ -3197,7 +3217,7 @@
   {
    "repo_full_name": "Lunamos/paper2video",
    "path": null,
-   "stars": 27,
+   "stars": 28,
    "description": "Claude Code skill: turn a research paper or project into a 3Blue1Brown-style explainer video with Remotion (script, narration, real-data animation, captions, covers, YouTube/Bilibili copy)",
    "kind": "explainer",
    "security_grade": "safe",
@@ -3207,7 +3227,7 @@
   {
    "repo_full_name": "gnipbao/vibe-zhishi",
    "path": null,
-   "stars": 27,
+   "stars": 28,
    "description": "Vibe知识大赏 风格抖音知识短片 Skill：选题、查证、卡点文案、HyperFrames 代码成片、音效、逐帧审片与全平台发布包。",
    "kind": "explainer",
    "security_grade": "safe",
@@ -3265,6 +3285,16 @@
    "license": null
   },
   {
+   "repo_full_name": "generalizingai/claude-animated-documentary-skill",
+   "path": null,
+   "stars": 25,
+   "description": "Free Claude skill: make cartoon documentaries entirely in code (no AI video). Characters, layered sets, camera and edit in Remotion; ElevenLabs narration.",
+   "kind": "explainer",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "syydaniel/juzu",
    "path": null,
    "stars": 25,
@@ -3275,13 +3305,13 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "generalizingai/claude-animated-documentary-skill",
+   "repo_full_name": "Bajanpunkw/reverse-engineer-video",
    "path": null,
-   "stars": 23,
-   "description": "Free Claude skill: make cartoon documentaries entirely in code (no AI video). Characters, layered sets, camera and edit in Remotion; ElevenLabs narration.",
+   "stars": 22,
+   "description": "REV — Reverse Engineer Video: a Claude Code skill that recreates a video's visual style in code (three.js → mp4) with your own story",
    "kind": "explainer",
    "security_grade": "safe",
-   "language": "TypeScript",
+   "language": "Python",
    "license": "MIT"
   },
   {
@@ -3293,16 +3323,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "NOASSERTION"
-  },
-  {
-   "repo_full_name": "Bajanpunkw/reverse-engineer-video",
-   "path": null,
-   "stars": 21,
-   "description": "REV — Reverse Engineer Video: a Claude Code skill that recreates a video's visual style in code (three.js → mp4) with your own story",
-   "kind": "explainer",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "chenjun198711/book-video-generator",
@@ -3345,9 +3365,19 @@
    "license": null
   },
   {
+   "repo_full_name": "itwanger/one-minute-remotion",
+   "path": null,
+   "stars": 18,
+   "description": "Vibe 知识大赏｜把数理化生与 AI 知识做成 1–2 分钟中文科普视频的 Agent Skill。写稿、配音、Remotion 动画、逐章审片与 MP4 出片，支持暖米几何和孟菲斯画风。",
+   "kind": "explainer",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "sanskarprajapati/parallax-doc",
    "path": null,
-   "stars": 17,
+   "stars": 18,
    "description": "Cinematic one-camera history documentaries for Claude Code: layered 2.5D plates, no hard cuts, typed text with one red word, a worn film look.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -3357,22 +3387,12 @@
   {
    "repo_full_name": "Anil-matcha/vox-ai-motion-graphics-generator",
    "path": null,
-   "stars": 16,
+   "stars": 17,
    "description": "🎬 Turn any topic into a finished Vox-style paper-collage explainer / motion graphics video — script, collage keyframes, animation, voice-over, music & captions, all automated. An agent skill for Claude Code, Codex & other coding agents.",
    "kind": "explainer",
    "security_grade": "safe",
    "language": "Python",
    "license": null
-  },
-  {
-   "repo_full_name": "itwanger/one-minute-remotion",
-   "path": null,
-   "stars": 16,
-   "description": "Vibe 知识大赏｜把数理化生与 AI 知识做成 1–2 分钟中文科普视频的 Agent Skill。写稿、配音、Remotion 动画、逐章审片与 MP4 出片，支持暖米几何和孟菲斯画风。",
-   "kind": "explainer",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "rocketmandrey/stickman-director",
@@ -3595,6 +3615,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "omnieditxstudio-IT/antigravity-animation-skill",
+   "path": null,
+   "stars": 9,
+   "description": "Free open-source multi-style AI animation and explainer video skill suite for Antigravity, Gemini CLI, Claude Code and Codex. Non-robotic 2D character acting (2-bone IK), editorial motion graphics, rough sketch, 2.5D collage, 3D layers, ElevenLabs word-sync and -14 LUFS SFX.",
+   "kind": "explainer",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "sukai213/bilibili-ai-video",
    "path": null,
    "stars": 9,
@@ -3613,6 +3643,16 @@
    "security_grade": "safe",
    "language": "Go Template",
    "license": null
+  },
+  {
+   "repo_full_name": "Ali-Aria/aria-animator",
+   "path": null,
+   "stars": 8,
+   "description": "阿梨动画机（Aria Animator）：使用 Remotion、豆包配音和霞鹜文楷制作可编辑动画讲解视频的 AI Agent Skill。",
+   "kind": "explainer",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
   },
   {
    "repo_full_name": "Tao-of-Sailing/rea-video-free",
@@ -3662,16 +3702,6 @@
    "kind": "explainer",
    "security_grade": "safe",
    "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "Ali-Aria/aria-animator",
-   "path": null,
-   "stars": 7,
-   "description": "阿梨动画机（Aria Animator）：使用 Remotion、豆包配音和霞鹜文楷制作可编辑动画讲解视频的 AI Agent Skill。",
-   "kind": "explainer",
-   "security_grade": "safe",
-   "language": "TypeScript",
    "license": "MIT"
   },
   {
@@ -3739,16 +3769,6 @@
    "path": null,
    "stars": 7,
    "description": "Free Claude Code skill: give Claude one video, get a new animation in that style. It measures the style, builds the video in Remotion and scores the render against the original.",
-   "kind": "explainer",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "omnieditxstudio-IT/antigravity-animation-skill",
-   "path": null,
-   "stars": 7,
-   "description": "Free open-source multi-style AI animation and explainer video skill suite for Antigravity, Gemini CLI, Claude Code and Codex. Non-robotic 2D character acting (2-bone IK), editorial motion graphics, rough sketch, 2.5D collage, 3D layers, ElevenLabs word-sync and -14 LUFS SFX.",
    "kind": "explainer",
    "security_grade": "safe",
    "language": "Python",
@@ -3967,7 +3987,7 @@
   {
    "repo_full_name": "EverMind-AI/Raven",
    "path": "skills/git-story-film",
-   "stars": 6448,
+   "stars": 6452,
    "description": "Direct a two-minute hand-drawn animated film from a repository's Git history: story, character, storyboard, HTML review studio, then a 4K/60fps MP4.",
    "kind": "explainer",
    "security_grade": "safe",
@@ -3977,7 +3997,7 @@
   {
    "repo_full_name": "FireRedTeam/FireRed-OpenStoryline",
    "path": null,
-   "stars": 3834,
+   "stars": 3835,
    "description": "FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling.",
    "kind": "editing",
    "security_grade": "safe",
@@ -3987,7 +4007,7 @@
   {
    "repo_full_name": "0xsline/OpenChatCut",
    "path": null,
-   "stars": 3659,
+   "stars": 3666,
    "description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
    "kind": "editing",
    "security_grade": "safe",
@@ -3997,7 +4017,7 @@
   {
    "repo_full_name": "Agentchengfeng/chengfeng-videocut-skills",
    "path": null,
-   "stars": 3330,
+   "stars": 3333,
    "description": "用 Claude Code Skills 做的视频剪辑 Agent",
    "kind": "editing",
    "security_grade": "safe",
@@ -4007,7 +4027,7 @@
   {
    "repo_full_name": "JimLiu/baocut",
    "path": null,
-   "stars": 1995,
+   "stars": 1996,
    "description": "BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4017,7 +4037,7 @@
   {
    "repo_full_name": "Barty-Bart/motion-graphics",
    "path": null,
-   "stars": 1845,
+   "stars": 1864,
    "description": "Motion-graphics skills for Claude Code and Codex.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4027,7 +4047,7 @@
   {
    "repo_full_name": "pireel/pireel",
    "path": null,
-   "stars": 1582,
+   "stars": 1588,
    "description": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4037,7 +4057,7 @@
   {
    "repo_full_name": "Vibha-Ramprakash/claude-video-effects",
    "path": null,
-   "stars": 1577,
+   "stars": 1584,
    "description": "56 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behind-your-head layers. From Hop Studio by @vibha.in.progress",
    "kind": "editing",
    "security_grade": "safe",
@@ -4047,7 +4067,7 @@
   {
    "repo_full_name": "kurbaitaev/ghost-editor",
    "path": null,
-   "stars": 1412,
+   "stars": 1432,
    "description": "Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 21 styles.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4057,7 +4077,7 @@
   {
    "repo_full_name": "hetpatel-11/Adobe_Premiere_Pro_MCP",
    "path": null,
-   "stars": 1073,
+   "stars": 1078,
    "description": "Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4067,7 +4087,7 @@
   {
    "repo_full_name": "AgriciDaniel/claude-shorts",
    "path": null,
-   "stars": 871,
+   "stars": 885,
    "description": "Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping",
    "kind": "editing",
    "security_grade": "safe",
@@ -4087,7 +4107,7 @@
   {
    "repo_full_name": "zenstory-ai/video-recap-skills",
    "path": null,
-   "stars": 694,
+   "stars": 698,
    "description": "AI 视频解说 Agent 技能包：自动切镜、看画面写解说词、配音混音合成成片，可导出剪映/CapCut 草稿，无需 GPU ｜ Agent skills for narrated video recaps & CapCut drafts",
    "kind": "editing",
    "security_grade": "safe",
@@ -4097,7 +4117,7 @@
   {
    "repo_full_name": "leancoderkavy/premiere-pro-mcp",
    "path": null,
-   "stars": 666,
+   "stars": 672,
    "description": "Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4107,7 +4127,7 @@
   {
    "repo_full_name": "Jaycheng1103/chatgpt-video-editing-skills",
    "path": null,
-   "stars": 660,
+   "stars": 661,
    "description": "用 ChatGPT／Codex 安裝 AI 剪輯環境，並依八大步驟完成可驗證的短影音剪輯。",
    "kind": "editing",
    "security_grade": "safe",
@@ -4127,7 +4147,7 @@
   {
    "repo_full_name": "sakuraoxo-clio/weiyu-vibevideo-skills",
    "path": null,
-   "stars": 565,
+   "stars": 578,
    "description": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
    "kind": "editing",
    "security_grade": "safe",
@@ -4137,7 +4157,7 @@
   {
    "repo_full_name": "hassancs91/claude-youtube-editor",
    "path": null,
-   "stars": 417,
+   "stars": 418,
    "description": "Record the talking head, Claude Code does the rest: the cut, the visuals, the voice, the sound effects, the thumbnail, and the YouTube upload. Every screen moment is built as Remotion TSX code, never screen-recorded.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4147,7 +4167,7 @@
   {
    "repo_full_name": "Melvynx/video-agent-skills",
    "path": null,
-   "stars": 321,
+   "stars": 322,
    "description": "Free Claude Code skills to script, edit and publish your videos: Shorts, Reels, TikTok and YouTube. Own render engine, runs on your computer.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4207,7 +4227,7 @@
   {
    "repo_full_name": "0xpratzyy/subtle",
    "path": null,
-   "stars": 187,
+   "stars": 188,
    "description": "Local animated captions and beat-synced lyric videos. 26 styles for Codex, Claude Code and the command line.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4217,7 +4237,7 @@
   {
    "repo_full_name": "alisadiq-ai/favstash-ai-video-editing-skills",
    "path": null,
-   "stars": 185,
+   "stars": 186,
    "description": "AI video editing skills for Claude Code and Codex: Reels, TikToks, Shorts and YouTube explainers in 99 film looks, watched live in FavStash Studio.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4237,7 +4257,7 @@
   {
    "repo_full_name": "artemnovitckii/claude-editing-skills",
    "path": null,
-   "stars": 163,
+   "stars": 164,
    "description": "Claude Code skills that edit your talking-head clips into reels: trial reels, behind the person, explainer, split screen, ranking list, storytelling. Rendered locally with HyperFrames.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4247,11 +4267,21 @@
   {
    "repo_full_name": "ayushozha/AdobePremiereProMCP",
    "path": null,
-   "stars": 158,
+   "stars": 159,
    "description": "An open-source bridge between AI assistants and Adobe Premiere Pro, for supported editing workflows. Go, Rust, Python, and TypeScript.",
    "kind": "editing",
    "security_grade": "safe",
    "language": "Go",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "RoverEva/eva-video-style",
+   "path": null,
+   "stars": 142,
+   "description": "Open-source AI video editing skill for talking-head videos. Features ready-to-use templates, cinematic effects, motion graphics, and animated captions. Choose a style and let AI edit!  开源 AI 口播视频剪辑工具，内置多种模板、电影级特效、动态图形及动画字幕。选择风格，导入视频，让 AI 帮你高效完成剪辑！",
+   "kind": "editing",
+   "security_grade": "safe",
+   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -4265,16 +4295,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "RoverEva/eva-video-style",
-   "path": null,
-   "stars": 136,
-   "description": "Open-source AI video editing skill for talking-head videos. Features ready-to-use templates, cinematic effects, motion graphics, and animated captions. Choose a style and let AI edit!  开源 AI 口播视频剪辑工具，内置多种模板、电影级特效、动态图形及动画字幕。选择风格，导入视频，让 AI 帮你高效完成剪辑！",
-   "kind": "editing",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "louisedesadeleer/cut-video",
    "path": null,
    "stars": 129,
@@ -4282,6 +4302,16 @@
    "kind": "editing",
    "security_grade": "safe",
    "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "JUNKDOGE-JOE/after-effects-mcp",
+   "path": null,
+   "stars": 118,
+   "description": "AI-powered Adobe After Effects automation via MCP. Chat in a CEP panel or connect external agents, with 16 tools for editing, previews, recovery, reusable scripts, and multi-instance workflows.",
+   "kind": "editing",
+   "security_grade": "safe",
+   "language": "JavaScript",
    "license": "MIT"
   },
   {
@@ -4295,24 +4325,24 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "JUNKDOGE-JOE/after-effects-mcp",
-   "path": null,
-   "stars": 115,
-   "description": "AI-powered Adobe After Effects automation via MCP. Chat in a CEP panel or connect external agents, with 16 tools for editing, previews, recovery, reusable scripts, and multi-instance workflows.",
-   "kind": "editing",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "naomimetzger/cookbook",
    "path": null,
-   "stars": 111,
+   "stars": 113,
    "description": "10 free editing recipes for Claude Code and Codex. Tasteful talking-head edits, one effect at a time: a still first, and it only renders on your yes.",
    "kind": "editing",
    "security_grade": "safe",
    "language": "Python",
    "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "Jadouminou/final-phase-lite",
+   "path": null,
+   "stars": 105,
+   "description": "A free window for the videos you make with Claude Code or OpenCode: watch the AI work, play the video without rendering, circle anything and say what to change.",
+   "kind": "editing",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
   },
   {
    "repo_full_name": "whystrohm/shotkit",
@@ -4335,19 +4365,9 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "Jadouminou/final-phase-lite",
-   "path": null,
-   "stars": 103,
-   "description": "A free window for the videos you make with Claude Code or OpenCode: watch the AI work, play the video without rendering, circle anything and say what to change.",
-   "kind": "editing",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "soyenriquerocha/video-editor-architect",
    "path": null,
-   "stars": 89,
+   "stars": 90,
    "description": "Clónalo, ábrelo en Claude Code y un agente te guía para entrenar tu propio estilo de edición de reels. Claude dirige, Remotion renderiza. macOS y Windows, ES/EN. Por @soyenriquerocha · tododeia.",
    "kind": "editing",
    "security_grade": "caution",
@@ -4358,7 +4378,7 @@
    "repo_full_name": "AISEO-VirtualabDigital/mcp-video-editor",
    "path": null,
    "stars": 85,
-   "description": "Wag na kayo magbayad ng 5k PHP. Ito na — libre. MCP server for CapCut + OpenCut from Cursor, Claude, Codex, Antigravity, OpenCode, KiloCode, Qwen Code and ZCode. 59 tools: timeline editing, effects catalog, voiceover (OpenAI/ElevenLabs), Remotion/HyperFrames render. Premiere/Filmora export is BETA and untested. Dry-run safe.",
+   "description": "MCP server for CapCut + OpenCut + Blender (live VSE bridge) from Cursor, Claude, Codex, Antigravity, OpenCode, KiloCode, Qwen Code and ZCode. 59 tools: timeline editing, effects catalog, voiceover (OpenAI/ElevenLabs), Remotion/HyperFrames/Blender render. Dry-run safe. Blender samples in /samples.",
    "kind": "editing",
    "security_grade": "safe",
    "language": "TypeScript",
@@ -4377,7 +4397,7 @@
   {
    "repo_full_name": "frankShan001/CutVoke",
    "path": null,
-   "stars": 75,
+   "stars": 76,
    "description": "Open-source AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you do. Local-first desktop app for Windows, macOS and Linux, with editable captions, transcript-based cuts, reusable effects and FFmpeg export. An open-source CapCut alternative you can script.",
    "kind": "editing",
    "security_grade": "safe",
@@ -4433,6 +4453,16 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
+  },
+  {
+   "repo_full_name": "Denkocut/denkocut",
+   "path": null,
+   "stars": 33,
+   "description": "AI-native video editor for human-led content.  Agents edit directly in the editor or via a CLI/MCP while people review. Compatible with local AI models, Claude Code and Codex.",
+   "kind": "editing",
+   "security_grade": "safe",
+   "language": "Rust",
+   "license": "AGPL-3.0"
   },
   {
    "repo_full_name": "skailabinfo/claude-video-harness",
@@ -4547,7 +4577,7 @@
   {
    "repo_full_name": "griffinwooldridge/talking-head-editor",
    "path": null,
-   "stars": 17,
+   "stars": 18,
    "description": "A Claude skill that edits raw talking-head footage: tight cuts, clean voice, captions and motion graphics as code",
    "kind": "editing",
    "security_grade": "safe",
@@ -4563,16 +4593,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "Denkocut/denkocut",
-   "path": null,
-   "stars": 16,
-   "description": "AI-native video editor for human-led content.  Agents edit directly in the editor or via a CLI/MCP while people review. Compatible with local AI models, Claude Code and Codex.",
-   "kind": "editing",
-   "security_grade": "safe",
-   "language": "Rust",
-   "license": "AGPL-3.0"
   },
   {
    "repo_full_name": "ZiadAbdelkarim/beat-synced-edit",
@@ -4603,6 +4623,16 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
+  },
+  {
+   "repo_full_name": "yerinsabraham/video-edit-skill",
+   "path": null,
+   "stars": 13,
+   "description": "Drop your raw clips, type /video-edit, get a finished short-form video. Best takes, kinetic captions, words behind you, logos, UI demos, zooms, sound, grade. Local-first Claude Code + Codex skill.",
+   "kind": "editing",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "brookejlacey/boring-tools",
@@ -4643,16 +4673,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": null
-  },
-  {
-   "repo_full_name": "yerinsabraham/video-edit-skill",
-   "path": null,
-   "stars": 12,
-   "description": "Drop your raw clips, type /video-edit, get a finished short-form video. Best takes, kinetic captions, words behind you, logos, UI demos, zooms, sound, grade. Local-first Claude Code + Codex skill.",
-   "kind": "editing",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "ctskool/claude-edit",
@@ -4787,7 +4807,7 @@
   {
    "repo_full_name": "doorlessai/stickman-video-director",
    "path": null,
-   "stars": 12256,
+   "stars": 12465,
    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4797,7 +4817,7 @@
   {
    "repo_full_name": "PopostAI/popost",
    "path": null,
-   "stars": 3350,
+   "stars": 4035,
    "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4807,7 +4827,7 @@
   {
    "repo_full_name": "artemnovitckii/claude-animation-skills",
    "path": null,
-   "stars": 3051,
+   "stars": 3145,
    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4817,7 +4837,7 @@
   {
    "repo_full_name": "adunext/adu-motion-video",
    "path": null,
-   "stars": 1260,
+   "stars": 1264,
    "description": "阿杜的 AI 剪辑 Skill｜全系列模板已升级为 MotionGit .motion 开放格式，下载后直接发给助手即可创作。下载：https://motiongit.com/adunext ｜精选阿杜与 Opus 5.5 制作的代码级动画模板，适合口播、知识讲解，支持多平台、多助手。",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4827,7 +4847,7 @@
   {
    "repo_full_name": "lumtekvn/lumreels",
    "path": null,
-   "stars": 893,
+   "stars": 921,
    "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4837,7 +4857,7 @@
   {
    "repo_full_name": "fendouai/ViralForge",
    "path": null,
-   "stars": 586,
+   "stars": 587,
    "description": "Agent-native viral video studio: deconstruct scripts, replicate structures, export editable projects and costed variants. Website: https://wearai.net/ai-video-generator",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4847,7 +4867,7 @@
   {
    "repo_full_name": "hassancs91/claude-faceless-shorts-creator",
    "path": null,
-   "stars": 452,
+   "stars": 453,
    "description": "A faceless YouTube-Shorts factory driven by Claude Code: pure-TSX Remotion visuals, ElevenLabs voice with word-exact captions, library-first sound design. 12 complete example shorts included.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4875,24 +4895,24 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "0xS4N4TG/papercut-explainer",
-   "path": null,
-   "stars": 314,
-   "description": "Short vertical cut-paper explainer reels, made by your coding agent. Nine Agent Skills plus a Remotion library. Works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot and more.",
-   "kind": "shorts",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "mattypark/Motion-graphics-skill",
    "path": null,
-   "stars": 309,
+   "stars": 319,
    "description": "Best Motion graphics and video editing skill for Claude Code, Codex and Cursor. Plan, animate, edit, caption and sound-design complete videos, rendered locally without After Effects.",
    "kind": "shorts",
    "security_grade": "safe",
    "language": "Shell",
    "license": null
+  },
+  {
+   "repo_full_name": "0xS4N4TG/papercut-explainer",
+   "path": null,
+   "stars": 316,
+   "description": "Short vertical cut-paper explainer reels, made by your coding agent. Nine Agent Skills plus a Remotion library. Works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot and more.",
+   "kind": "shorts",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
   },
   {
    "repo_full_name": "Cuongyd196/remotion-cuongit-template",
@@ -4907,7 +4927,7 @@
   {
    "repo_full_name": "openclaw-easy/ViralMint",
    "path": null,
-   "stars": 235,
+   "stars": 237,
    "description": "Open-source Opus Clip and vidIQ alternative: a local-first AI video editor with a video editing MCP server. Clip long videos into captioned shorts, scout trending videos and outliers, turn scripts into videos, design motion graphics. The open-source edition of ViralMint (viralmint.net). Runs on your own API keys. AGPL-3.0.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4917,7 +4937,7 @@
   {
    "repo_full_name": "haiderfarooq3/paper-reel",
    "path": null,
-   "stars": 170,
+   "stars": 171,
    "description": "Claude Code skill: faceless 9:16 explainer reels in a cut-paper style. Voice-timed scenes, word-by-word captions. Free, local, no API keys.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4927,7 +4947,7 @@
   {
    "repo_full_name": "Chamanrajragu/purffle-shorts",
    "path": null,
-   "stars": 154,
+   "stars": 155,
    "description": "Free open-source AI YouTube Shorts generator and faceless video maker in Python. Any LLM (GPT, Claude, Gemini, Ollama) writes scripts; text-to-speech, stock footage or AI images, word-synced captions, text-message chat and Reddit story videos, podcast and long video clipping, YouTube auto-upload and scheduling. TikTok and Reels ready. MCP server.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4937,7 +4957,7 @@
   {
    "repo_full_name": "SpaceZephyr/map-motion",
    "path": null,
-   "stars": 149,
+   "stars": 150,
    "description": "地图动效视频 Claude Code skill：基于高德地图真实路线/边界/卫星底图，做地球俯冲、vlog 我在这里、徒步海拔、骑行旅程、航线、行政区高亮等地图动画，12 种风格",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4947,7 +4967,7 @@
   {
    "repo_full_name": "pddamq/ReelFlow",
    "path": null,
-   "stars": 132,
+   "stars": 133,
    "description": "Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools | 抖音官方 CLI 可视化工作台：抖音/小红书/B站/快手/TikTok/视频号多平台发布、官方提逐字稿、AI 爆款拆解、直播 9:16 高光切片与 Claude/Cursor MCP",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4987,7 +5007,7 @@
   {
    "repo_full_name": "BetaVersionHQ/beta-version-toon-studio",
    "path": null,
-   "stars": 103,
+   "stars": 104,
    "description": "Turn an idea or your own script into a 9:16 animated cartoon short with Claude Code and Blender.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -4997,7 +5017,7 @@
   {
    "repo_full_name": "HeyChengC/bighead-collage",
    "path": null,
-   "stars": 103,
+   "stars": 104,
    "description": "大头拼贴人物短片 Skill：给选题和文案，AI 一键出 9:16 竖屏人物故事视频（Claude Code / Codex）",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5007,7 +5027,7 @@
   {
    "repo_full_name": "gitroomhq/postiz-content-skills",
    "path": null,
-   "stars": 98,
+   "stars": 99,
    "description": "Claude Code skills that turn one article into an SEO blog post and a 30s Short with your AI twin, scheduled with Postiz",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5017,7 +5037,7 @@
   {
    "repo_full_name": "enraidev/lyricsenrai",
    "path": null,
-   "stars": 95,
+   "stars": 98,
    "description": "LyricsEnrai (/lyricsenrai) — 3D Curved OLED Monitor VS Code kinetic coding lyric typography (1080x1920 @ 120fps + TikTok HD 60fps) & forensic reference video cloner for Antigravity and Claude Code.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5027,7 +5047,7 @@
   {
    "repo_full_name": "ymybxx/SoloMCN",
    "path": null,
-   "stars": 83,
+   "stars": 84,
    "description": "把 Claude Code 变成你的短视频团队：不搭工作流，直接让 Claude 干活，从国内热榜、推特热帖到抖音、小红书、B站、YouTube、推特发布。Turn Claude Code into your short-video team — no workflows, from trends and X posts to publishing.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5037,7 +5057,7 @@
   {
    "repo_full_name": "Maartenlouis/remotion-ads",
    "path": null,
-   "stars": 76,
+   "stars": 77,
    "description": "Claude Code skill for creating Instagram Reels & Carousel ads with Remotion",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5057,7 +5077,7 @@
   {
    "repo_full_name": "SyedBahjat/claude-stickman-shorts",
    "path": null,
-   "stars": 58,
+   "stars": 60,
    "description": "Claude Code skill that makes stick-figure 'You Decide' story shorts and clones ANY video format (explainers, top-10s, quizzes, stories, long-form) for YouTube Shorts, TikTok & Reels. Script, animation, AI voices, captions, copyright-free SFX. Remotion.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5082,6 +5102,16 @@
    "kind": "shorts",
    "security_grade": "safe",
    "language": "CSS",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "playlikemen/roblox-reels-skill",
+   "path": null,
+   "stars": 56,
+   "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+   "kind": "shorts",
+   "security_grade": "safe",
+   "language": "TypeScript",
    "license": "MIT"
   },
   {
@@ -5115,19 +5145,9 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "playlikemen/roblox-reels-skill",
-   "path": null,
-   "stars": 47,
-   "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
-   "kind": "shorts",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "Matteoikarieth96/cartoon-shorts-skill",
    "path": null,
-   "stars": 44,
+   "stars": 46,
    "description": "Claude Code skill: interview-first animated cartoon shorts (9:16) for YouTube Shorts, TikTok and Reels, rendered locally with SVG, headless Chrome and ffmpeg",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5167,7 +5187,7 @@
   {
    "repo_full_name": "ghost1412/shorts-generator",
    "path": null,
-   "stars": 34,
+   "stars": 35,
    "description": "Self-hosted Opus Clip / Klap / Vizard alternative: turn long videos into captioned 9:16 Shorts with local Whisper, face tracking, active-speaker cuts and Remotion captions. MCP-ready, MIT.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5177,7 +5197,7 @@
   {
    "repo_full_name": "social-media-skills/remotion-shorts-skill",
    "path": null,
-   "stars": 34,
+   "stars": 35,
    "description": "Remotion skill, free: Claude Code, Codex, Cursor and OpenClaw turn a topic, data or changelog into kinetic-text shorts for TikTok, Reels and YouTube Shorts, rendered locally. Mac, Windows, Linux.",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5207,7 +5227,7 @@
   {
    "repo_full_name": "artemiimillier/skill-multik",
    "path": null,
-   "stars": 31,
+   "stars": 32,
    "description": "Скилл Мультик для Claude Code: плотный объясняющий мультролик 9:16 на Remotion — событие под каждое слово",
    "kind": "shorts",
    "security_grade": "safe",
@@ -5375,6 +5395,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "WakeCC/video-replication-1to1-skill",
+   "path": null,
+   "stars": 13,
+   "description": "Agent skill for 1:1 short-video replication: measure hard numbers, lock first frame, tier templates, keep outfit and music. 一句话复刻爆款短视频。",
+   "kind": "shorts",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "XuHo-IT/Content-Agent-Kit",
    "path": null,
    "stars": 12,
@@ -5392,16 +5422,6 @@
    "kind": "shorts",
    "security_grade": "safe",
    "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "WakeCC/video-replication-1to1-skill",
-   "path": null,
-   "stars": 11,
-   "description": "Agent skill for 1:1 short-video replication: measure hard numbers, lock first frame, tier templates, keep outfit and music. 一句话复刻爆款短视频。",
-   "kind": "shorts",
-   "security_grade": "safe",
-   "language": null,
    "license": "MIT"
   },
   {
@@ -5515,6 +5535,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "inematds/skill-video-plan-editor",
+   "path": null,
+   "stars": 9,
+   "description": "Skill que transforma assunto/link em plano profissional de edição de vídeo (renderer-agnóstico) + render opcional via FFmpeg/Auto-Editor/HyperFrames",
+   "kind": "shorts",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "yigitozbahar/reels-motion-kit",
    "path": null,
    "stars": 9,
@@ -5532,16 +5562,6 @@
    "kind": "shorts",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "inematds/skill-video-plan-editor",
-   "path": null,
-   "stars": 8,
-   "description": "Skill que transforma assunto/link em plano profissional de edição de vídeo (renderer-agnóstico) + render opcional via FFmpeg/Auto-Editor/HyperFrames",
-   "kind": "shorts",
-   "security_grade": "safe",
-   "language": "HTML",
    "license": "MIT"
   },
   {
@@ -5787,7 +5807,7 @@
   {
    "repo_full_name": "cclank/lanshu-create-ai-presenter-video",
    "path": null,
-   "stars": 3135,
+   "stars": 3137,
    "description": "Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image.",
    "kind": "avatar",
    "security_grade": "safe",
@@ -5797,7 +5817,7 @@
   {
    "repo_full_name": "heygen-com/skills",
    "path": null,
-   "stars": 607,
+   "stars": 609,
    "description": "HeyGen AI agent skills — avatar creation and video production via the v3 Video Agent pipeline",
    "kind": "avatar",
    "security_grade": "safe",
@@ -5897,7 +5917,7 @@
   {
    "repo_full_name": "lemomo-ai/lemo-opuscar",
    "path": null,
-   "stars": 30492,
+   "stars": 30750,
    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
    "kind": "story",
    "security_grade": "safe",
@@ -5907,7 +5927,7 @@
   {
    "repo_full_name": "alchaincyf/huashu-art-motion",
    "path": null,
-   "stars": 8839,
+   "stars": 8867,
    "description": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
    "kind": "story",
    "security_grade": "safe",
@@ -5917,7 +5937,7 @@
   {
    "repo_full_name": "JohnHeibel/ClaudeAnimationBase",
    "path": null,
-   "stars": 3707,
+   "stars": 3710,
    "description": "A starter kit for animating hand-painted cartoons with Claude: p5.js + p5.brush, the Clawd character, 31 acted emotions and a guide for the model",
    "kind": "story",
    "security_grade": "safe",
@@ -5937,7 +5957,7 @@
   {
    "repo_full_name": "ffroliva/gflow-cli",
    "path": null,
-   "stars": 2358,
+   "stars": 2389,
    "description": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
    "kind": "story",
    "security_grade": "safe",
@@ -5947,7 +5967,7 @@
   {
    "repo_full_name": "edenfunf/reelmimic",
    "path": null,
-   "stars": 2074,
+   "stars": 2082,
    "description": "Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex agents rebuild its pacing, shots and transitions as a new original animation.",
    "kind": "story",
    "security_grade": "safe",
@@ -5957,7 +5977,7 @@
   {
    "repo_full_name": "JamesDimachkie/make-the-film",
    "path": null,
-   "stars": 904,
+   "stars": 917,
    "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
    "kind": "story",
    "security_grade": "safe",
@@ -5967,7 +5987,7 @@
   {
    "repo_full_name": "Lanqiao-Luca/ai-video-marker",
    "path": null,
-   "stars": 737,
+   "stars": 756,
    "description": "🎬 AI 视频制作与 AIGC 创作工作流（AI Video Creation Workflow）｜用 AI 制作视频、像素动画与漫画短片｜分镜、素材、配乐、模板与可运行 Python 示例｜Blender 分层动画与剪映制作方法",
    "kind": "story",
    "security_grade": "safe",
@@ -5977,7 +5997,7 @@
   {
    "repo_full_name": "tuzhechen2005/opus-video-skills",
    "path": null,
-   "stars": 649,
+   "stars": 650,
    "description": "Video-making skills for Claude Opus 5.5 in Claude Code — every frame and note generated in code, one skill per style: hand-painted animation, kinetic-typography reels | 用 Claude Opus 5.5 以代码制作视频的技能合集",
    "kind": "story",
    "security_grade": "safe",
@@ -5987,7 +6007,7 @@
   {
    "repo_full_name": "lemomo-ai/lemo-animi",
    "path": null,
-   "stars": 635,
+   "stars": 644,
    "description": "Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。",
    "kind": "story",
    "security_grade": "safe",
@@ -5997,7 +6017,7 @@
   {
    "repo_full_name": "kelano86/what-if-animation",
    "path": null,
-   "stars": 477,
+   "stars": 478,
    "description": "A free skill for Claude Code and OpenCode (runs on a free model): one topic line in, a finished 15-25 s What If animated episode out. Every frame drawn in code (SVG + Remotion); voice and sound from ElevenLabs.",
    "kind": "story",
    "security_grade": "safe",
@@ -6007,7 +6027,7 @@
   {
    "repo_full_name": "mromidev/claude-blender-skills",
    "path": null,
-   "stars": 391,
+   "stars": 400,
    "description": "Free Claude skills for realistic Blender animations: full workflows + the real scripts behind my YouTube videos",
    "kind": "story",
    "security_grade": "safe",
@@ -6027,7 +6047,7 @@
   {
    "repo_full_name": "liyue-aigc/xianxia-cinematic-video-director",
    "path": null,
-   "stars": 285,
+   "stars": 286,
    "description": "Codex Skill for Eastern xianxia storyboards, camera movement and video continuity.",
    "kind": "story",
    "security_grade": "safe",
@@ -6037,7 +6057,7 @@
   {
    "repo_full_name": "buildwithhanif/claude-animation-skill",
    "path": null,
-   "stars": 218,
+   "stars": 219,
    "description": "Hand-drawn 2D animation written as code: detail bible, a detailed ant rig, brush/watercolour pen, frame-matched recreation loop, synthesised sound. Node canvas + ffmpeg.",
    "kind": "story",
    "security_grade": "safe",
@@ -6047,7 +6067,7 @@
   {
    "repo_full_name": "unclejobs-ai/motion-video-skill",
    "path": null,
-   "stars": 188,
+   "stars": 190,
    "description": "Agent Skill for 15–90 s motion graphics, promo and character videos: reference analysis, seven stage gates, Remotion and HyperFrames engines.",
    "kind": "story",
    "security_grade": "safe",
@@ -6057,7 +6077,7 @@
   {
    "repo_full_name": "JimLiu/taohuayuan",
    "path": null,
-   "stars": 186,
+   "stars": 189,
    "description": "桃花源记 3D 网页",
    "kind": "story",
    "security_grade": "safe",
@@ -6067,7 +6087,7 @@
   {
    "repo_full_name": "ChrisHKAI/ChrisHKAI-Video",
    "path": null,
-   "stars": 177,
+   "stars": 178,
    "description": "Paste a creator's X link, get a short film starring them as a 3D vinyl toy. A video skill for Claude Code, made entirely in code.",
    "kind": "story",
    "security_grade": "safe",
@@ -6077,7 +6097,7 @@
   {
    "repo_full_name": "thuann-vn/claude-3d-animated-shorts",
    "path": null,
-   "stars": 174,
+   "stars": 176,
    "description": "Claude skill: vertical 3D animated story Shorts (three.js) in the RicksClips style — real 3D characters, office/home sets, no AI video",
    "kind": "story",
    "security_grade": "safe",
@@ -6097,7 +6117,7 @@
   {
    "repo_full_name": "WinkLore/cartoon-shorts-kit",
    "path": null,
-   "stars": 131,
+   "stars": 145,
    "description": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scene, character kit and PASS/FAIL checkers.",
    "kind": "story",
    "security_grade": "safe",
@@ -6107,7 +6127,7 @@
   {
    "repo_full_name": "kodlaciz/yumurta-stili",
    "path": null,
-   "stars": 128,
+   "stars": 131,
    "description": "3B dünyada 2B yumurta kafalı karakterler: Claude ile koddan, ölçülmüş stil. three.js + Canvas 2D, Remotion yok.",
    "kind": "story",
    "security_grade": "safe",
@@ -6117,7 +6137,7 @@
   {
    "repo_full_name": "krishnagoswami52/stickman-skill",
    "path": null,
-   "stars": 115,
+   "stars": 129,
    "description": "Claude skill: cinematic stickman story videos as MP4 from code, with a free built-in AI voiceover (no ElevenLabs)",
    "kind": "story",
    "security_grade": "safe",
@@ -6127,7 +6147,7 @@
   {
    "repo_full_name": "iart-ai/javascript-animation-skills",
    "path": null,
-   "stars": 100,
+   "stars": 102,
    "description": "Every frame drawn in JavaScript — the Opus 5.5-style animation technique as agent skills: hand-drawn canvas animation, zero image assets, code-synthesized soundtrack, A/V sync check.",
    "kind": "story",
    "security_grade": "safe",
@@ -6155,6 +6175,16 @@
    "license": null
   },
   {
+   "repo_full_name": "BetaVersionHQ/beta-version-blox-studio",
+   "path": null,
+   "stars": 56,
+   "description": "Turn an idea or your own script into a 9:16 blocky 3D animated short with Claude Code and Blender.",
+   "kind": "story",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "hsynozdamar-byte/cinecode-studio",
    "path": null,
    "stars": 56,
@@ -6162,16 +6192,6 @@
    "kind": "story",
    "security_grade": "safe",
    "language": "HTML",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "BetaVersionHQ/beta-version-blox-studio",
-   "path": null,
-   "stars": 55,
-   "description": "Turn an idea or your own script into a 9:16 blocky 3D animated short with Claude Code and Blender.",
-   "kind": "story",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -6187,7 +6207,7 @@
   {
    "repo_full_name": "kelano86/style-short",
    "path": null,
-   "stars": 45,
+   "stars": 47,
    "description": "A free Claude Code skill: make an animated Short in any channel's style from three of its videos and your own idea, keep their rules, make the rest yours, then let Claude improve it in rounds. three.js + Remotion. MIT.",
    "kind": "story",
    "security_grade": "safe",
@@ -6225,6 +6245,16 @@
    "license": "NOASSERTION"
   },
   {
+   "repo_full_name": "manfye/blender-film-making",
+   "path": null,
+   "stars": 33,
+   "description": "Claude Code skills that make path-traced, scored animated shorts entirely from Python in headless Blender",
+   "kind": "story",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "AsadMoulviDev/reel-video",
    "path": null,
    "stars": 32,
@@ -6235,24 +6265,24 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "manfye/blender-film-making",
-   "path": null,
-   "stars": 32,
-   "description": "Claude Code skills that make path-traced, scored animated shorts entirely from Python in headless Blender",
-   "kind": "story",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "i-afaqrashid/claude-animation-studio",
    "path": null,
-   "stars": 27,
+   "stars": 29,
    "description": "Claude Code plugin: animated short films where every frame is drawn in code and the music is synthesized in code, perfectly synced.",
    "kind": "story",
    "security_grade": "safe",
    "language": "JavaScript",
    "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "29Sandesh/antigravity-animated-shorts",
+   "path": null,
+   "stars": 26,
+   "description": "Antigravity skill for 2D-in-3D vertical animated story shorts using Three.js and Remotion",
+   "kind": "story",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
   },
   {
    "repo_full_name": "garycaogan/gary-pixel-diary",
@@ -6262,16 +6292,6 @@
    "kind": "story",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "29Sandesh/antigravity-animated-shorts",
-   "path": null,
-   "stars": 25,
-   "description": "Antigravity skill for 2D-in-3D vertical animated story shorts using Three.js and Remotion",
-   "kind": "story",
-   "security_grade": "safe",
-   "language": "TypeScript",
    "license": "MIT"
   },
   {
@@ -6347,7 +6367,7 @@
   {
    "repo_full_name": "diffusionstudio/lottie",
    "path": null,
-   "stars": 5921,
+   "stars": 5926,
    "description": "Generate production-ready Lottie animations with Claude Code or Codex",
    "kind": "motion",
    "security_grade": "safe",
@@ -6357,7 +6377,7 @@
   {
    "repo_full_name": "alexgreensh/anidoodle",
    "path": null,
-   "stars": 3243,
+   "stars": 3265,
    "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
    "kind": "motion",
    "security_grade": "safe",
@@ -6367,7 +6387,7 @@
   {
    "repo_full_name": "nolangz/pixel2motion",
    "path": null,
-   "stars": 2807,
+   "stars": 2809,
    "description": "AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence.",
    "kind": "motion",
    "security_grade": "safe",
@@ -6377,7 +6397,7 @@
   {
    "repo_full_name": "WoYun520/gif-factory",
    "path": null,
-   "stars": 2230,
+   "stars": 2232,
    "description": "GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。",
    "kind": "motion",
    "security_grade": "safe",
@@ -6387,7 +6407,7 @@
   {
    "repo_full_name": "pyang5166/gbro-collage-broll",
    "path": null,
-   "stars": 2160,
+   "stars": 2164,
    "description": "半调纸拼贴 B-roll 生成 skill：三闸门审批，Gemini Omni Flash 首尾帧组装动画 | Editorial halftone paper-collage B-roll agent skill",
    "kind": "motion",
    "security_grade": "safe",
@@ -6407,7 +6427,7 @@
   {
    "repo_full_name": "ythx-101/live-panel-skill",
    "path": null,
-   "stars": 891,
+   "stars": 894,
    "description": "Agent skill + renderer: turn one JSON config (or an Excalidraw file) into an animated architecture diagram — terminal-style live panel or pastel infographic — as mp4 or a looping web page. 动态架构图 / agent 架构动图，适配 X 与小红书。",
    "kind": "motion",
    "security_grade": "safe",
@@ -6417,7 +6437,7 @@
   {
    "repo_full_name": "deenukhan/animation-styles",
    "path": null,
-   "stars": 442,
+   "stars": 449,
    "description": "39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every style, ready to retell with your own story.",
    "kind": "motion",
    "security_grade": "safe",
@@ -6427,7 +6447,7 @@
   {
    "repo_full_name": "lazypay/Archscribe",
    "path": null,
-   "stars": 402,
+   "stars": 403,
    "description": "Premium hand-drawn, dark-background animated architecture & process diagrams. Outputs editable .excalidraw + PNG + genuinely animated GIF. Codex/Claude skill.",
    "kind": "motion",
    "security_grade": "safe",
@@ -6437,7 +6457,7 @@
   {
    "repo_full_name": "YIAN6557/eian-riso-broll",
    "path": null,
-   "stars": 380,
+   "stars": 381,
    "description": "孔版双色风格的口播信息动画 Skill：逐字稿 → 1080×1920 竖屏 mp4 · Risograph-style info animations for talking-head videos",
    "kind": "motion",
    "security_grade": "safe",
@@ -6455,6 +6475,16 @@
    "license": "NOASSERTION"
   },
   {
+   "repo_full_name": "jasonc00person/claude-copy-style",
+   "path": null,
+   "stars": 220,
+   "description": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
+   "kind": "motion",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "HRuiCcc/RuiC-motion-reel",
    "path": null,
    "stars": 211,
@@ -6465,19 +6495,9 @@
    "license": "NOASSERTION"
   },
   {
-   "repo_full_name": "jasonc00person/claude-copy-style",
-   "path": null,
-   "stars": 210,
-   "description": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
-   "kind": "motion",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "NOASSERTION"
-  },
-  {
    "repo_full_name": "Liamrjohnston/remotion-motion-graphics-skill",
    "path": null,
-   "stars": 204,
+   "stars": 206,
    "description": "Production-ready Remotion motion graphics skills for AI video workflows",
    "kind": "motion",
    "security_grade": "safe",
@@ -6487,7 +6507,7 @@
   {
    "repo_full_name": "kelvinkn17/skills",
    "path": null,
-   "stars": 139,
+   "stars": 140,
    "description": "Free animation skills for Claude Code and Codex: 3D particle animations and animated isometric icons.",
    "kind": "motion",
    "security_grade": "safe",
@@ -6497,7 +6517,7 @@
   {
    "repo_full_name": "aedev-tools/adobe-agent-skills",
    "path": null,
-   "stars": 123,
+   "stars": 124,
    "description": "Adobe After Effects for AI agents. An open-source Agent Skill for Codex, Claude Code, Cursor and other local agents. 66 scripts for animation, previews, templates and rendering.",
    "kind": "motion",
    "security_grade": "safe",
@@ -6525,20 +6545,20 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "fantuan-lab/animated-sticker-studio",
+   "repo_full_name": "dillydog580/animate-roblox-characters",
    "path": null,
-   "stars": 80,
-   "description": "One character image → a full pack of animated chat stickers (WeChat / Telegram / LINE / Discord). Claude Code & Codex skill · 给 AI 一张图，做一整套会动的表情包",
+   "stars": 82,
+   "description": "AI-driven Roblox R6/R15 animation skill for Codex and Claude, using authentic Blender rigs, audited keyframing, Roblox export, and verified GIF previews.",
    "kind": "motion",
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
   },
   {
-   "repo_full_name": "dillydog580/animate-roblox-characters",
+   "repo_full_name": "fantuan-lab/animated-sticker-studio",
    "path": null,
-   "stars": 78,
-   "description": "AI-driven Roblox R6/R15 animation skill for Codex and Claude, using authentic Blender rigs, audited keyframing, Roblox export, and verified GIF previews.",
+   "stars": 80,
+   "description": "One character image → a full pack of animated chat stickers (WeChat / Telegram / LINE / Discord). Claude Code & Codex skill · 给 AI 一张图，做一整套会动的表情包",
    "kind": "motion",
    "security_grade": "safe",
    "language": "Python",
@@ -6567,7 +6587,7 @@
   {
    "repo_full_name": "iart-ai/kinetic-typography-skills",
    "path": null,
-   "stars": 58,
+   "stars": 59,
    "description": "Kinetic typography skills for AI coding agents — turn text into beat-synced, animated type for social, titles, and lyric videos.",
    "kind": "motion",
    "security_grade": "safe",
@@ -6597,7 +6617,7 @@
   {
    "repo_full_name": "AgriciDaniel/claude-gif",
    "path": null,
-   "stars": 39,
+   "stars": 40,
    "description": "Ultimate GIF creator skill for Claude Code. 6 generation pipelines: Remotion, Veo 3.1, SVG-to-transparent-GIF, FFmpeg, image sequences, AI frames. Palette optimization, perfect loops, platform sizing.",
    "kind": "motion",
    "security_grade": "safe",
@@ -6607,7 +6627,7 @@
   {
    "repo_full_name": "awesome-skills/manim-skill",
    "path": null,
-   "stars": 31,
+   "stars": 32,
    "description": "Manim animation skill for Claude Code - create programmatic animations for technical blogs and educational content",
    "kind": "motion",
    "security_grade": "safe",
@@ -6787,7 +6807,7 @@
   {
    "repo_full_name": "YanKaFei/ascii-h3-director",
    "path": null,
-   "stars": 6,
+   "stars": 7,
    "description": "An ASCII / kinetic-typography director for MiniMax H3, with deterministic preview and seam-checked continuation. DSH plugin + portable Agent Skill.",
    "kind": "motion",
    "security_grade": "safe",
@@ -6817,7 +6837,7 @@
   {
    "repo_full_name": "jtydhr88/screenwriting-skills",
    "path": null,
-   "stars": 2363,
+   "stars": 2367,
    "description": "Professional agent skills for screenwriting, television writing and dramaturgy",
    "kind": "craft",
    "security_grade": "safe",
@@ -6827,7 +6847,7 @@
   {
    "repo_full_name": "eternityspring/reelbench-skills",
    "path": null,
-   "stars": 1289,
+   "stars": 1292,
    "description": "Learning notes and tooling skills for AI video - AI 视频相关的学习与工具 skill",
    "kind": "craft",
    "security_grade": "safe",
@@ -6837,7 +6857,7 @@
   {
    "repo_full_name": "gnipbao/minimax-h3-video-reverse-skill",
    "path": null,
-   "stars": 362,
+   "stars": 363,
    "description": "MiniMax H3 视频反推 Skill：真实镜头、首帧与动态提示词、AUTO/T2VA/I2V/DUAL，附中文教程与验证工具。",
    "kind": "craft",
    "security_grade": "safe",
@@ -6897,7 +6917,7 @@
   {
    "repo_full_name": "sharon-laicc/viral-video-decomposer",
    "path": null,
-   "stars": 16,
+   "stars": 17,
    "description": "拆解爆款短视频，生成镜头级拉片、爆款机制、AI 生产蓝图和视频生成 brief 的 Codex/Claude skill。｜A Codex/Claude skill for decomposing hot short videos into shot-by-shot analysis, reusable production blueprints, and AI-ready video generation briefs.",
    "kind": "craft",
    "security_grade": "safe",
@@ -6917,7 +6937,7 @@
   {
    "repo_full_name": "JohnHeibel/PDoomVideo",
    "path": null,
-   "stars": 3119,
+   "stars": 3121,
    "description": "Source code for the Claude Opus 5.5 music video for I'm Upping My P(doom)",
    "kind": "music",
    "security_grade": "safe",
@@ -6927,7 +6947,7 @@
   {
    "repo_full_name": "EGSECDA/vocaloid-style-mv-pipeline",
    "path": null,
-   "stars": 355,
+   "stars": 358,
    "description": "Production pipeline and Claude Code skill for Vocaloid-style hand-drawn (手書き) lyric music videos: deterministic Canvas2D/WebGL2 animation engine, JIZURA lyric motion, AI illustration, Blender toon 3D, headless rendering to 16:9 and 9:16.",
    "kind": "music",
    "security_grade": "safe",
@@ -7047,7 +7067,7 @@
   {
    "repo_full_name": "chenqianshinian/music-mv-studio",
    "path": null,
-   "stars": 13,
+   "stars": 14,
    "description": "音乐视频（MV）制作 Agent Skill：把「一首歌 + 一份歌词」做成竖版 MV —— 导演方法 + 跑过七首长片的生成管线 + 像素级质检 + 41 条真实踩坑清单｜Music-video (MV) production skill for AI agents",
    "kind": "music",
    "security_grade": "safe",
@@ -7125,20 +7145,20 @@
    "license": null
   },
   {
-   "repo_full_name": "BusyBee3333/viral-video-edit-skills",
+   "repo_full_name": "famfamfam/code-cartoon",
    "path": null,
-   "stars": 5,
-   "description": "Claude/Codex skills for beat-synced, effect-integrated short-form music video edits: song analysis, footage sourcing/QA, hook writing, onset-locked cutting, integrated audio-reactive FX, cinematic grade, delivery QA.",
+   "stars": 6,
+   "description": "Claude Code skill that makes animated videos by writing code: cartoons, explainers, music clips. Every frame is drawn by a program (canvas, three.js) and rendered to MP4 on your machine — no AI video models.",
    "kind": "music",
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
   },
   {
-   "repo_full_name": "famfamfam/code-cartoon",
+   "repo_full_name": "BusyBee3333/viral-video-edit-skills",
    "path": null,
    "stars": 5,
-   "description": "Claude Code skill that makes animated videos by writing code: cartoons, explainers, music clips. Every frame is drawn by a program (canvas, three.js) and rendered to MP4 on your machine — no AI video models.",
+   "description": "Claude/Codex skills for beat-synced, effect-integrated short-form music video edits: song analysis, footage sourcing/QA, hook writing, onset-locked cutting, integrated audio-reactive FX, cinematic grade, delivery QA.",
    "kind": "music",
    "security_grade": "safe",
    "language": "Python",
