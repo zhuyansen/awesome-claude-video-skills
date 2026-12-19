@@ -1129,6 +1129,16 @@
   "file": "ahmdd4vd__MotionCraft.gif",
   "still": "ahmdd4vd__MotionCraft.jpg"
  },
+ "aimvgg/claude-video-editing-skills": {
+  "repo": "aimvgg/claude-video-editing-skills",
+  "url": "https://raw.githubusercontent.com/zealous1/dylan-patel-hype-video/master/assets/newspaper-to-podcast.gif",
+  "alt": "The podcast section of the Dylan Patel hype video, where each clip shows the sea",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 4970396,
+  "file": "aimvgg__claude-video-editing-skills.gif",
+  "still": "aimvgg__claude-video-editing-skills.jpg"
+ },
  "aiwalakapil/awk-studio": {
   "repo": "aiwalakapil/awk-studio",
   "url": "https://raw.githubusercontent.com/aiwalakapil/awk-studio/HEAD/docs/hero.gif",
@@ -2539,6 +2549,16 @@
   "file": "new-xp__ultrademo.gif",
   "still": "new-xp__ultrademo.jpg"
  },
+ "newbeeyu/code-history-short": {
+  "repo": "newbeeyu/code-history-short",
+  "url": "https://raw.githubusercontent.com/newbeeyu/code-history-short/HEAD/assets/demo_opening.gif",
+  "alt": "鸸鹋战争开头 5 秒",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 2517202,
+  "file": "newbeeyu__code-history-short.jpg",
+  "still": "newbeeyu__code-history-short.jpg"
+ },
  "noamdorr/saas-product-demo-video": {
   "repo": "noamdorr/saas-product-demo-video",
   "url": "https://img.youtube.com/vi/84dbi9LvWwM/maxresdefault.jpg",
@@ -2728,16 +2748,6 @@
   "bytes": 2423909,
   "file": "reedodev__explainer-studio.gif",
   "still": "reedodev__explainer-studio.jpg"
- },
- "reelstyles/reelstyles-free": {
-  "repo": "reelstyles/reelstyles-free",
-  "url": "https://raw.githubusercontent.com/reelstyles/reelstyles-free/HEAD/previews/doodle-film.webp",
-  "alt": "Doodle film",
-  "score": 1.9,
-  "type": "image/webp",
-  "bytes": 540042,
-  "file": "reelstyles__reelstyles-free.jpg",
-  "still": "reelstyles__reelstyles-free.jpg"
  },
  "renthelautomations/app-launch-video": {
   "repo": "renthelautomations/app-launch-video",
