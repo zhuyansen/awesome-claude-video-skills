@@ -489,6 +489,16 @@
   "file": "FireRedTeam__FireRed-OpenStoryline.jpg",
   "still": "FireRedTeam__FireRed-OpenStoryline.jpg"
  },
+ "Hostlife22/art-motion": {
+  "repo": "Hostlife22/art-motion",
+  "url": "https://raw.githubusercontent.com/Hostlife22/art-motion/HEAD/assets/showcase/monet.gif",
+  "alt": "Milo skips a stone across a water-lily pond beneath Monet",
+  "score": 2.95,
+  "type": "image/gif",
+  "bytes": 4445374,
+  "file": "Hostlife22__art-motion.gif",
+  "still": "Hostlife22__art-motion.jpg"
+ },
  "IskakovDamir/apple-motion": {
   "repo": "IskakovDamir/apple-motion",
   "url": "https://raw.githubusercontent.com/IskakovDamir/apple-motion/HEAD/docs/demo.gif",
@@ -1268,6 +1278,16 @@
   "bytes": 2302746,
   "file": "blotato__contentskills.jpg",
   "still": "blotato__contentskills.jpg"
+ },
+ "bmz404/Cash-Article-2-Video": {
+  "repo": "bmz404/Cash-Article-2-Video",
+  "url": "https://raw.githubusercontent.com/bmz404/Cash-Article-2-Video/HEAD/assets/palettes.jpg",
+  "alt": "Nine color themes with the ReelCue Studio workspace",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 1957753,
+  "file": "bmz404__Cash-Article-2-Video.jpg",
+  "still": "bmz404__Cash-Article-2-Video.jpg"
  },
  "buildwithhanif/claude-animation-skill": {
   "repo": "buildwithhanif/claude-animation-skill",
@@ -2569,6 +2589,16 @@
   "file": "noamdorr__saas-product-demo-video.jpg",
   "still": "noamdorr__saas-product-demo-video.jpg"
  },
+ "nocodehack/animation-engine": {
+  "repo": "nocodehack/animation-engine",
+  "url": "https://raw.githubusercontent.com/nocodehack/animation-engine/HEAD/docs/img/tower.gif",
+  "alt": "The bell tower: the cannon fires at dawn",
+  "score": 2.95,
+  "type": "image/gif",
+  "bytes": 1553610,
+  "file": "nocodehack__animation-engine.jpg",
+  "still": "nocodehack__animation-engine.jpg"
+ },
  "nolangz/pixel2motion": {
   "repo": "nolangz/pixel2motion",
   "url": "https://raw.githubusercontent.com/nolangz/pixel2motion/HEAD/docs/gifs/claude-horizon.gif",
@@ -2768,6 +2798,16 @@
   "bytes": 3320990,
   "file": "revfactory__showreel.gif",
   "still": "revfactory__showreel.jpg"
+ },
+ "rezabz/muse-animated-shorts": {
+  "repo": "rezabz/muse-animated-shorts",
+  "url": "https://raw.githubusercontent.com/rezabz/muse-animated-shorts/HEAD/examples/beer-flood/poster.jpg",
+  "alt": "The London Beer Flood — poster frame",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 150704,
+  "file": "rezabz__muse-animated-shorts.jpg",
+  "still": "rezabz__muse-animated-shorts.jpg"
  },
  "riponcm/CharAI": {
   "repo": "riponcm/CharAI",
