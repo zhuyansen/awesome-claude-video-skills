@@ -982,3 +982,5 @@ Open an issue with the GitHub URL. It goes through the same review as every entr
 ---
 
 Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-20.
+- [reelpack](https://github.com/chaladshop/reelpack) - Local-first FFmpeg CLI, Agent Skill & stdio MCP server for 0.5s cover injection, `-16 LUFS` loudness normalization, and 16-frame visual QA strips.
+- [hookbench](https://github.com/chaladshop/hookbench) - Local-first FFmpeg viral short-video 0-3s hook density scorer, cut-pacing benchmarker, and 8-method remix planner CLI + stdio MCP server.
