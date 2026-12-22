@@ -49,16 +49,6 @@
   "file": "124zhe__xigua-msvideo-skill.jpg",
   "still": "124zhe__xigua-msvideo-skill.jpg"
  },
- "29Sandesh/antigravity-animated-shorts": {
-  "repo": "29Sandesh/antigravity-animated-shorts",
-  "url": "https://raw.githubusercontent.com/29Sandesh/antigravity-animated-shorts/HEAD/docs/demo/bridge-preview.gif",
-  "alt": "Preview of The Bridge That Fell for a Song 60s short (click to watch with sound)",
-  "score": 5.0,
-  "type": "image/gif",
-  "bytes": 8959151,
-  "file": "29Sandesh__antigravity-animated-shorts.jpg",
-  "still": "29Sandesh__antigravity-animated-shorts.jpg"
- },
  "2boysfromtown/hyperframes-motion": {
   "repo": "2boysfromtown/hyperframes-motion",
   "url": "https://raw.githubusercontent.com/2boysfromtown/hyperframes-motion/HEAD/media/cover.png",
@@ -629,6 +619,16 @@
   "file": "LordVayron__video-factory.jpg",
   "still": "LordVayron__video-factory.jpg"
  },
+ "Lother13501350/throughline": {
+  "repo": "Lother13501350/throughline",
+  "url": "https://raw.githubusercontent.com/Lother13501350/throughline/HEAD/docs/film.webp",
+  "alt": "A kettle in a frame changes price and shape, two people drink from cups that tak",
+  "score": 1.9,
+  "type": "image/webp",
+  "bytes": 1714338,
+  "file": "Lother13501350__throughline.jpg",
+  "still": "Lother13501350__throughline.jpg"
+ },
  "Lunamos/paper2video": {
   "repo": "Lunamos/paper2video",
   "url": "https://raw.githubusercontent.com/Lunamos/paper2video/HEAD/assets/showcase/flas-02-demo.jpg",
@@ -1189,6 +1189,16 @@
   "file": "alisadiq-ai__favstash-ai-video-editing-skills.jpg",
   "still": "alisadiq-ai__favstash-ai-video-editing-skills.jpg"
  },
+ "andyhuo520/puffle-brand-cut": {
+  "repo": "andyhuo520/puffle-brand-cut",
+  "url": "https://raw.githubusercontent.com/andyhuo520/puffle-brand-cut/HEAD/docs/showcase.webp",
+  "alt": "六支品牌片的动态预览，点击打开有声放映页",
+  "score": 2.0,
+  "type": "image/webp",
+  "bytes": 533058,
+  "file": "andyhuo520__puffle-brand-cut.jpg",
+  "still": "andyhuo520__puffle-brand-cut.jpg"
+ },
  "artemiimillier/cartoon-skill": {
   "repo": "artemiimillier/cartoon-skill",
   "url": "https://raw.githubusercontent.com/artemiimillier/cartoon-skill/HEAD/docs/strip.jpg",
@@ -1559,6 +1569,16 @@
   "file": "dovudhusan__viral-hook-reels-skill.jpg",
   "still": "dovudhusan__viral-hook-reels-skill.jpg"
  },
+ "dropjoin/bebas-render-muse": {
+  "repo": "dropjoin/bebas-render-muse",
+  "url": "https://raw.githubusercontent.com/dropjoin/bebas-render-muse/HEAD/banner.png",
+  "alt": "BebasRender Muse",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 50220,
+  "file": "dropjoin__bebas-render-muse.jpg",
+  "still": "dropjoin__bebas-render-muse.jpg"
+ },
  "echoD886/dramacanvas-ai-filmmaking-mcp": {
   "repo": "echoD886/dramacanvas-ai-filmmaking-mcp",
   "url": "https://raw.githubusercontent.com/echoD886/dramacanvas-ai-filmmaking-mcp/HEAD/images/demo-video-poster.jpg",
@@ -1668,6 +1688,16 @@
   "bytes": 21133,
   "file": "fahad2bhatti__3d-ai-storytelling-skill.jpg",
   "still": "fahad2bhatti__3d-ai-storytelling-skill.jpg"
+ },
+ "fahniazz/shorts-studio-skills": {
+  "repo": "fahniazz/shorts-studio-skills",
+  "url": "https://raw.githubusercontent.com/fahniazz/shorts-studio-skills/HEAD/docs/demo/cut-the-rope.gif",
+  "alt": "Cut the Rope",
+  "score": 2.85,
+  "type": "image/gif",
+  "bytes": 2401649,
+  "file": "fahniazz__shorts-studio-skills.jpg",
+  "still": "fahniazz__shorts-studio-skills.jpg"
  },
  "famfamfam/code-cartoon": {
   "repo": "famfamfam/code-cartoon",
@@ -2578,6 +2608,16 @@
   "bytes": 2517202,
   "file": "newbeeyu__code-history-short.jpg",
   "still": "newbeeyu__code-history-short.jpg"
+ },
+ "nikhilbhima/ai-video-editor": {
+  "repo": "nikhilbhima/ai-video-editor",
+  "url": "https://raw.githubusercontent.com/nikhilbhima/ai-video-editor/HEAD/media/reel.webp",
+  "alt": "Moments from films made with this workflow: a product launch, a UI story, a hype",
+  "score": -0.5,
+  "type": "image/webp",
+  "bytes": 4564818,
+  "file": "nikhilbhima__ai-video-editor.jpg",
+  "still": "nikhilbhima__ai-video-editor.jpg"
  },
  "noamdorr/saas-product-demo-video": {
   "repo": "noamdorr/saas-product-demo-video",
