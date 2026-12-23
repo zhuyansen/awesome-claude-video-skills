@@ -859,6 +859,16 @@
   "file": "SallyRS__video-director.gif",
   "still": "SallyRS__video-director.jpg"
  },
+ "SandeshYaar/antigravity-animated-shorts": {
+  "repo": "SandeshYaar/antigravity-animated-shorts",
+  "url": "https://raw.githubusercontent.com/SandeshYaar/antigravity-animated-shorts/HEAD/docs/demo/bridge-preview.gif",
+  "alt": "Preview of The Bridge That Fell for a Song 60s short (click to watch with sound)",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 8959151,
+  "file": "SandeshYaar__antigravity-animated-shorts.jpg",
+  "still": "SandeshYaar__antigravity-animated-shorts.jpg"
+ },
  "Shugar86/vids-studio": {
   "repo": "Shugar86/vids-studio",
   "url": "https://raw.githubusercontent.com/Shugar86/vids-studio/HEAD/docs/assets/monitor/monitor-desktop-ru.png",
@@ -1218,6 +1228,16 @@
   "bytes": 327786,
   "file": "artemiimillier__skill-multik.jpg",
   "still": "artemiimillier__skill-multik.jpg"
+ },
+ "authrain-cloud-abdullahformuli/claude-blender-skills": {
+  "repo": "authrain-cloud-abdullahformuli/claude-blender-skills",
+  "url": "https://raw.githubusercontent.com/authrain-cloud-abdullahformuli/claude-blender-skills/HEAD/docs/img/thumbnail.jpg",
+  "alt": "Clay vs final render of the night FPV drone shot",
+  "score": 1.8,
+  "type": "image/jpeg",
+  "bytes": 119610,
+  "file": "authrain-cloud-abdullahformuli__claude-blender-skills.jpg",
+  "still": "authrain-cloud-abdullahformuli__claude-blender-skills.jpg"
  },
  "autoip/dreamfab": {
   "repo": "autoip/dreamfab",
@@ -2269,6 +2289,16 @@
   "file": "klsoen__opus-js-animations.jpg",
   "still": "klsoen__opus-js-animations.jpg"
  },
+ "krisuuu2/code-animation-skill": {
+  "repo": "krisuuu2/code-animation-skill",
+  "url": "https://raw.githubusercontent.com/krisuuu2/code-animation-skill/HEAD/docs/styles.jpg",
+  "alt": "Ten styles, one frame each",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 493347,
+  "file": "krisuuu2__code-animation-skill.jpg",
+  "still": "krisuuu2__code-animation-skill.jpg"
+ },
  "krisyangdev/motionboard": {
   "repo": "krisyangdev/motionboard",
   "url": "https://raw.githubusercontent.com/krisyangdev/motionboard/HEAD/assets/readme/film.gif",
@@ -2639,6 +2669,16 @@
   "file": "nocodehack__animation-engine.jpg",
   "still": "nocodehack__animation-engine.jpg"
  },
+ "nocodehack/film-director": {
+  "repo": "nocodehack/film-director",
+  "url": "https://raw.githubusercontent.com/nocodehack/film-director/HEAD/docs/img/film.webp",
+  "alt": "Keep the Light On: a small robot lighthouse in a storm, one camera move without ",
+  "score": 2.0,
+  "type": "image/webp",
+  "bytes": 1019010,
+  "file": "nocodehack__film-director.jpg",
+  "still": "nocodehack__film-director.jpg"
+ },
  "nolangz/pixel2motion": {
   "repo": "nolangz/pixel2motion",
   "url": "https://raw.githubusercontent.com/nolangz/pixel2motion/HEAD/docs/gifs/claude-horizon.gif",
@@ -2718,16 +2758,6 @@
   "bytes": 1473454,
   "file": "patryk-penczek__ship-video.jpg",
   "still": "patryk-penczek__ship-video.jpg"
- },
- "paytonbilodeau/vibe-edit": {
-  "repo": "paytonbilodeau/vibe-edit",
-  "url": "https://raw.githubusercontent.com/paytonbilodeau/vibe-edit/HEAD/assets/readme/studio-hero.png",
-  "alt": "Vibe Edit Studio reviewing a cut: the player, the cut list with play and put bac",
-  "score": -2.7,
-  "type": "image/png",
-  "bytes": 584903,
-  "file": "paytonbilodeau__vibe-edit.jpg",
-  "still": "paytonbilodeau__vibe-edit.jpg"
  },
  "pedroxcardoso/maquina-cortes-gta": {
   "repo": "pedroxcardoso/maquina-cortes-gta",
@@ -2988,6 +3018,16 @@
   "bytes": 372167,
   "file": "sepi2p__research-explainer-skill.jpg",
   "still": "sepi2p__research-explainer-skill.jpg"
+ },
+ "setyamickala/film-sejarah": {
+  "repo": "setyamickala/film-sejarah",
+  "url": "https://raw.githubusercontent.com/setyamickala/film-sejarah/HEAD/docs/malin-kundang.webp",
+  "alt": "Cuplikan film Malin Kundang (klik untuk film lengkap)",
+  "score": 2.0,
+  "type": "image/webp",
+  "bytes": 1785226,
+  "file": "setyamickala__film-sejarah.jpg",
+  "still": "setyamickala__film-sejarah.jpg"
  },
  "sevenevesai/riso-windowseat": {
   "repo": "sevenevesai/riso-windowseat",
