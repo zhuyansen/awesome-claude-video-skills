@@ -279,6 +279,16 @@
   "file": "AskEditor__video-skills.jpg",
   "still": "AskEditor__video-skills.jpg"
  },
+ "BAKUGOS1/video-studio": {
+  "repo": "BAKUGOS1/video-studio",
+  "url": "https://raw.githubusercontent.com/BAKUGOS1/video-studio/HEAD/assets/demo-phere-promo.gif",
+  "alt": "A 16-second Phere promo made with video-studio",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 2627439,
+  "file": "BAKUGOS1__video-studio.gif",
+  "still": "BAKUGOS1__video-studio.jpg"
+ },
  "BaselAshraf81/celshorts": {
   "repo": "BaselAshraf81/celshorts",
   "url": "https://raw.githubusercontent.com/BaselAshraf81/celshorts/HEAD/docs/preview.webp",
@@ -1229,6 +1239,16 @@
   "file": "artemiimillier__skill-multik.jpg",
   "still": "artemiimillier__skill-multik.jpg"
  },
+ "atharvamhaske/viral-hook-launch": {
+  "repo": "atharvamhaske/viral-hook-launch",
+  "url": "https://raw.githubusercontent.com/atharvamhaske/viral-hook-launch/HEAD/examples/meadows.gif",
+  "alt": "Meadows launch video, in pink",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 3144368,
+  "file": "atharvamhaske__viral-hook-launch.gif",
+  "still": "atharvamhaske__viral-hook-launch.jpg"
+ },
  "authrain-cloud-abdullahformuli/claude-blender-skills": {
   "repo": "authrain-cloud-abdullahformuli/claude-blender-skills",
   "url": "https://raw.githubusercontent.com/authrain-cloud-abdullahformuli/claude-blender-skills/HEAD/docs/img/thumbnail.jpg",
@@ -1888,6 +1908,16 @@
   "bytes": 485535,
   "file": "haiderfarooq3__paper-reel.jpg",
   "still": "haiderfarooq3__paper-reel.jpg"
+ },
+ "haiderfarooq3/toon-pov": {
+  "repo": "haiderfarooq3/toon-pov",
+  "url": "https://raw.githubusercontent.com/haiderfarooq3/toon-pov/HEAD/docs/demo-frames.jpg",
+  "alt": "Frames from the demo",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 213241,
+  "file": "haiderfarooq3__toon-pov.jpg",
+  "still": "haiderfarooq3__toon-pov.jpg"
  },
  "hetpatel-11/Adobe_Premiere_Pro_MCP": {
   "repo": "hetpatel-11/Adobe_Premiere_Pro_MCP",
@@ -2699,6 +2729,16 @@
   "file": "ocepkejepintu-droid__claude-launch.gif",
   "still": "ocepkejepintu-droid__claude-launch.jpg"
  },
+ "oil-oil/oil-video": {
+  "repo": "oil-oil/oil-video",
+  "url": "https://raw.githubusercontent.com/oil-oil/oil-video/HEAD/assets/readme/macos-desktop.gif",
+  "alt": "macOS Style preview: clicking Enhance inside a desktop Photos window transforms ",
+  "score": 4.75,
+  "type": "image/gif",
+  "bytes": 522349,
+  "file": "oil-oil__oil-video.gif",
+  "still": "oil-oil__oil-video.jpg"
+ },
  "omnieditxstudio-IT/antigravity-animation-skill": {
   "repo": "omnieditxstudio-IT/antigravity-animation-skill",
   "url": "https://raw.githubusercontent.com/omnieditxstudio-IT/antigravity-animation-skill/HEAD/docs/showcase/demo2_preview.gif",
@@ -3268,6 +3308,16 @@
   "bytes": 1453401,
   "file": "trunghaiy__appshot.gif",
   "still": "trunghaiy__appshot.jpg"
+ },
+ "usemosio/mosio": {
+  "repo": "usemosio/mosio",
+  "url": "https://mosio.me/media/r-glass-product.jpg",
+  "alt": "Glass product recipe",
+  "score": -0.45,
+  "type": "image/jpeg",
+  "bytes": 26123,
+  "file": "usemosio__mosio.jpg",
+  "still": "usemosio__mosio.jpg"
  },
  "vaddisrinivas/framecraft": {
   "repo": "vaddisrinivas/framecraft",
