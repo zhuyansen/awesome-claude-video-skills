@@ -629,16 +629,6 @@
   "file": "LordVayron__video-factory.jpg",
   "still": "LordVayron__video-factory.jpg"
  },
- "Lother13501350/throughline": {
-  "repo": "Lother13501350/throughline",
-  "url": "https://raw.githubusercontent.com/Lother13501350/throughline/HEAD/docs/film.webp",
-  "alt": "A kettle in a frame changes price and shape, two people drink from cups that tak",
-  "score": 1.9,
-  "type": "image/webp",
-  "bytes": 1714338,
-  "file": "Lother13501350__throughline.jpg",
-  "still": "Lother13501350__throughline.jpg"
- },
  "Lunamos/paper2video": {
   "repo": "Lunamos/paper2video",
   "url": "https://raw.githubusercontent.com/Lunamos/paper2video/HEAD/assets/showcase/flas-02-demo.jpg",
@@ -1128,6 +1118,16 @@
   "bytes": 358335,
   "file": "addsumtech__topic-to-video.jpg",
   "still": "addsumtech__topic-to-video.jpg"
+ },
+ "adonishdi99-ops/keyform": {
+  "repo": "adonishdi99-ops/keyform",
+  "url": "https://raw.githubusercontent.com/adonishdi99-ops/keyform/HEAD/docs/images/launch.gif",
+  "alt": "A flat logo is dropped in, Keyform splits it into 19 parts, and each part moves ",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 4213839,
+  "file": "adonishdi99-ops__keyform.gif",
+  "still": "adonishdi99-ops__keyform.jpg"
  },
  "adunext/adu-motion-video": {
   "repo": "adunext/adu-motion-video",
@@ -2359,6 +2359,16 @@
   "file": "latent-variable__deep-learning-birthday.jpg",
   "still": "latent-variable__deep-learning-birthday.jpg"
  },
+ "lauroguedes/stick-figure-film-skill": {
+  "repo": "lauroguedes/stick-figure-film-skill",
+  "url": "https://raw.githubusercontent.com/lauroguedes/stick-figure-film-skill/HEAD/docs/demo.gif",
+  "alt": "A few seconds of PAPER FIGHT: a bullet deflected in slow motion, then the openin",
+  "score": 4.75,
+  "type": "image/gif",
+  "bytes": 4101643,
+  "file": "lauroguedes__stick-figure-film-skill.gif",
+  "still": "lauroguedes__stick-figure-film-skill.jpg"
+ },
  "lazypay/Archscribe": {
   "repo": "lazypay/Archscribe",
   "url": "https://raw.githubusercontent.com/lazypay/Archscribe/HEAD/assets/previews/homepage-panorama.gif",
@@ -3248,6 +3258,16 @@
   "bytes": 1346745,
   "file": "tayyab-ilyas__trailerkit.gif",
   "still": "tayyab-ilyas__trailerkit.jpg"
+ },
+ "techfireco/what-if-story-video": {
+  "repo": "techfireco/what-if-story-video",
+  "url": "https://raw.githubusercontent.com/techfireco/what-if-story-video/HEAD/assets/preview.gif",
+  "alt": "What if you could pause the rain?",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 5146772,
+  "file": "techfireco__what-if-story-video.gif",
+  "still": "techfireco__what-if-story-video.jpg"
  },
  "threeaus/creator-style-kit": {
   "repo": "threeaus/creator-style-kit",
