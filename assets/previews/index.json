@@ -779,15 +779,15 @@
   "file": "OrrrGE__autoRecording.jpg",
   "still": "OrrrGE__autoRecording.jpg"
  },
- "PHANTOMTONYT/motion-design-skills": {
-  "repo": "PHANTOMTONYT/motion-design-skills",
-  "url": "https://raw.githubusercontent.com/PHANTOMTONYT/motion-design-skills/HEAD/examples/3d-toy-character.gif",
-  "alt": "3d-toy-character",
-  "score": 3.0,
-  "type": "image/gif",
-  "bytes": 2780713,
-  "file": "PHANTOMTONYT__motion-design-skills.gif",
-  "still": "PHANTOMTONYT__motion-design-skills.jpg"
+ "Phantom-Con-Artist/jatraa": {
+  "repo": "Phantom-Con-Artist/jatraa",
+  "url": "https://raw.githubusercontent.com/Phantom-Con-Artist/jatraa/HEAD/assets/readme/studio.webp",
+  "alt": "The Jatraa window. An agent makes a film in it: layers, keys and frames appear o",
+  "score": 1.75,
+  "type": "image/webp",
+  "bytes": 1646540,
+  "file": "Phantom-Con-Artist__jatraa.jpg",
+  "still": "Phantom-Con-Artist__jatraa.jpg"
  },
  "Phantom-Con-Artist/unparalleled-motion-design": {
   "repo": "Phantom-Con-Artist/unparalleled-motion-design",
@@ -1469,6 +1469,16 @@
   "file": "crimeacs__product-demo-director.gif",
   "still": "crimeacs__product-demo-director.jpg"
  },
+ "cyfcyfff/3d-cutaway-explainer": {
+  "repo": "cyfcyfff/3d-cutaway-explainer",
+  "url": "https://raw.githubusercontent.com/cyfcyfff/3d-cutaway-explainer/HEAD/assets/showcase/01_hook.jpg",
+  "alt": "开头钩子",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 122499,
+  "file": "cyfcyfff__3d-cutaway-explainer.jpg",
+  "still": "cyfcyfff__3d-cutaway-explainer.jpg"
+ },
  "cymcymcymcym/notes-to-video": {
   "repo": "cymcymcymcym/notes-to-video",
   "url": "https://raw.githubusercontent.com/cymcymcymcym/notes-to-video/HEAD/docs/teaser.gif",
@@ -1778,6 +1788,16 @@
   "bytes": 1187030,
   "file": "ffroliva__gflow-cli.gif",
   "still": "ffroliva__gflow-cli.jpg"
+ },
+ "fish2lab/lightbox": {
+  "repo": "fish2lab/lightbox",
+  "url": "https://raw.githubusercontent.com/fish2lab/lightbox/HEAD/docs/light-table-film-formats.jpg",
+  "alt": "Fifteen photographs on a light table as 35 mm, 645, 6x6, 6x7 and 4x5 reversal fi",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 203258,
+  "file": "fish2lab__lightbox.jpg",
+  "still": "fish2lab__lightbox.jpg"
  },
  "fltman/infofilm": {
   "repo": "fltman/infofilm",
@@ -2969,6 +2989,16 @@
   "file": "rkstory1__shortcast.jpg",
   "still": "rkstory1__shortcast.jpg"
  },
+ "rkstory1/tooncast": {
+  "repo": "rkstory1/tooncast",
+  "url": "https://raw.githubusercontent.com/rkstory1/tooncast/HEAD/docs/demo.jpg",
+  "alt": "Twelve frames from the demo film, The Coffee Machine Heist",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 308111,
+  "file": "rkstory1__tooncast.jpg",
+  "still": "rkstory1__tooncast.jpg"
+ },
  "rock3r/cav": {
   "repo": "rock3r/cav",
   "url": "https://raw.githubusercontent.com/rock3r/cav/HEAD/docs/images/spectrogram.png",
@@ -3358,6 +3388,16 @@
   "bytes": 58252,
   "file": "vawe-hq__vawe.gif",
   "still": "vawe-hq__vawe.jpg"
+ },
+ "vedantdhande04/matchcut-studio": {
+  "repo": "vedantdhande04/matchcut-studio",
+  "url": "https://raw.githubusercontent.com/vedantdhande04/matchcut-studio/HEAD/docs/studio.png",
+  "alt": "MatchCut Studio playing Air Mail with the scene, layers, motion curves, script, ",
+  "score": 1.95,
+  "type": "image/png",
+  "bytes": 1084513,
+  "file": "vedantdhande04__matchcut-studio.jpg",
+  "still": "vedantdhande04__matchcut-studio.jpg"
  },
  "vibe-motion/remotion-code-motion-explainer": {
   "repo": "vibe-motion/remotion-code-motion-explainer",
