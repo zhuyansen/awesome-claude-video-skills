@@ -680,6 +680,7 @@ Projects whose README says they were built with the model.
 <td align="center" valign="top"><a href="https://github.com/fendouai/ViralForge"><img src="assets/previews/fendouai__ViralForge.jpg" width="260" alt="fendouai/ViralForge"></a><br><sub><a href="https://github.com/fendouai/ViralForge">fendouai/ViralForge</a></sub></td>
 </tr></table>
 
+- [A1 Lane (`cross-post-videos`)](https://github.com/a1lane/a1lane-mcp/tree/main/skills/cross-post-videos) - Installable Agent Skill and hosted MCP server (`https://a1lane.ai/mcp/v1`) for scheduling and cross-posting videos across 12 social platforms, plus 6 community connectors, with post-publish delivery receipts ([docs](https://docs.a1lane.ai/mcp/overview)).
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
 | [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) | 14.2k | AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voic… | [SAFE](https://agentskillshub.top/skill/doorlessai/stickman-video-director/) |
