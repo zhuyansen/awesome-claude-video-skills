@@ -489,6 +489,16 @@
   "file": "FireRedTeam__FireRed-OpenStoryline.jpg",
   "still": "FireRedTeam__FireRed-OpenStoryline.jpg"
  },
+ "Hash-7777/Opus-5.6_blender_motion_graphics_skill": {
+  "repo": "Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+  "url": "https://raw.githubusercontent.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/HEAD/assets/hashcortx-5-film.webp",
+  "alt": "The HashCortx 5 release film, 3D motion graphics made in Blender with this skill",
+  "score": 2.0,
+  "type": "image/webp",
+  "bytes": 4021296,
+  "file": "Hash-7777__Opus-5.6_blender_motion_graphics_skill.jpg",
+  "still": "Hash-7777__Opus-5.6_blender_motion_graphics_skill.jpg"
+ },
  "Hostlife22/art-motion": {
   "repo": "Hostlife22/art-motion",
   "url": "https://raw.githubusercontent.com/Hostlife22/art-motion/HEAD/assets/showcase/monet.gif",
@@ -758,6 +768,16 @@
   "bytes": 866452,
   "file": "Neelshah1810__Claude-Video-Skills.gif",
   "still": "Neelshah1810__Claude-Video-Skills.jpg"
+ },
+ "Octonove/octorig-studio": {
+  "repo": "Octonove/octorig-studio",
+  "url": "https://raw.githubusercontent.com/Octonove/octorig-studio/HEAD/docs/media/lucio.gif",
+  "alt": "Lucio smirks, jumps over a barrel and faces a spring-loaded training dummy. Open",
+  "score": 4.85,
+  "type": "image/gif",
+  "bytes": 4241902,
+  "file": "Octonove__octorig-studio.gif",
+  "still": "Octonove__octorig-studio.jpg"
  },
  "OrenFang/orencut": {
   "repo": "OrenFang/orencut",
@@ -1789,6 +1809,16 @@
   "file": "ffroliva__gflow-cli.gif",
   "still": "ffroliva__gflow-cli.jpg"
  },
+ "firmanjp/ui-video-showcase": {
+  "repo": "firmanjp/ui-video-showcase",
+  "url": "https://raw.githubusercontent.com/firmanjp/ui-video-showcase/HEAD/media/features-elegant.gif",
+  "alt": "The grid filmed in the Elegant style: a flat opening, then slow glides from left",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 3162570,
+  "file": "firmanjp__ui-video-showcase.gif",
+  "still": "firmanjp__ui-video-showcase.jpg"
+ },
  "fish2lab/lightbox": {
   "repo": "fish2lab/lightbox",
   "url": "https://raw.githubusercontent.com/fish2lab/lightbox/HEAD/docs/light-table-film-formats.jpg",
@@ -2049,6 +2079,16 @@
   "file": "iamredmh__rushes.jpg",
   "still": "iamredmh__rushes.jpg"
  },
+ "iamsaipreetham/motion-design-skills": {
+  "repo": "iamsaipreetham/motion-design-skills",
+  "url": "https://raw.githubusercontent.com/iamsaipreetham/motion-design-skills/HEAD/examples/3d-toy-character.gif",
+  "alt": "3d-toy-character",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 2780713,
+  "file": "iamsaipreetham__motion-design-skills.gif",
+  "still": "iamsaipreetham__motion-design-skills.jpg"
+ },
  "iart-ai/ad-video-skills": {
   "repo": "iart-ai/ad-video-skills",
   "url": "https://raw.githubusercontent.com/iart-ai/ad-video-skills/HEAD/showcase.gif",
@@ -2298,6 +2338,16 @@
   "bytes": 2943591,
   "file": "kajisho5__remotion-ffmpeg-skill.gif",
   "still": "kajisho5__remotion-ffmpeg-skill.jpg"
+ },
+ "kayvox/storyworld-shorts": {
+  "repo": "kayvox/storyworld-shorts",
+  "url": "https://raw.githubusercontent.com/kayvox/storyworld-shorts/HEAD/docs/showcase.jpg",
+  "alt": "showcase",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 400845,
+  "file": "kayvox__storyworld-shorts.jpg",
+  "still": "kayvox__storyworld-shorts.jpg"
  },
  "kelano86/desktop-kit": {
   "repo": "kelano86/desktop-kit",
@@ -2768,16 +2818,6 @@
   "bytes": 522349,
   "file": "oil-oil__oil-video.gif",
   "still": "oil-oil__oil-video.jpg"
- },
- "omnieditxstudio-IT/antigravity-animation-skill": {
-  "repo": "omnieditxstudio-IT/antigravity-animation-skill",
-  "url": "https://raw.githubusercontent.com/omnieditxstudio-IT/antigravity-animation-skill/HEAD/docs/showcase/demo2_preview.gif",
-  "alt": "2 AM Cringe 60s Preview",
-  "score": 4.95,
-  "type": "image/gif",
-  "bytes": 5671985,
-  "file": "omnieditxstudio-IT__antigravity-animation-skill.jpg",
-  "still": "omnieditxstudio-IT__antigravity-animation-skill.jpg"
  },
  "openclips/skills": {
   "repo": "openclips/skills",
@@ -3298,6 +3338,16 @@
   "bytes": 5146772,
   "file": "techfireco__what-if-story-video.gif",
   "still": "techfireco__what-if-story-video.jpg"
+ },
+ "themembershipguru/storytoon-skill": {
+  "repo": "themembershipguru/storytoon-skill",
+  "url": "https://raw.githubusercontent.com/themembershipguru/storytoon-skill/HEAD/docs/demo.gif",
+  "alt": "demo",
+  "score": 4.95,
+  "type": "image/gif",
+  "bytes": 2335140,
+  "file": "themembershipguru__storytoon-skill.jpg",
+  "still": "themembershipguru__storytoon-skill.jpg"
  },
  "threeaus/creator-style-kit": {
   "repo": "threeaus/creator-style-kit",
