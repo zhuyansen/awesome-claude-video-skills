@@ -49,6 +49,16 @@
   "file": "124zhe__xigua-msvideo-skill.jpg",
   "still": "124zhe__xigua-msvideo-skill.jpg"
  },
+ "2boysfromtown/hyperframes-motion": {
+  "repo": "2boysfromtown/hyperframes-motion",
+  "url": "https://raw.githubusercontent.com/2boysfromtown/hyperframes-motion/HEAD/media/cover.png",
+  "alt": "hyperframes-motion — After Effects-style motion graphics in HTML + GSAP",
+  "score": -0.5,
+  "type": "image/png",
+  "bytes": 1798771,
+  "file": "2boysfromtown__hyperframes-motion.jpg",
+  "still": "2boysfromtown__hyperframes-motion.jpg"
+ },
  "51bodila/chatgpt-launch-video": {
   "repo": "51bodila/chatgpt-launch-video",
   "url": "https://raw.githubusercontent.com/51bodila/chatgpt-launch-video/HEAD/media/studio-poster.jpg",
@@ -58,6 +68,16 @@
   "bytes": 81553,
   "file": "51bodila__chatgpt-launch-video.jpg",
   "still": "51bodila__chatgpt-launch-video.jpg"
+ },
+ "8533502-dev/deepseek-opus-motion-skill": {
+  "repo": "8533502-dev/deepseek-opus-motion-skill",
+  "url": "https://raw.githubusercontent.com/8533502-dev/deepseek-opus-motion-skill/HEAD/docs/media/images/qingshan-side-by-side.gif",
+  "alt": "青山：DeepSeek + skill 与 Opus 5.5 同步播放",
+  "score": 2.95,
+  "type": "image/gif",
+  "bytes": 1888750,
+  "file": "8533502-dev__deepseek-opus-motion-skill.gif",
+  "still": "8533502-dev__deepseek-opus-motion-skill.jpg"
  },
  "Aaryan-Kapoor/video-production-skill": {
   "repo": "Aaryan-Kapoor/video-production-skill",
@@ -88,6 +108,16 @@
   "bytes": 3357565,
   "file": "Abm32__runsight.gif",
   "still": "Abm32__runsight.jpg"
+ },
+ "AbubakrChan/product-launch-motion": {
+  "repo": "AbubakrChan/product-launch-motion",
+  "url": "https://raw.githubusercontent.com/AbubakrChan/product-launch-motion/HEAD/examples/one-shape-loop.webp",
+  "alt": "One shape, never cut: a button becomes a loader, a check, a creator reel, a rate",
+  "score": -0.05,
+  "type": "image/webp",
+  "bytes": 3325266,
+  "file": "AbubakrChan__product-launch-motion.jpg",
+  "still": "AbubakrChan__product-launch-motion.jpg"
  },
  "Acorn2/frame-loom": {
   "repo": "Acorn2/frame-loom",
@@ -139,6 +169,16 @@
   "file": "AlexAnsart__demo-studio.gif",
   "still": "AlexAnsart__demo-studio.jpg"
  },
+ "Alisa0808/vox-director": {
+  "repo": "Alisa0808/vox-director",
+  "url": "https://raw.githubusercontent.com/Alisa0808/vox-director/HEAD/assets/thumbs/football.jpg",
+  "alt": "How football conquered the world",
+  "score": -0.15,
+  "type": "image/jpeg",
+  "bytes": 49052,
+  "file": "Alisa0808__vox-director.jpg",
+  "still": "Alisa0808__vox-director.jpg"
+ },
  "AmadeusBio-ai/Molecular_Animation": {
   "repo": "AmadeusBio-ai/Molecular_Animation",
   "url": "https://raw.githubusercontent.com/AmadeusBio-ai/Molecular_Animation/HEAD/docs/media/template-gfp.jpg",
@@ -169,6 +209,36 @@
   "file": "AmirMakir__papertalk.gif",
   "still": "AmirMakir__papertalk.jpg"
  },
+ "AmirS2411/agentcut": {
+  "repo": "AmirS2411/agentcut",
+  "url": "https://raw.githubusercontent.com/AmirS2411/agentcut/HEAD/docs/live-render.jpg",
+  "alt": "AgentCut render",
+  "score": -0.1,
+  "type": "image/jpeg",
+  "bytes": 114135,
+  "file": "AmirS2411__agentcut.jpg",
+  "still": "AmirS2411__agentcut.jpg"
+ },
+ "AmirSbss/spotlight": {
+  "repo": "AmirSbss/spotlight",
+  "url": "https://raw.githubusercontent.com/AmirSbss/spotlight/HEAD/examples/demo/preview.gif",
+  "alt": "spotlight's demo: a launch video spotlight made about its own repo",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 4406674,
+  "file": "AmirSbss__spotlight.gif",
+  "still": "AmirSbss__spotlight.jpg"
+ },
+ "AmitSubhash/3brown1blue": {
+  "repo": "AmitSubhash/3brown1blue",
+  "url": "https://raw.githubusercontent.com/AmitSubhash/3brown1blue/main/assets/header.gif",
+  "alt": "3brown1blue banner",
+  "score": 0.5,
+  "type": "image/gif",
+  "bytes": 2044812,
+  "file": "AmitSubhash__3brown1blue.gif",
+  "still": "AmitSubhash__3brown1blue.jpg"
+ },
  "AnmolChandiok/claude-after-effects-skill": {
   "repo": "AnmolChandiok/claude-after-effects-skill",
   "url": "https://raw.githubusercontent.com/AnmolChandiok/claude-after-effects-skill/HEAD/docs/images/code-vs-ae.jpg",
@@ -178,6 +248,16 @@
   "bytes": 137336,
   "file": "AnmolChandiok__claude-after-effects-skill.jpg",
   "still": "AnmolChandiok__claude-after-effects-skill.jpg"
+ },
+ "Arman-Luthra/aftr": {
+  "repo": "Arman-Luthra/aftr",
+  "url": "https://raw.githubusercontent.com/Arman-Luthra/aftr/HEAD/docs/pals-title-demo.gif",
+  "alt": "aftr demo: a title sequence built and rendered entirely through the bridge",
+  "score": 4.7,
+  "type": "image/gif",
+  "bytes": 9000315,
+  "file": "Arman-Luthra__aftr.gif",
+  "still": "Arman-Luthra__aftr.jpg"
  },
  "AsadMoulviDev/reel-video": {
   "repo": "AsadMoulviDev/reel-video",
@@ -208,6 +288,16 @@
   "bytes": 2627439,
   "file": "BAKUGOS1__video-studio.gif",
   "still": "BAKUGOS1__video-studio.jpg"
+ },
+ "Balance0014/source-to-explainer-video": {
+  "repo": "Balance0014/source-to-explainer-video",
+  "url": "https://raw.githubusercontent.com/Balance0014/source-to-explainer-video/HEAD/media/showreel.gif",
+  "alt": "Animated excerpts from four different content-directed films",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 6312775,
+  "file": "Balance0014__source-to-explainer-video.jpg",
+  "still": "Balance0014__source-to-explainer-video.jpg"
  },
  "BaselAshraf81/celshorts": {
   "repo": "BaselAshraf81/celshorts",
@@ -289,6 +379,26 @@
   "file": "Changroro__code-video.gif",
   "still": "Changroro__code-video.jpg"
  },
+ "ChrisHKAI/ChrisHKAI-Video": {
+  "repo": "ChrisHKAI/ChrisHKAI-Video",
+  "url": "https://raw.githubusercontent.com/ChrisHKAI/ChrisHKAI-Video/HEAD/docs/isnail-intro.jpg",
+  "alt": "蜗牛King",
+  "score": -0.25,
+  "type": "image/jpeg",
+  "bytes": 96413,
+  "file": "ChrisHKAI__ChrisHKAI-Video.jpg",
+  "still": "ChrisHKAI__ChrisHKAI-Video.jpg"
+ },
+ "Clad012/motion-video-skill": {
+  "repo": "Clad012/motion-video-skill",
+  "url": "https://raw.githubusercontent.com/Clad012/motion-video-skill/HEAD/docs/preview.jpg",
+  "alt": "Contact sheet of the example video",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 74997,
+  "file": "Clad012__motion-video-skill.jpg",
+  "still": "Clad012__motion-video-skill.jpg"
+ },
  "Cuongyd196/remotion-cuongit-template": {
   "repo": "Cuongyd196/remotion-cuongit-template",
   "url": "https://raw.githubusercontent.com/Cuongyd196/remotion-cuongit-template/HEAD/assets/skill-topic-explainer.jpg",
@@ -349,6 +459,16 @@
   "file": "EH-bitcoin__true-story-video.gif",
   "still": "EH-bitcoin__true-story-video.jpg"
  },
+ "EVEDensity/Density-video": {
+  "repo": "EVEDensity/Density-video",
+  "url": "https://raw.githubusercontent.com/EVEDensity/Density-video/HEAD/docs/demo/five-act-preview.jpg",
+  "alt": "Five frames from the 2026 demo, showing the letter mask, title impact, telemetry",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 46195,
+  "file": "EVEDensity__Density-video.jpg",
+  "still": "EVEDensity__Density-video.jpg"
+ },
  "Fagan1024/smart-video-editor": {
   "repo": "Fagan1024/smart-video-editor",
   "url": "https://raw.githubusercontent.com/Fagan1024/smart-video-editor/HEAD/docs/font-preview.png",
@@ -358,6 +478,16 @@
   "bytes": 122222,
   "file": "Fagan1024__smart-video-editor.jpg",
   "still": "Fagan1024__smart-video-editor.jpg"
+ },
+ "FavioVazquez/showtime": {
+  "repo": "FavioVazquez/showtime",
+  "url": "https://raw.githubusercontent.com/FavioVazquez/showtime/HEAD/assets/readme/launch/launch-film-poster.jpg",
+  "alt": "The 0.2.0 launch film: the camera flies through the o of &quot;road&quot;, with ",
+  "score": 1.35,
+  "type": "image/jpeg",
+  "bytes": 63918,
+  "file": "FavioVazquez__showtime.jpg",
+  "still": "FavioVazquez__showtime.jpg"
  },
  "Finderchangchang/promo-video-skill": {
   "repo": "Finderchangchang/promo-video-skill",
@@ -389,6 +519,16 @@
   "file": "Hash-7777__Opus-5.6_blender_motion_graphics_skill.jpg",
   "still": "Hash-7777__Opus-5.6_blender_motion_graphics_skill.jpg"
  },
+ "Hostlife22/art-motion": {
+  "repo": "Hostlife22/art-motion",
+  "url": "https://raw.githubusercontent.com/Hostlife22/art-motion/HEAD/assets/showcase/monet.gif",
+  "alt": "Milo skips a stone across a water-lily pond beneath Monet",
+  "score": 2.95,
+  "type": "image/gif",
+  "bytes": 4445374,
+  "file": "Hostlife22__art-motion.gif",
+  "still": "Hostlife22__art-motion.jpg"
+ },
  "IskakovDamir/apple-motion": {
   "repo": "IskakovDamir/apple-motion",
   "url": "https://raw.githubusercontent.com/IskakovDamir/apple-motion/HEAD/docs/demo.gif",
@@ -419,16 +559,6 @@
   "file": "JDhruv14__line-art-animation.gif",
   "still": "JDhruv14__line-art-animation.jpg"
  },
- "Jackywxsz/motioncool": {
-  "repo": "Jackywxsz/motioncool",
-  "url": "https://raw.githubusercontent.com/Jackywxsz/motioncool/HEAD/assets/readme/preview-reel.gif",
-  "alt": "1080p 首发片剪辑。毛线裤拉亮灯光，芽仔从手绘笔记跳进像素关卡、漫画和水彩温室，最后登上巨幕。点击看有声样片",
-  "score": 4.95,
-  "type": "image/gif",
-  "bytes": 4729877,
-  "file": "Jackywxsz__motioncool.gif",
-  "still": "Jackywxsz__motioncool.jpg"
- },
  "JohnChow90/video-shotcraft": {
   "repo": "JohnChow90/video-shotcraft",
   "url": "https://raw.githubusercontent.com/JohnChow90/video-shotcraft/HEAD/workbench/docs/overview.png",
@@ -449,6 +579,16 @@
   "file": "JohnHeibel__ClaudeAnimationBase.jpg",
   "still": "JohnHeibel__ClaudeAnimationBase.jpg"
  },
+ "Johnson-Jia/video-clipforge": {
+  "repo": "Johnson-Jia/video-clipforge",
+  "url": "https://raw.githubusercontent.com/Johnson-Jia/video-clipforge/HEAD/docs/images/showcase/cover-daily.png",
+  "alt": "",
+  "score": -2.55,
+  "type": "image/png",
+  "bytes": 311769,
+  "file": "Johnson-Jia__video-clipforge.jpg",
+  "still": "Johnson-Jia__video-clipforge.jpg"
+ },
  "JosuaZxz/ricks-clip-skill": {
   "repo": "JosuaZxz/ricks-clip-skill",
   "url": "https://raw.githubusercontent.com/JosuaZxz/ricks-clip-skill/HEAD/docs/showcase-v5.1.png",
@@ -458,6 +598,36 @@
   "bytes": 1208601,
   "file": "JosuaZxz__ricks-clip-skill.jpg",
   "still": "JosuaZxz__ricks-clip-skill.jpg"
+ },
+ "Kanvis-chen/kanvis-video": {
+  "repo": "Kanvis-chen/kanvis-video",
+  "url": "https://raw.githubusercontent.com/Kanvis-chen/kanvis-video/HEAD/assets/workbench-preview.png",
+  "alt": "Kanvis Studio 工作台",
+  "score": 1.45,
+  "type": "image/png",
+  "bytes": 139030,
+  "file": "Kanvis-chen__kanvis-video.jpg",
+  "still": "Kanvis-chen__kanvis-video.jpg"
+ },
+ "Kianzzz/xilo-opus-video": {
+  "repo": "Kianzzz/xilo-opus-video",
+  "url": "https://raw.githubusercontent.com/Kianzzz/xilo-opus-video/HEAD/examples/plan-a-ui.png",
+  "alt": "方案 A",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 230687,
+  "file": "Kianzzz__xilo-opus-video.jpg",
+  "still": "Kianzzz__xilo-opus-video.jpg"
+ },
+ "Kimeur/motion-launch-videos": {
+  "repo": "Kimeur/motion-launch-videos",
+  "url": "https://raw.githubusercontent.com/Kimeur/motion-launch-videos/HEAD/examples/crux-launch/preview.gif",
+  "alt": "Kinetic type: a 12 second launch bumper for Crux",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 1463389,
+  "file": "Kimeur__motion-launch-videos.gif",
+  "still": "Kimeur__motion-launch-videos.jpg"
  },
  "Liamrjohnston/remotion-motion-graphics-skill": {
   "repo": "Liamrjohnston/remotion-motion-graphics-skill",
@@ -488,6 +658,16 @@
   "bytes": 346160,
   "file": "LordVayron__video-factory.jpg",
   "still": "LordVayron__video-factory.jpg"
+ },
+ "Lunamos/paper2video": {
+  "repo": "Lunamos/paper2video",
+  "url": "https://raw.githubusercontent.com/Lunamos/paper2video/HEAD/assets/showcase/flas-02-demo.jpg",
+  "alt": "",
+  "score": 1.65,
+  "type": "image/jpeg",
+  "bytes": 128295,
+  "file": "Lunamos__paper2video.jpg",
+  "still": "Lunamos__paper2video.jpg"
  },
  "MakeMyClip/editor": {
   "repo": "MakeMyClip/editor",
@@ -559,6 +739,16 @@
   "file": "Mocdew__ai-clipper.gif",
   "still": "Mocdew__ai-clipper.jpg"
  },
+ "Moessif/code-video-showcase": {
+  "repo": "Moessif/code-video-showcase",
+  "url": "https://raw.githubusercontent.com/Moessif/code-video-showcase/HEAD/assets/contact-1fps.jpg",
+  "alt": "1 fps contact sheet of the 61 s reference showcase",
+  "score": 1.75,
+  "type": "image/jpeg",
+  "bytes": 132282,
+  "file": "Moessif__code-video-showcase.jpg",
+  "still": "Moessif__code-video-showcase.jpg"
+ },
  "Moh4696/cinematic-skill": {
   "repo": "Moh4696/cinematic-skill",
   "url": "https://raw.githubusercontent.com/Moh4696/cinematic-skill/HEAD/examples/film-cold-open.webp",
@@ -568,6 +758,16 @@
   "bytes": 1871336,
   "file": "Moh4696__cinematic-skill.jpg",
   "still": "Moh4696__cinematic-skill.jpg"
+ },
+ "Monet-AI-Editor/Monet": {
+  "repo": "Monet-AI-Editor/Monet",
+  "url": "https://raw.githubusercontent.com/Monet-AI-Editor/Monet/HEAD/resources/ai_demo.png",
+  "alt": "Monet terminal and preview",
+  "score": 1.95,
+  "type": "image/png",
+  "bytes": 1029483,
+  "file": "Monet-AI-Editor__Monet.jpg",
+  "still": "Monet-AI-Editor__Monet.jpg"
  },
  "MuhammadaliMS/pixel-studio": {
   "repo": "MuhammadaliMS/pixel-studio",
@@ -689,6 +889,26 @@
   "file": "Rudywizz__rudywizz-motion.jpg",
   "still": "Rudywizz__rudywizz-motion.jpg"
  },
+ "STARDUSTLC666/dsh-remotion": {
+  "repo": "STARDUSTLC666/dsh-remotion",
+  "url": "https://raw.githubusercontent.com/STARDUSTLC666/dsh-remotion/master/docs/assets/intro/screen-zh.webp",
+  "alt": "Remotion workbench",
+  "score": -0.2,
+  "type": "image/webp",
+  "bytes": 162762,
+  "file": "STARDUSTLC666__dsh-remotion.jpg",
+  "still": "STARDUSTLC666__dsh-remotion.jpg"
+ },
+ "SallyRS/video-director": {
+  "repo": "SallyRS/video-director",
+  "url": "https://raw.githubusercontent.com/SallyRS/video-director/HEAD/docs/images/storyboard-walkthrough.gif",
+  "alt": "Reviewing a storyboard: flipping through a scene's frames and pinning a note to ",
+  "score": 2.5,
+  "type": "image/gif",
+  "bytes": 6468202,
+  "file": "SallyRS__video-director.gif",
+  "still": "SallyRS__video-director.jpg"
+ },
  "SandeshYaar/antigravity-animated-shorts": {
   "repo": "SandeshYaar/antigravity-animated-shorts",
   "url": "https://raw.githubusercontent.com/SandeshYaar/antigravity-animated-shorts/HEAD/docs/demo/bridge-preview.gif",
@@ -728,6 +948,26 @@
   "bytes": 6077694,
   "file": "SunandBean__paper2video.gif",
   "still": "SunandBean__paper2video.jpg"
+ },
+ "SyanChen7/dancing-notes": {
+  "repo": "SyanChen7/dancing-notes",
+  "url": "https://raw.githubusercontent.com/SyanChen7/dancing-notes/HEAD/assets/showcase/dancing-notes-hero.png",
+  "alt": "Dancing Notes：发光小球沿曲谱跳跃的效果示意",
+  "score": -0.5,
+  "type": "image/png",
+  "bytes": 1713312,
+  "file": "SyanChen7__dancing-notes.jpg",
+  "still": "SyanChen7__dancing-notes.jpg"
+ },
+ "SyedBahjat/claude-stickman-shorts": {
+  "repo": "SyedBahjat/claude-stickman-shorts",
+  "url": "https://raw.githubusercontent.com/SyedBahjat/claude-stickman-shorts/HEAD/assets/lasttrain-p1.gif",
+  "alt": "",
+  "score": 2.65,
+  "type": "image/gif",
+  "bytes": 463916,
+  "file": "SyedBahjat__claude-stickman-shorts.gif",
+  "still": "SyedBahjat__claude-stickman-shorts.jpg"
  },
  "Tao-of-Sailing/rea-video-free": {
   "repo": "Tao-of-Sailing/rea-video-free",
@@ -788,6 +1028,16 @@
   "bytes": 173215,
   "file": "TurkiHassan__arabic-launch-video.jpg",
   "still": "TurkiHassan__arabic-launch-video.jpg"
+ },
+ "ViktorElenich/comic-print-short": {
+  "repo": "ViktorElenich/comic-print-short",
+  "url": "https://raw.githubusercontent.com/ViktorElenich/comic-print-short/HEAD/docs/demo.gif",
+  "alt": "Moving frames from the sample films",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 5629680,
+  "file": "ViktorElenich__comic-print-short.gif",
+  "still": "ViktorElenich__comic-print-short.jpg"
  },
  "WanessaCelys/claude-google-flow": {
   "repo": "WanessaCelys/claude-google-flow",
@@ -889,6 +1139,36 @@
   "file": "ZLHad__OpenVideoHarness.jpg",
   "still": "ZLHad__OpenVideoHarness.jpg"
  },
+ "Zane-0x5a/remotion-director": {
+  "repo": "Zane-0x5a/remotion-director",
+  "url": "https://raw.githubusercontent.com/Zane-0x5a/remotion-director/master/docs/assets/promos/promo-kimi-k3-thumb.webp",
+  "alt": "Promo created by Kimi K3 — click to play the full piece",
+  "score": 2.0,
+  "type": "image/webp",
+  "bytes": 670382,
+  "file": "Zane-0x5a__remotion-director.jpg",
+  "still": "Zane-0x5a__remotion-director.jpg"
+ },
+ "aaitor/skill-video-studio": {
+  "repo": "aaitor/skill-video-studio",
+  "url": "https://raw.githubusercontent.com/aaitor/skill-video-studio/HEAD/projects/example-cli-tour/renders/demo.gif",
+  "alt": "Preview the narrated terminal-to-browser walkthrough",
+  "score": 4.85,
+  "type": "image/gif",
+  "bytes": 1436938,
+  "file": "aaitor__skill-video-studio.gif",
+  "still": "aaitor__skill-video-studio.jpg"
+ },
+ "acelera-agency/html-animation": {
+  "repo": "acelera-agency/html-animation",
+  "url": "https://raw.githubusercontent.com/acelera-agency/html-animation/HEAD/assets/demo.gif",
+  "alt": "demo",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 4867727,
+  "file": "acelera-agency__html-animation.gif",
+  "still": "acelera-agency__html-animation.jpg"
+ },
  "actionow-ai/vvv": {
   "repo": "actionow-ai/vvv",
   "url": "https://raw.githubusercontent.com/actionow-ai/vvv/HEAD/docs/assets/art/recreate.jpg",
@@ -948,6 +1228,16 @@
   "bytes": 642659,
   "file": "ahmdd4vd__MotionCraft.gif",
   "still": "ahmdd4vd__MotionCraft.jpg"
+ },
+ "aimvgg/claude-video-editing-skills": {
+  "repo": "aimvgg/claude-video-editing-skills",
+  "url": "https://raw.githubusercontent.com/zealous1/dylan-patel-hype-video/master/assets/newspaper-to-podcast.gif",
+  "alt": "The podcast section of the Dylan Patel hype video, where each clip shows the sea",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 4970396,
+  "file": "aimvgg__claude-video-editing-skills.gif",
+  "still": "aimvgg__claude-video-editing-skills.jpg"
  },
  "aiwalakapil/awk-studio": {
   "repo": "aiwalakapil/awk-studio",
@@ -1019,6 +1309,26 @@
   "file": "artemiimillier__skill-multik.jpg",
   "still": "artemiimillier__skill-multik.jpg"
  },
+ "atharvamhaske/viral-hook-launch": {
+  "repo": "atharvamhaske/viral-hook-launch",
+  "url": "https://raw.githubusercontent.com/atharvamhaske/viral-hook-launch/HEAD/examples/meadows.gif",
+  "alt": "Meadows launch video, in pink",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 3144368,
+  "file": "atharvamhaske__viral-hook-launch.gif",
+  "still": "atharvamhaske__viral-hook-launch.jpg"
+ },
+ "authrain-cloud-abdullahformuli/claude-blender-skills": {
+  "repo": "authrain-cloud-abdullahformuli/claude-blender-skills",
+  "url": "https://raw.githubusercontent.com/authrain-cloud-abdullahformuli/claude-blender-skills/HEAD/docs/img/thumbnail.jpg",
+  "alt": "Clay vs final render of the night FPV drone shot",
+  "score": 1.8,
+  "type": "image/jpeg",
+  "bytes": 119610,
+  "file": "authrain-cloud-abdullahformuli__claude-blender-skills.jpg",
+  "still": "authrain-cloud-abdullahformuli__claude-blender-skills.jpg"
+ },
  "autoip/dreamfab": {
   "repo": "autoip/dreamfab",
   "url": "https://img.youtube.com/vi/ErQCd04OGA8/mqdefault.jpg",
@@ -1038,6 +1348,16 @@
   "bytes": 208900,
   "file": "axtonliu__video-illustrator.jpg",
   "still": "axtonliu__video-illustrator.jpg"
+ },
+ "bangtutorial/bang-animation-roblox": {
+  "repo": "bangtutorial/bang-animation-roblox",
+  "url": "https://raw.githubusercontent.com/bangtutorial/bang-animation-roblox/HEAD/docs/player.jpg",
+  "alt": "The HTML preview player with chapters",
+  "score": 1.45,
+  "type": "image/jpeg",
+  "bytes": 140259,
+  "file": "bangtutorial__bang-animation-roblox.jpg",
+  "still": "bangtutorial__bang-animation-roblox.jpg"
  },
  "bangtutorial/bang-motion": {
   "repo": "bangtutorial/bang-motion",
@@ -1089,6 +1409,16 @@
   "file": "blotato__contentskills.jpg",
   "still": "blotato__contentskills.jpg"
  },
+ "bmz404/Cash-Article-2-Video": {
+  "repo": "bmz404/Cash-Article-2-Video",
+  "url": "https://raw.githubusercontent.com/bmz404/Cash-Article-2-Video/HEAD/assets/palettes.jpg",
+  "alt": "Nine color themes with the ReelCue Studio workspace",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 1957753,
+  "file": "bmz404__Cash-Article-2-Video.jpg",
+  "still": "bmz404__Cash-Article-2-Video.jpg"
+ },
  "buildwithhanif/claude-animation-skill": {
   "repo": "buildwithhanif/claude-animation-skill",
   "url": "https://raw.githubusercontent.com/buildwithhanif/claude-animation-skill/HEAD/docs/game-contact.jpg",
@@ -1098,6 +1428,36 @@
   "bytes": 731928,
   "file": "buildwithhanif__claude-animation-skill.jpg",
   "still": "buildwithhanif__claude-animation-skill.jpg"
+ },
+ "byungjunjang/motion-graphic-video": {
+  "repo": "byungjunjang/motion-graphic-video",
+  "url": "https://raw.githubusercontent.com/byungjunjang/motion-graphic-video/HEAD/docs/media/promo.gif",
+  "alt": "30초 홍보 영상",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 6918863,
+  "file": "byungjunjang__motion-graphic-video.gif",
+  "still": "byungjunjang__motion-graphic-video.jpg"
+ },
+ "cclank/lanshu-animated-architecture-diagram": {
+  "repo": "cclank/lanshu-animated-architecture-diagram",
+  "url": "https://raw.githubusercontent.com/cclank/lanshu-animated-architecture-diagram/HEAD/assets/previews/claude-loops.gif",
+  "alt": "Claude Loops animated architecture diagram",
+  "score": 0.2,
+  "type": "image/gif",
+  "bytes": 7740963,
+  "file": "cclank__lanshu-animated-architecture-diagram.gif",
+  "still": "cclank__lanshu-animated-architecture-diagram.jpg"
+ },
+ "cclank/lanshu-sticker-presenter-video": {
+  "repo": "cclank/lanshu-sticker-presenter-video",
+  "url": "https://raw.githubusercontent.com/cclank/lanshu-sticker-presenter-video/HEAD/docs/assets/preview.gif",
+  "alt": "贴纸拼贴人物口播：静音片段预览",
+  "score": 4.35,
+  "type": "image/gif",
+  "bytes": 1417986,
+  "file": "cclank__lanshu-sticker-presenter-video.gif",
+  "still": "cclank__lanshu-sticker-presenter-video.jpg"
  },
  "charlie947/motion-graphics-skills": {
   "repo": "charlie947/motion-graphics-skills",
@@ -1109,16 +1469,6 @@
   "file": "charlie947__motion-graphics-skills.gif",
   "still": "charlie947__motion-graphics-skills.jpg"
  },
- "chenyuxiaojin/cyxj-hyperframes": {
-  "repo": "chenyuxiaojin/cyxj-hyperframes",
-  "url": "https://i.ytimg.com/vi/fnKGWHSd0NE/hqdefault.jpg",
-  "alt": "19 Claude Code Tips",
-  "score": -0.15,
-  "type": "image/jpeg",
-  "bytes": 17435,
-  "file": "chenyuxiaojin__cyxj-hyperframes.jpg",
-  "still": "chenyuxiaojin__cyxj-hyperframes.jpg"
- },
  "chrisopal/narrated-video-studio": {
   "repo": "chrisopal/narrated-video-studio",
   "url": "https://raw.githubusercontent.com/chrisopal/narrated-video-studio/HEAD/docs/images/gif_harmonic.gif",
@@ -1128,6 +1478,16 @@
   "bytes": 304289,
   "file": "chrisopal__narrated-video-studio.gif",
   "still": "chrisopal__narrated-video-studio.jpg"
+ },
+ "clipugc/ClipUGC-CLI": {
+  "repo": "clipugc/ClipUGC-CLI",
+  "url": "https://raw.githubusercontent.com/clipugc/ClipUGC-CLI/HEAD/docs/images/reaction.gif",
+  "alt": "A silent reaction clip, the AI influencer glances down at the phone, back up to ",
+  "score": 2.9,
+  "type": "image/gif",
+  "bytes": 1086234,
+  "file": "clipugc__ClipUGC-CLI.jpg",
+  "still": "clipugc__ClipUGC-CLI.jpg"
  },
  "codepawl/creator-generalist": {
   "repo": "codepawl/creator-generalist",
@@ -1178,6 +1538,26 @@
   "bytes": 8151994,
   "file": "crimeacs__product-demo-director.gif",
   "still": "crimeacs__product-demo-director.jpg"
+ },
+ "cyfcyfff/3d-cutaway-explainer": {
+  "repo": "cyfcyfff/3d-cutaway-explainer",
+  "url": "https://raw.githubusercontent.com/cyfcyfff/3d-cutaway-explainer/HEAD/assets/showcase/01_hook.jpg",
+  "alt": "开头钩子",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 122499,
+  "file": "cyfcyfff__3d-cutaway-explainer.jpg",
+  "still": "cyfcyfff__3d-cutaway-explainer.jpg"
+ },
+ "cymcymcymcym/notes-to-video": {
+  "repo": "cymcymcymcym/notes-to-video",
+  "url": "https://raw.githubusercontent.com/cymcymcymcym/notes-to-video/HEAD/docs/teaser.gif",
+  "alt": "Change your notes into a 3Blue1Brown-style video",
+  "score": 4.7,
+  "type": "image/gif",
+  "bytes": 1808972,
+  "file": "cymcymcymcym__notes-to-video.gif",
+  "still": "cymcymcymcym__notes-to-video.jpg"
  },
  "daiyixiang666/hat9-motion": {
   "repo": "daiyixiang666/hat9-motion",
@@ -1239,6 +1619,26 @@
   "file": "deenukhan__animation-styles.jpg",
   "still": "deenukhan__animation-styles.jpg"
  },
+ "denyakortunov/family-travel-editor": {
+  "repo": "denyakortunov/family-travel-editor",
+  "url": "https://raw.githubusercontent.com/denyakortunov/family-travel-editor/HEAD/assets/social-preview.jpg",
+  "alt": "Family Travel Editor: an AI skill for Claude Code and Codex. Three labelled trav",
+  "score": -0.5,
+  "type": "image/jpeg",
+  "bytes": 247602,
+  "file": "denyakortunov__family-travel-editor.jpg",
+  "still": "denyakortunov__family-travel-editor.jpg"
+ },
+ "designeraashish/skills": {
+  "repo": "designeraashish/skills",
+  "url": "https://raw.githubusercontent.com/designeraashish/skills/HEAD/assets/storyboard.png",
+  "alt": "Storyboard of the five acts of promo-teaser",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1449339,
+  "file": "designeraashish__skills.jpg",
+  "still": "designeraashish__skills.jpg"
+ },
  "diffusionstudio/lottie": {
   "repo": "diffusionstudio/lottie",
   "url": "https://raw.githubusercontent.com/diffusionstudio/lottie/HEAD/assets/demo-1.gif",
@@ -1289,6 +1689,26 @@
   "file": "dovudhusan__viral-hook-reels-skill.jpg",
   "still": "dovudhusan__viral-hook-reels-skill.jpg"
  },
+ "dropjoin/bebas-render-muse": {
+  "repo": "dropjoin/bebas-render-muse",
+  "url": "https://raw.githubusercontent.com/dropjoin/bebas-render-muse/HEAD/banner.png",
+  "alt": "BebasRender Muse",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 50220,
+  "file": "dropjoin__bebas-render-muse.jpg",
+  "still": "dropjoin__bebas-render-muse.jpg"
+ },
+ "echoD886/dramacanvas-ai-filmmaking-mcp": {
+  "repo": "echoD886/dramacanvas-ai-filmmaking-mcp",
+  "url": "https://raw.githubusercontent.com/echoD886/dramacanvas-ai-filmmaking-mcp/HEAD/images/demo-video-poster.jpg",
+  "alt": "DramaCanvas demo film",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 52711,
+  "file": "echoD886__dramacanvas-ai-filmmaking-mcp.jpg",
+  "still": "echoD886__dramacanvas-ai-filmmaking-mcp.jpg"
+ },
  "edenfunf/reelmimic": {
   "repo": "edenfunf/reelmimic",
   "url": "https://raw.githubusercontent.com/edenfunf/reelmimic/HEAD/docs/assets/demo-sugar.gif",
@@ -1298,6 +1718,16 @@
   "bytes": 1907215,
   "file": "edenfunf__reelmimic.gif",
   "still": "edenfunf__reelmimic.jpg"
+ },
+ "edotheDev/claude-video-kit": {
+  "repo": "edotheDev/claude-video-kit",
+  "url": "https://raw.githubusercontent.com/edotheDev/claude-video-kit/HEAD/docs/examples/slow-story.webp",
+  "alt": "A slow story on archive film with words appearing as they are said",
+  "score": 1.8,
+  "type": "image/webp",
+  "bytes": 1355968,
+  "file": "edotheDev__claude-video-kit.jpg",
+  "still": "edotheDev__claude-video-kit.jpg"
  },
  "ekanshvcpkg/VBASE": {
   "repo": "ekanshvcpkg/VBASE",
@@ -1319,15 +1749,15 @@
   "file": "ekomen77__erko-ai-video-engine.gif",
   "still": "ekomen77__erko-ai-video-engine.jpg"
  },
- "erduo1998-cell/vidmuse-video-creator": {
-  "repo": "erduo1998-cell/vidmuse-video-creator",
-  "url": "https://raw.githubusercontent.com/erduo1998-cell/vidmuse-video-creator/HEAD/docs/images/vidmuse-h3-demo.gif",
-  "alt": "VidMuse H3 generated B-roll demo",
-  "score": 4.65,
-  "type": "image/gif",
-  "bytes": 4536200,
-  "file": "erduo1998-cell__vidmuse-video-creator.jpg",
-  "still": "erduo1998-cell__vidmuse-video-creator.jpg"
+ "erduo1998-cell/video-script-builder": {
+  "repo": "erduo1998-cell/video-script-builder",
+  "url": "https://raw.githubusercontent.com/erduo1998-cell/video-script-builder/HEAD/docs/images/video-script-builder-hero.png",
+  "alt": "Video Script Builder：从逐字稿到程序化视频分镜规格",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1739278,
+  "file": "erduo1998-cell__video-script-builder.jpg",
+  "still": "erduo1998-cell__video-script-builder.jpg"
  },
  "erimburak/claude-video-studio": {
   "repo": "erimburak/claude-video-studio",
@@ -1379,6 +1809,16 @@
   "file": "famfamfam__code-cartoon.jpg",
   "still": "famfamfam__code-cartoon.jpg"
  },
+ "fantuan-lab/animated-sticker-studio": {
+  "repo": "fantuan-lab/animated-sticker-studio",
+  "url": "https://raw.githubusercontent.com/fantuan-lab/animated-sticker-studio/HEAD/examples/onigiri-cat/gif/001-%E6%94%B6%E5%88%B0.gif",
+  "alt": "001-收到",
+  "score": 2.65,
+  "type": "image/gif",
+  "bytes": 381883,
+  "file": "fantuan-lab__animated-sticker-studio.gif",
+  "still": "fantuan-lab__animated-sticker-studio.jpg"
+ },
  "fendouai/ViralForge": {
   "repo": "fendouai/ViralForge",
   "url": "https://raw.githubusercontent.com/fendouai/ViralForge/HEAD/docs/en/demo-glow.jpg",
@@ -1398,6 +1838,26 @@
   "bytes": 1187030,
   "file": "ffroliva__gflow-cli.gif",
   "still": "ffroliva__gflow-cli.jpg"
+ },
+ "firmanjp/ui-video-showcase": {
+  "repo": "firmanjp/ui-video-showcase",
+  "url": "https://raw.githubusercontent.com/firmanjp/ui-video-showcase/HEAD/media/features-elegant.gif",
+  "alt": "The grid filmed in the Elegant style: a flat opening, then slow glides from left",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 3162570,
+  "file": "firmanjp__ui-video-showcase.gif",
+  "still": "firmanjp__ui-video-showcase.jpg"
+ },
+ "fish2lab/lightbox": {
+  "repo": "fish2lab/lightbox",
+  "url": "https://raw.githubusercontent.com/fish2lab/lightbox/HEAD/docs/light-table-film-formats.jpg",
+  "alt": "Fifteen photographs on a light table as 35 mm, 645, 6x6, 6x7 and 4x5 reversal fi",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 203258,
+  "file": "fish2lab__lightbox.jpg",
+  "still": "fish2lab__lightbox.jpg"
  },
  "fltman/infofilm": {
   "repo": "fltman/infofilm",
@@ -1549,6 +2009,16 @@
   "file": "haiderfarooq3__toon-pov.jpg",
   "still": "haiderfarooq3__toon-pov.jpg"
  },
+ "helicerat/claude-code-character-videos": {
+  "repo": "helicerat/claude-code-character-videos",
+  "url": "https://raw.githubusercontent.com/helicerat/claude-code-character-videos/HEAD/docs/img/demo-wing.gif",
+  "alt": "A checklist over a cartoon rocket launch; chips turn green at liftoff.",
+  "score": 4.7,
+  "type": "image/gif",
+  "bytes": 3228266,
+  "file": "helicerat__claude-code-character-videos.jpg",
+  "still": "helicerat__claude-code-character-videos.jpg"
+ },
  "hetpatel-11/Adobe_Premiere_Pro_MCP": {
   "repo": "hetpatel-11/Adobe_Premiere_Pro_MCP",
   "url": "https://raw.githubusercontent.com/hetpatel-11/Adobe_Premiere_Pro_MCP/HEAD/images/demo.png",
@@ -1569,6 +2039,16 @@
   "file": "heygen-com__hyperframes.jpg",
   "still": "heygen-com__hyperframes.jpg"
  },
+ "hi-nikola/hand-drawn-explainer-video-nikola": {
+  "repo": "hi-nikola/hand-drawn-explainer-video-nikola",
+  "url": "https://raw.githubusercontent.com/hi-nikola/hand-drawn-explainer-video-nikola/HEAD/examples/stroke-story/yuefa-sanzhang/seven-scenes-final-frames.jpg",
+  "alt": "约法三章七幕末帧检查",
+  "score": 1.95,
+  "type": "image/jpeg",
+  "bytes": 1065142,
+  "file": "hi-nikola__hand-drawn-explainer-video-nikola.jpg",
+  "still": "hi-nikola__hand-drawn-explainer-video-nikola.jpg"
+ },
  "hildlabs/openrig-studio": {
   "repo": "hildlabs/openrig-studio",
   "url": "https://raw.githubusercontent.com/hildlabs/openrig-studio/HEAD/docs/compare.gif",
@@ -1588,6 +2068,16 @@
   "bytes": 4180819,
   "file": "howseen-ai__claude-motion-design.gif",
   "still": "howseen-ai__claude-motion-design.jpg"
+ },
+ "hraness/slopcamera": {
+  "repo": "hraness/slopcamera",
+  "url": "https://raw.githubusercontent.com/hraness/slopcamera/HEAD/apps/web/media/rain-bottled-poster-479a32b54a03.webp",
+  "alt": "Rain, bottled: a still from a Slopcamera Blender showcase film, in which a cloud",
+  "score": 2.0,
+  "type": "image/webp",
+  "bytes": 36652,
+  "file": "hraness__slopcamera.jpg",
+  "still": "hraness__slopcamera.jpg"
  },
  "hub-ki/video-generation": {
   "repo": "hub-ki/video-generation",
@@ -1619,6 +2109,16 @@
   "file": "hughminhphan__motion-kit.gif",
   "still": "hughminhphan__motion-kit.jpg"
  },
+ "huynhcongdac/story-video-skill": {
+  "repo": "huynhcongdac/story-video-skill",
+  "url": "https://raw.githubusercontent.com/huynhcongdac/story-video-skill/HEAD/docs/preview.gif",
+  "alt": "Trích đoạn video làm bằng skill này",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 1959389,
+  "file": "huynhcongdac__story-video-skill.jpg",
+  "still": "huynhcongdac__story-video-skill.jpg"
+ },
  "iamredmh/rushes": {
   "repo": "iamredmh/rushes",
   "url": "https://raw.githubusercontent.com/iamredmh/rushes/HEAD/docs/assets/chat-vs-rushes.jpg",
@@ -1628,6 +2128,26 @@
   "bytes": 184102,
   "file": "iamredmh__rushes.jpg",
   "still": "iamredmh__rushes.jpg"
+ },
+ "iamsaipreetham/motion-design-skills": {
+  "repo": "iamsaipreetham/motion-design-skills",
+  "url": "https://raw.githubusercontent.com/iamsaipreetham/motion-design-skills/HEAD/examples/3d-toy-character.gif",
+  "alt": "3d-toy-character",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 2780713,
+  "file": "iamsaipreetham__motion-design-skills.gif",
+  "still": "iamsaipreetham__motion-design-skills.jpg"
+ },
+ "iart-ai/ad-video-skills": {
+  "repo": "iart-ai/ad-video-skills",
+  "url": "https://raw.githubusercontent.com/iart-ai/ad-video-skills/HEAD/showcase.gif",
+  "alt": "Ad Video Skills — animated showcase",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 5592105,
+  "file": "iart-ai__ad-video-skills.gif",
+  "still": "iart-ai__ad-video-skills.jpg"
  },
  "iart-ai/data-animation-skills": {
   "repo": "iart-ai/data-animation-skills",
@@ -1679,6 +2199,36 @@
   "file": "iart-ai__kinetic-typography-skills.gif",
   "still": "iart-ai__kinetic-typography-skills.jpg"
  },
+ "iart-ai/map-animation-skills": {
+  "repo": "iart-ai/map-animation-skills",
+  "url": "https://raw.githubusercontent.com/iart-ai/map-animation-skills/HEAD/showcase.gif",
+  "alt": "Map Animation Skills — animated showcase",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 5342974,
+  "file": "iart-ai__map-animation-skills.gif",
+  "still": "iart-ai__map-animation-skills.jpg"
+ },
+ "iart-ai/motion-design-skills": {
+  "repo": "iart-ai/motion-design-skills",
+  "url": "https://raw.githubusercontent.com/iart-ai/motion-design-skills/HEAD/showcase.gif",
+  "alt": "Motion Design Skills — animated showcase",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 4130435,
+  "file": "iart-ai__motion-design-skills.gif",
+  "still": "iart-ai__motion-design-skills.jpg"
+ },
+ "iart-ai/text-message-video-skills": {
+  "repo": "iart-ai/text-message-video-skills",
+  "url": "https://raw.githubusercontent.com/iart-ai/text-message-video-skills/HEAD/showcase.gif",
+  "alt": "Text Message Video Skills — animated showcase",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 3588954,
+  "file": "iart-ai__text-message-video-skills.gif",
+  "still": "iart-ai__text-message-video-skills.jpg"
+ },
  "iart-ai/tiktok-video-skills": {
   "repo": "iart-ai/tiktok-video-skills",
   "url": "https://raw.githubusercontent.com/iart-ai/tiktok-video-skills/HEAD/showcase.gif",
@@ -1689,6 +2239,16 @@
   "file": "iart-ai__tiktok-video-skills.gif",
   "still": "iart-ai__tiktok-video-skills.jpg"
  },
+ "iart-ai/youtube-video-skills": {
+  "repo": "iart-ai/youtube-video-skills",
+  "url": "https://raw.githubusercontent.com/iart-ai/youtube-video-skills/HEAD/showcase.gif",
+  "alt": "YouTube Video Skills — animated showcase",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 2966294,
+  "file": "iart-ai__youtube-video-skills.gif",
+  "still": "iart-ai__youtube-video-skills.jpg"
+ },
  "indieshade/video-director-workflow": {
   "repo": "indieshade/video-director-workflow",
   "url": "https://raw.githubusercontent.com/indieshade/video-director-workflow/HEAD/gallery/collage/poster.jpg",
@@ -1698,6 +2258,16 @@
   "bytes": 94096,
   "file": "indieshade__video-director-workflow.jpg",
   "still": "indieshade__video-director-workflow.jpg"
+ },
+ "intelligent-iterations/ii-content-engine": {
+  "repo": "intelligent-iterations/ii-content-engine",
+  "url": "https://raw.githubusercontent.com/intelligent-iterations/ii-content-engine/HEAD/example/fruit-revenge-arc-api-portrait/preview.gif",
+  "alt": "Fruit revenge arc example video preview",
+  "score": 4.75,
+  "type": "image/gif",
+  "bytes": 9553530,
+  "file": "intelligent-iterations__ii-content-engine.jpg",
+  "still": "intelligent-iterations__ii-content-engine.jpg"
  },
  "isaachang/motion-video-workflow": {
   "repo": "isaachang/motion-video-workflow",
@@ -1829,6 +2399,16 @@
   "file": "kajisho5__remotion-ffmpeg-skill.gif",
   "still": "kajisho5__remotion-ffmpeg-skill.jpg"
  },
+ "kayvox/storyworld-shorts": {
+  "repo": "kayvox/storyworld-shorts",
+  "url": "https://raw.githubusercontent.com/kayvox/storyworld-shorts/HEAD/docs/showcase.jpg",
+  "alt": "showcase",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 400845,
+  "file": "kayvox__storyworld-shorts.jpg",
+  "still": "kayvox__storyworld-shorts.jpg"
+ },
  "kelano86/desktop-kit": {
   "repo": "kelano86/desktop-kit",
   "url": "https://raw.githubusercontent.com/kelano86/desktop-kit/HEAD/docs/demo.jpg",
@@ -1859,6 +2439,16 @@
   "file": "kirasvg__cutctl.gif",
   "still": "kirasvg__cutctl.jpg"
  },
+ "klsoen/opus-js-animations": {
+  "repo": "klsoen/opus-js-animations",
+  "url": "https://raw.githubusercontent.com/klsoen/opus-js-animations/HEAD/docs/shaml-opening-2.8s.gif",
+  "alt": "The opening of Shaml: a gold medallion of cut paper bursts into spiral arms arou",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 3485817,
+  "file": "klsoen__opus-js-animations.jpg",
+  "still": "klsoen__opus-js-animations.jpg"
+ },
  "krisuuu2/code-animation-skill": {
   "repo": "krisuuu2/code-animation-skill",
   "url": "https://raw.githubusercontent.com/krisuuu2/code-animation-skill/HEAD/docs/styles.jpg",
@@ -1878,6 +2468,16 @@
   "bytes": 7367251,
   "file": "krisyangdev__motionboard.gif",
   "still": "krisyangdev__motionboard.jpg"
+ },
+ "kvrancic/cutroom": {
+  "repo": "kvrancic/cutroom",
+  "url": "https://raw.githubusercontent.com/kvrancic/cutroom/HEAD/docs/media/demo.gif",
+  "alt": "Left: a 34-minute GTA VI stream with the player",
+  "score": 4.75,
+  "type": "image/gif",
+  "bytes": 4325109,
+  "file": "kvrancic__cutroom.gif",
+  "still": "kvrancic__cutroom.jpg"
  },
  "latent-variable/deep-learning-birthday": {
   "repo": "latent-variable/deep-learning-birthday",
@@ -1929,6 +2529,26 @@
   "file": "ledbetterljoshua__functional-emotions-video.jpg",
   "still": "ledbetterljoshua__functional-emotions-video.jpg"
  },
+ "lewislf/claude-code-video-studio": {
+  "repo": "lewislf/claude-code-video-studio",
+  "url": "https://raw.githubusercontent.com/lewislf/claude-code-video-studio/media/player.gif",
+  "alt": "Watch: Who holds the key to your mind? (13:15)",
+  "score": 2.8,
+  "type": "image/gif",
+  "bytes": 4440599,
+  "file": "lewislf__claude-code-video-studio.gif",
+  "still": "lewislf__claude-code-video-studio.jpg"
+ },
+ "liaojianquan9-source/ljq-broll-video-generator": {
+  "repo": "liaojianquan9-source/ljq-broll-video-generator",
+  "url": "https://raw.githubusercontent.com/liaojianquan9-source/ljq-broll-video-generator/HEAD/examples/kimi-k3-000-011/media/comparison-preview.gif",
+  "alt": "上方原视频效果，下方GPT-6 Astra加Remotion生成的复刻效果",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 6152987,
+  "file": "liaojianquan9-source__ljq-broll-video-generator.gif",
+  "still": "liaojianquan9-source__ljq-broll-video-generator.jpg"
+ },
  "liaoxing0220-crypto/city-arc-film-skill": {
   "repo": "liaoxing0220-crypto/city-arc-film-skill",
   "url": "https://raw.githubusercontent.com/liaoxing0220-crypto/city-arc-film-skill/HEAD/assets/ningbo_ending_sample.jpg",
@@ -1978,6 +2598,36 @@
   "bytes": 4534820,
   "file": "mahamsultana__polycast.gif",
   "still": "mahamsultana__polycast.jpg"
+ },
+ "manfye/blender-film-making": {
+  "repo": "manfye/blender-film-making",
+  "url": "https://raw.githubusercontent.com/manfye/blender-film-making/HEAD/docs/media/ember_ring_sun.gif",
+  "alt": "Ember and the Ring Sun",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 1658389,
+  "file": "manfye__blender-film-making.gif",
+  "still": "manfye__blender-film-making.jpg"
+ },
+ "manoletre/explainer-video": {
+  "repo": "manoletre/explainer-video",
+  "url": "https://raw.githubusercontent.com/manoletre/explainer-video/HEAD/docs/search.jpg",
+  "alt": "Search algorithms explainer",
+  "score": -0.05,
+  "type": "image/jpeg",
+  "bytes": 46787,
+  "file": "manoletre__explainer-video.jpg",
+  "still": "manoletre__explainer-video.jpg"
+ },
+ "maobao-ai/banana3-25d-parallax": {
+  "repo": "maobao-ai/banana3-25d-parallax",
+  "url": "https://raw.githubusercontent.com/maobao-ai/banana3-25d-parallax/HEAD/assets/showcase_promo.png",
+  "alt": "2.5D 宣传效果预览",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 1397612,
+  "file": "maobao-ai__banana3-25d-parallax.jpg",
+  "still": "maobao-ai__banana3-25d-parallax.jpg"
  },
  "maobao-ai/banana3-3d-poster": {
   "repo": "maobao-ai/banana3-3d-poster",
@@ -2199,6 +2849,36 @@
   "file": "nolangz__pixel2motion.gif",
   "still": "nolangz__pixel2motion.jpg"
  },
+ "ocepkejepintu-droid/claude-launch": {
+  "repo": "ocepkejepintu-droid/claude-launch",
+  "url": "https://raw.githubusercontent.com/ocepkejepintu-droid/claude-launch/HEAD/demo/preview.gif",
+  "alt": "claude-launch demo: click to watch the full film",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 7499717,
+  "file": "ocepkejepintu-droid__claude-launch.gif",
+  "still": "ocepkejepintu-droid__claude-launch.jpg"
+ },
+ "oil-oil/oil-video": {
+  "repo": "oil-oil/oil-video",
+  "url": "https://raw.githubusercontent.com/oil-oil/oil-video/HEAD/assets/readme/macos-desktop.gif",
+  "alt": "macOS Style preview: clicking Enhance inside a desktop Photos window transforms ",
+  "score": 4.75,
+  "type": "image/gif",
+  "bytes": 522349,
+  "file": "oil-oil__oil-video.gif",
+  "still": "oil-oil__oil-video.jpg"
+ },
+ "openclips/skills": {
+  "repo": "openclips/skills",
+  "url": "https://raw.githubusercontent.com/openclips/skills/HEAD/packs/styles/saas-product-demo/moodboard/ref-01-studio-presenter.jpg",
+  "alt": "SaaS Product Demo",
+  "score": 1.6,
+  "type": "image/jpeg",
+  "bytes": 323235,
+  "file": "openclips__skills.jpg",
+  "still": "openclips__skills.jpg"
+ },
  "ops120/video-recap-skills-plus": {
   "repo": "ops120/video-recap-skills-plus",
   "url": "https://raw.githubusercontent.com/ops120/video-recap-skills-plus/HEAD/docs/jianying-export.png",
@@ -2229,6 +2909,16 @@
   "file": "ozguryrr-design__map-shorts.jpg",
   "still": "ozguryrr-design__map-shorts.jpg"
  },
+ "patryk-penczek/ship-video": {
+  "repo": "patryk-penczek/ship-video",
+  "url": "https://raw.githubusercontent.com/patryk-penczek/ship-video/HEAD/docs/readme/real.webp",
+  "alt": "A film strip of app frames, 1920×1080 at 60 fps",
+  "score": 1.55,
+  "type": "image/webp",
+  "bytes": 1473454,
+  "file": "patryk-penczek__ship-video.jpg",
+  "still": "patryk-penczek__ship-video.jpg"
+ },
  "pedroxcardoso/maquina-cortes-gta": {
   "repo": "pedroxcardoso/maquina-cortes-gta",
   "url": "https://raw.githubusercontent.com/pedroxcardoso/maquina-cortes-gta/HEAD/assets/banner.png",
@@ -2248,6 +2938,16 @@
   "bytes": 21034,
   "file": "pjecuacion__script-to-video-skill.jpg",
   "still": "pjecuacion__script-to-video-skill.jpg"
+ },
+ "playlikemen/roblox-reels-skill": {
+  "repo": "playlikemen/roblox-reels-skill",
+  "url": "https://raw.githubusercontent.com/playlikemen/roblox-reels-skill/HEAD/docs/demo.gif",
+  "alt": "Clip from Hat Town: the camera climbs a tower of hat blocks to a clock",
+  "score": 4.85,
+  "type": "image/gif",
+  "bytes": 2694995,
+  "file": "playlikemen__roblox-reels-skill.jpg",
+  "still": "playlikemen__roblox-reels-skill.jpg"
  },
  "prakhar2603/collage-skill": {
   "repo": "prakhar2603/collage-skill",
@@ -2369,6 +3069,16 @@
   "file": "rjmahesh__ui-redline-walkthrough.jpg",
   "still": "rjmahesh__ui-redline-walkthrough.jpg"
  },
+ "rkstory1/shortcast": {
+  "repo": "rkstory1/shortcast",
+  "url": "https://raw.githubusercontent.com/rkstory1/shortcast/HEAD/docs/demo.jpg",
+  "alt": "Six frames from the demo short, The Cabbage Trick",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 220175,
+  "file": "rkstory1__shortcast.jpg",
+  "still": "rkstory1__shortcast.jpg"
+ },
  "rkstory1/tooncast": {
   "repo": "rkstory1/tooncast",
   "url": "https://raw.githubusercontent.com/rkstory1/tooncast/HEAD/docs/demo.jpg",
@@ -2378,6 +3088,16 @@
   "bytes": 308111,
   "file": "rkstory1__tooncast.jpg",
   "still": "rkstory1__tooncast.jpg"
+ },
+ "rock3r/cav": {
+  "repo": "rock3r/cav",
+  "url": "https://raw.githubusercontent.com/rock3r/cav/HEAD/docs/images/spectrogram.png",
+  "alt": "cav spectrogram",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 310128,
+  "file": "rock3r__cav.jpg",
+  "still": "rock3r__cav.jpg"
  },
  "rocketmandrey/stickman-director": {
   "repo": "rocketmandrey/stickman-director",
@@ -2399,6 +3119,16 @@
   "file": "rocksstarcode__hyperframes-video-polish.gif",
   "still": "rocksstarcode__hyperframes-video-polish.jpg"
  },
+ "romarayt/make-blender-video": {
+  "repo": "romarayt/make-blender-video",
+  "url": "https://raw.githubusercontent.com/romarayt/make-blender-video/HEAD/docs/img/orbita.webp",
+  "alt": "Ролик «Орбита»: знак и кольцо карточек, очередь, экран собирается",
+  "score": 0.0,
+  "type": "image/webp",
+  "bytes": 3040522,
+  "file": "romarayt__make-blender-video.jpg",
+  "still": "romarayt__make-blender-video.jpg"
+ },
  "rosasynthesiz/claude-animation-studio": {
   "repo": "rosasynthesiz/claude-animation-studio",
   "url": "https://raw.githubusercontent.com/rosasynthesiz/claude-animation-studio/HEAD/assets/what-it-can-do.png",
@@ -2418,6 +3148,16 @@
   "bytes": 1238869,
   "file": "samuelstroschein__opus-video-generator.jpg",
   "still": "samuelstroschein__opus-video-generator.jpg"
+ },
+ "sanskarprajapati/claude-2D-animation": {
+  "repo": "sanskarprajapati/claude-2D-animation",
+  "url": "https://raw.githubusercontent.com/sanskarprajapati/claude-2D-animation/HEAD/images/1-one-trip.gif",
+  "alt": "One trip",
+  "score": 3.0,
+  "type": "image/gif",
+  "bytes": 837484,
+  "file": "sanskarprajapati__claude-2D-animation.gif",
+  "still": "sanskarprajapati__claude-2D-animation.jpg"
  },
  "satyaxbt/reel-skills": {
   "repo": "satyaxbt/reel-skills",
@@ -2458,6 +3198,16 @@
   "bytes": 372167,
   "file": "sepi2p__research-explainer-skill.jpg",
   "still": "sepi2p__research-explainer-skill.jpg"
+ },
+ "setyamickala/film-sejarah": {
+  "repo": "setyamickala/film-sejarah",
+  "url": "https://raw.githubusercontent.com/setyamickala/film-sejarah/HEAD/docs/malin-kundang.webp",
+  "alt": "Cuplikan film Malin Kundang (klik untuk film lengkap)",
+  "score": 2.0,
+  "type": "image/webp",
+  "bytes": 1785226,
+  "file": "setyamickala__film-sejarah.jpg",
+  "still": "setyamickala__film-sejarah.jpg"
  },
  "sevenevesai/riso-windowseat": {
   "repo": "sevenevesai/riso-windowseat",
@@ -2528,6 +3278,16 @@
   "bytes": 968720,
   "file": "social-media-skills__remotion-shorts-skill.jpg",
   "still": "social-media-skills__remotion-shorts-skill.jpg"
+ },
+ "soundza/soundkit": {
+  "repo": "soundza/soundkit",
+  "url": "https://raw.githubusercontent.com/soundza/soundkit/HEAD/assets/banner.png",
+  "alt": "SoundKit: CC0 sound effects and music beds for Remotion and React, each with its",
+  "score": -0.5,
+  "type": "image/png",
+  "bytes": 340208,
+  "file": "soundza__soundkit.jpg",
+  "still": "soundza__soundkit.jpg"
  },
  "soyenriquerocha/motion-architect": {
   "repo": "soyenriquerocha/motion-architect",
@@ -2618,6 +3378,16 @@
   "bytes": 526866,
   "file": "surajshetty3416__demo-video-skill.jpg",
   "still": "surajshetty3416__demo-video-skill.jpg"
+ },
+ "tayyab-ilyas/trailerkit": {
+  "repo": "tayyab-ilyas/trailerkit",
+  "url": "https://raw.githubusercontent.com/tayyab-ilyas/trailerkit/main/docs/media/styles/classic.gif",
+  "alt": "The classic style",
+  "score": 4.7,
+  "type": "image/gif",
+  "bytes": 1346745,
+  "file": "tayyab-ilyas__trailerkit.gif",
+  "still": "tayyab-ilyas__trailerkit.jpg"
  },
  "techfireco/what-if-story-video": {
   "repo": "techfireco/what-if-story-video",
@@ -2729,6 +3499,16 @@
   "file": "vaddisrinivas__framecraft.gif",
   "still": "vaddisrinivas__framecraft.jpg"
  },
+ "vawe-hq/vawe": {
+  "repo": "vawe-hq/vawe",
+  "url": "https://raw.githubusercontent.com/vawe-hq/vawe/HEAD/assets/vawe-demo.gif",
+  "alt": "A vawe page rendering to a film",
+  "score": 4.7,
+  "type": "image/gif",
+  "bytes": 58252,
+  "file": "vawe-hq__vawe.gif",
+  "still": "vawe-hq__vawe.jpg"
+ },
  "vedantdhande04/matchcut-studio": {
   "repo": "vedantdhande04/matchcut-studio",
   "url": "https://raw.githubusercontent.com/vedantdhande04/matchcut-studio/HEAD/docs/studio.png",
@@ -2798,6 +3578,16 @@
   "bytes": 29286,
   "file": "wzwailr__creating-explainer-videos-skill.jpg",
   "still": "wzwailr__creating-explainer-videos-skill.jpg"
+ },
+ "xwen111/kinetic-product-commercial": {
+  "repo": "xwen111/kinetic-product-commercial",
+  "url": "https://raw.githubusercontent.com/xwen111/kinetic-product-commercial/HEAD/assets/demo-cocacola.gif",
+  "alt": "Coca-Cola Kinetic Commercial Demo",
+  "score": 4.85,
+  "type": "image/gif",
+  "bytes": 6804599,
+  "file": "xwen111__kinetic-product-commercial.gif",
+  "still": "xwen111__kinetic-product-commercial.jpg"
  },
  "y-wi/horizon-montage-generic": {
   "repo": "y-wi/horizon-montage-generic",
@@ -2898,6 +3688,16 @@
   "bytes": 564244,
   "file": "zahT3__china.jpg",
   "still": "zahT3__china.jpg"
+ },
+ "zakariaf/cinecode": {
+  "repo": "zakariaf/cinecode",
+  "url": "https://raw.githubusercontent.com/zakariaf/cinecode/HEAD/docs/images/solar-saturn.jpg",
+  "alt": "Our Solar System: nine Earths side by side across Saturn",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 52964,
+  "file": "zakariaf__cinecode.jpg",
+  "still": "zakariaf__cinecode.jpg"
  },
  "zenitlab/video-as-code": {
   "repo": "zenitlab/video-as-code",
