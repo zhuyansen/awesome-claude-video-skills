@@ -469,6 +469,16 @@
   "file": "EVEDensity__Density-video.jpg",
   "still": "EVEDensity__Density-video.jpg"
  },
+ "Emp021/pov-horror-shorts": {
+  "repo": "Emp021/pov-horror-shorts",
+  "url": "https://raw.githubusercontent.com/Emp021/pov-horror-shorts/HEAD/docs/img/living-face.gif",
+  "alt": "The mouth follows the voice, the eyes follow you",
+  "score": 2.95,
+  "type": "image/gif",
+  "bytes": 2339037,
+  "file": "Emp021__pov-horror-shorts.gif",
+  "still": "Emp021__pov-horror-shorts.jpg"
+ },
  "Fagan1024/smart-video-editor": {
   "repo": "Fagan1024/smart-video-editor",
   "url": "https://raw.githubusercontent.com/Fagan1024/smart-video-editor/HEAD/docs/font-preview.png",
@@ -1128,6 +1138,16 @@
   "bytes": 44778,
   "file": "YanKaFei__ascii-h3-director.jpg",
   "still": "YanKaFei__ascii-h3-director.jpg"
+ },
+ "Yari-tuber/rap-story-video": {
+  "repo": "Yari-tuber/rap-story-video",
+  "url": "https://raw.githubusercontent.com/Yari-tuber/rap-story-video/HEAD/examples/four-styles.jpg",
+  "alt": "水墨、黏土、版画、刺绣，四条都是它做的",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 181960,
+  "file": "Yari-tuber__rap-story-video.jpg",
+  "still": "Yari-tuber__rap-story-video.jpg"
  },
  "Yuuhann1999/agent-storyboard": {
   "repo": "Yuuhann1999/agent-storyboard",
@@ -1819,6 +1839,16 @@
   "file": "fahniazz__shorts-studio-skills.jpg",
   "still": "fahniazz__shorts-studio-skills.jpg"
  },
+ "faisalkhanzemi/insta-edits-for-claude": {
+  "repo": "faisalkhanzemi/insta-edits-for-claude",
+  "url": "https://raw.githubusercontent.com/faisalkhanzemi/insta-edits-for-claude/main/assets/hero.gif",
+  "alt": "A real Claude Code session making a beat-synced Dubai in 15 seconds reel inside ",
+  "score": 2.2,
+  "type": "image/gif",
+  "bytes": 9331796,
+  "file": "faisalkhanzemi__insta-edits-for-claude.gif",
+  "still": "faisalkhanzemi__insta-edits-for-claude.jpg"
+ },
  "famfamfam/code-cartoon": {
   "repo": "famfamfam/code-cartoon",
   "url": "https://raw.githubusercontent.com/famfamfam/code-cartoon/HEAD/docs/media/lubok-sun-ship.webp",
@@ -2098,16 +2128,6 @@
   "bytes": 36652,
   "file": "hraness__slopcamera.jpg",
   "still": "hraness__slopcamera.jpg"
- },
- "hub-ki/video-generation": {
-  "repo": "hub-ki/video-generation",
-  "url": "https://raw.githubusercontent.com/hub-ki/video-generation/HEAD/docs/media/hero.gif",
-  "alt": "Thirty seconds of a finished video: a title card, then an agent reading a calend",
-  "score": 0.3,
-  "type": "image/gif",
-  "bytes": 4323726,
-  "file": "hub-ki__video-generation.gif",
-  "still": "hub-ki__video-generation.jpg"
  },
  "hubeiqiao/og-video-preview": {
   "repo": "hubeiqiao/og-video-preview",
@@ -2959,15 +2979,15 @@
   "file": "ozguryrr-design__map-shorts.jpg",
   "still": "ozguryrr-design__map-shorts.jpg"
  },
- "padduwcs/PADStudio": {
-  "repo": "padduwcs/PADStudio",
-  "url": "https://raw.githubusercontent.com/padduwcs/PADStudio/HEAD/docs/bach-dang.webp",
-  "alt": "Lacquer-style river battle: the tide falls and warships are caught on stakes",
-  "score": 1.2,
-  "type": "image/webp",
-  "bytes": 866772,
-  "file": "padduwcs__PADStudio.jpg",
-  "still": "padduwcs__PADStudio.jpg"
+ "pandeymynk/map-history-video-skill": {
+  "repo": "pandeymynk/map-history-video-skill",
+  "url": "https://raw.githubusercontent.com/pandeymynk/map-history-video-skill/HEAD/docs/thumbnail-example.jpg",
+  "alt": "Example thumbnail",
+  "score": 2.0,
+  "type": "image/jpeg",
+  "bytes": 310744,
+  "file": "pandeymynk__map-history-video-skill.jpg",
+  "still": "pandeymynk__map-history-video-skill.jpg"
  },
  "patryk-penczek/ship-video": {
   "repo": "patryk-penczek/ship-video",
