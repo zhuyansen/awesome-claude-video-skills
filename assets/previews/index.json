@@ -819,6 +819,16 @@
   "file": "Octonove__octorig-studio.gif",
   "still": "Octonove__octorig-studio.jpg"
  },
+ "Omar-Hosny1/vox-documentary-studio": {
+  "repo": "Omar-Hosny1/vox-documentary-studio",
+  "url": "https://raw.githubusercontent.com/Omar-Hosny1/vox-documentary-studio/HEAD/docs/assets/vox-preview.gif",
+  "alt": "Vox Triptych and Map Preview",
+  "score": 4.75,
+  "type": "image/gif",
+  "bytes": 2104090,
+  "file": "Omar-Hosny1__vox-documentary-studio.gif",
+  "still": "Omar-Hosny1__vox-documentary-studio.jpg"
+ },
  "OrenFang/orencut": {
   "repo": "OrenFang/orencut",
   "url": "https://raw.githubusercontent.com/OrenFang/orencut/HEAD/docs/orencut-showcase.gif",
@@ -908,6 +918,16 @@
   "bytes": 162762,
   "file": "STARDUSTLC666__dsh-remotion.jpg",
   "still": "STARDUSTLC666__dsh-remotion.jpg"
+ },
+ "Saintainable/in-this-town-thai": {
+  "repo": "Saintainable/in-this-town-thai",
+  "url": "https://raw.githubusercontent.com/Saintainable/in-this-town-thai/HEAD/docs/demo.gif",
+  "alt": "ตัวอย่างคลิปที่ทำจากสกิลนี้",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 3157862,
+  "file": "Saintainable__in-this-town-thai.gif",
+  "still": "Saintainable__in-this-town-thai.jpg"
  },
  "SallyRS/video-director": {
   "repo": "SallyRS/video-director",
@@ -1458,6 +1478,16 @@
   "bytes": 1957753,
   "file": "bmz404__Cash-Article-2-Video.jpg",
   "still": "bmz404__Cash-Article-2-Video.jpg"
+ },
+ "bmz404/ReelCue": {
+  "repo": "bmz404/ReelCue",
+  "url": "https://raw.githubusercontent.com/bmz404/ReelCue/HEAD/examples/before-after.jpg",
+  "alt": "Before and After ReelCue frame-locked video score comparison",
+  "score": 1.7,
+  "type": "image/jpeg",
+  "bytes": 35120,
+  "file": "bmz404__ReelCue.jpg",
+  "still": "bmz404__ReelCue.jpg"
  },
  "buildwithhanif/claude-animation-skill": {
   "repo": "buildwithhanif/claude-animation-skill",
@@ -2749,6 +2779,16 @@
   "file": "mikelix__gstack-tutorial-5-agi-race-v2.jpg",
   "still": "mikelix__gstack-tutorial-5-agi-race-v2.jpg"
  },
+ "mizunoreisuke/film-realism-workflow": {
+  "repo": "mizunoreisuke/film-realism-workflow",
+  "url": "https://raw.githubusercontent.com/mizunoreisuke/film-realism-workflow/HEAD/showcase/studio.jpg",
+  "alt": "控制台真实运行截图",
+  "score": -0.05,
+  "type": "image/jpeg",
+  "bytes": 123467,
+  "file": "mizunoreisuke__film-realism-workflow.jpg",
+  "still": "mizunoreisuke__film-realism-workflow.jpg"
+ },
  "mografy/mografy": {
   "repo": "mografy/mografy",
   "url": "https://raw.githubusercontent.com/mografy/mografy/main/docs/media/mografy-intro.gif",
@@ -3219,6 +3259,16 @@
   "file": "rosasynthesiz__claude-animation-studio.jpg",
   "still": "rosasynthesiz__claude-animation-studio.jpg"
  },
+ "s1dashu/video-director": {
+  "repo": "s1dashu/video-director",
+  "url": "https://raw.githubusercontent.com/s1dashu/video-director/HEAD/repository-assets/examples/3d-ui-film-launch.webp",
+  "alt": "3D 界面片样片：吉祥物在真实的应用窗口上跳来跳去，图片落上画板，文件夹换上封面，图片铺满图库",
+  "score": 2.0,
+  "type": "image/webp",
+  "bytes": 5973464,
+  "file": "s1dashu__video-director.jpg",
+  "still": "s1dashu__video-director.jpg"
+ },
  "samuelstroschein/opus-video-generator": {
   "repo": "samuelstroschein/opus-video-generator",
   "url": "https://raw.githubusercontent.com/samuelstroschein/opus-video-generator/HEAD/docs/assets/screenshot.png",
@@ -3579,16 +3629,6 @@
   "file": "vaddisrinivas__framecraft.gif",
   "still": "vaddisrinivas__framecraft.jpg"
  },
- "vawe-hq/vawe": {
-  "repo": "vawe-hq/vawe",
-  "url": "https://raw.githubusercontent.com/vawe-hq/vawe/HEAD/assets/vawe-demo.gif",
-  "alt": "A vawe page rendering to a film",
-  "score": 4.7,
-  "type": "image/gif",
-  "bytes": 58252,
-  "file": "vawe-hq__vawe.gif",
-  "still": "vawe-hq__vawe.jpg"
- },
  "vedantdhande04/matchcut-studio": {
   "repo": "vedantdhande04/matchcut-studio",
   "url": "https://raw.githubusercontent.com/vedantdhande04/matchcut-studio/HEAD/docs/studio.png",
@@ -3608,6 +3648,16 @@
   "bytes": 528556,
   "file": "vibe-motion__remotion-code-motion-explainer.gif",
   "still": "vibe-motion__remotion-code-motion-explainer.jpg"
+ },
+ "victorjayeoba/product-launch-3d": {
+  "repo": "victorjayeoba/product-launch-3d",
+  "url": "https://raw.githubusercontent.com/victorjayeoba/product-launch-3d/HEAD/media/gone.webp",
+  "alt": "Ten second app ad: objects float in glass bubbles around a phone, join a spinnin",
+  "score": -0.25,
+  "type": "image/webp",
+  "bytes": 2018618,
+  "file": "victorjayeoba__product-launch-3d.jpg",
+  "still": "victorjayeoba__product-launch-3d.jpg"
  },
  "video-db/skills": {
   "repo": "video-db/skills",
